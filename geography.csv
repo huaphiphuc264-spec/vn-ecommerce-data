@@ -1,0 +1,2001 @@
+﻿zip,city,region,district
+700000,Thành phố Hồ Chí Minh,Nam,Quận Tân Bình
+460001,Tỉnh Nghệ An,Trung,Huyện Nam Đàn
+860002,Tỉnh Tiền Giang,Nam,Huyện Châu Thành
+820003,Tỉnh Bình Dương,Nam,Thành phố Dĩ An
+100004,Thành phố Hà Nội,Bắc,Huyện Thanh Oai
+950005,Tỉnh Sóc Trăng,Nam,Huyện Mỹ Tú
+700006,Thành phố Hồ Chí Minh,Nam,Quận 12
+700007,Thành phố Hồ Chí Minh,Nam,Quận 3
+270008,Tỉnh Cao Bằng,Bắc,Huyện Quảng Hòa
+480009,Tỉnh Hà Tĩnh,Trung,Huyện Thạch Hà
+410010,Tỉnh Thái Bình,Bắc,Huyện Vũ Thư
+920011,Tỉnh Kiên Giang,Nam,Thành phố Phú Quốc
+670012,Tỉnh Lâm Đồng,Trung,Thành phố Đà Lạt
+700013,Thành phố Hồ Chí Minh,Nam,Huyện Hóc Môn
+480014,Tỉnh Hà Tĩnh,Trung,Thị xã Hồng Lĩnh
+240015,Tỉnh Lạng Sơn,Bắc,Huyện Lộc Bình
+590016,Tỉnh Bình Định,Trung,Huyện Vân Canh
+100017,Thành phố Hà Nội,Bắc,Thị xã Sơn Tây
+700018,Thành phố Hồ Chí Minh,Nam,Huyện Bình Chánh
+630019,Tỉnh Đắk Lắk,Trung,Huyện Krông Pắc
+700020,Thành phố Hồ Chí Minh,Nam,Quận 1
+160021,Tỉnh Hưng Yên,Bắc,Huyện Văn Giang
+910022,Tỉnh Hậu Giang,Nam,Huyện Long Mỹ
+870023,Tỉnh Đồng Tháp,Nam,Thành phố Hồng Ngự
+700024,Thành phố Hồ Chí Minh,Nam,Quận Phú Nhuận
+320025,Tỉnh Yên Bái,Bắc,Huyện Trạm Tấu
+520026,Tỉnh Quảng Trị,Trung,Huyện Hướng Hóa
+100027,Thành phố Hà Nội,Bắc,Huyện Gia Lâm
+330028,Tỉnh Lào Cai,Bắc,Huyện Bảo Yên
+820029,Tỉnh Bình Dương,Nam,Huyện Dầu Tiếng
+810030,Tỉnh Đồng Nai,Nam,Huyện Xuân Lộc
+910031,Tỉnh Hậu Giang,Nam,Huyện Châu Thành
+180032,Thành phố Hải Phòng,Bắc,Thành phố Thuỷ Nguyên
+410033,Tỉnh Thái Bình,Bắc,Huyện Vũ Thư
+520034,Tỉnh Quảng Trị,Trung,Huyện Cam Lộ
+320035,Tỉnh Yên Bái,Bắc,Thị xã Nghĩa Lộ
+270036,Tỉnh Cao Bằng,Bắc,Huyện Nguyên Bình
+560037,Thành phố Huế,Trung,Thị xã Phong Điền
+240038,Tỉnh Lạng Sơn,Bắc,Huyện Chi Lăng
+840039,Tỉnh Tây Ninh,Nam,Huyện Dương Minh Châu
+460040,Tỉnh Nghệ An,Trung,Huyện Thanh Chương
+700041,Thành phố Hồ Chí Minh,Nam,Huyện Cần Giờ
+820042,Tỉnh Bình Dương,Nam,Thành phố Dĩ An
+180043,Thành phố Hải Phòng,Bắc,Quận Kiến An
+700044,Thành phố Hồ Chí Minh,Nam,Huyện Nhà Bè
+700045,Thành phố Hồ Chí Minh,Nam,Quận 6
+430046,Tỉnh Ninh Bình,Bắc,Thành phố Tam Điệp
+170047,Tỉnh Hải Dương,Bắc,Thị xã Kinh Môn
+820048,Tỉnh Bình Dương,Nam,Huyện Bàu Bàng
+960049,Tỉnh Bắc Kạn,Bắc,Huyện Na Rì
+350050,Tỉnh Hoà Bình,Bắc,Huyện Lương Sơn
+100051,Thành phố Hà Nội,Bắc,Quận Tây Hồ
+700052,Thành phố Hồ Chí Minh,Nam,Quận 3
+830053,Tỉnh Bình Phước,Nam,Huyện Phú Riềng
+820054,Tỉnh Bình Dương,Nam,Huyện Bắc Tân Uyên
+700055,Thành phố Hồ Chí Minh,Nam,Quận Phú Nhuận
+510056,Tỉnh Quảng Bình,Trung,Huyện Bố Trạch
+650057,Tỉnh Khánh Hòa,Trung,Thị xã Ninh Hòa
+960058,Tỉnh Bắc Kạn,Bắc,Huyện Na Rì
+310059,Tỉnh Hà Giang,Bắc,Huyện Quản Bạ
+840060,Tỉnh Tây Ninh,Nam,Huyện Tân Châu
+520061,Tỉnh Quảng Trị,Trung,Huyện Triệu Phong
+650062,Tỉnh Khánh Hòa,Trung,Thành phố Nha Trang
+700063,Thành phố Hồ Chí Minh,Nam,Quận Gò Vấp
+630064,Tỉnh Đắk Lắk,Trung,Huyện Cư Kuin
+590065,Tỉnh Bình Định,Trung,Huyện Tuy Phước
+620066,Tỉnh Phú Yên,Trung,Huyện Sơn Hòa
+180067,Thành phố Hải Phòng,Bắc,Quận Ngô Quyền
+100068,Thành phố Hà Nội,Bắc,Quận Thanh Xuân
+460069,Tỉnh Nghệ An,Trung,Huyện Thanh Chương
+250070,Tỉnh Thái Nguyên,Bắc,Huyện Đại Từ
+440071,Tỉnh Thanh Hóa,Trung,Huyện Thọ Xuân
+860072,Tỉnh Tiền Giang,Nam,Thành phố Gò Công
+200073,Tỉnh Quảng Ninh,Bắc,Huyện Bình Liêu
+100074,Thành phố Hà Nội,Bắc,Huyện Mê Linh
+220075,Tỉnh Bắc Ninh,Bắc,Thị xã Thuận Thành
+170076,Tỉnh Hải Dương,Bắc,Huyện Gia Lộc
+830077,Tỉnh Bình Phước,Nam,Huyện Đồng Phú
+620078,Tỉnh Phú Yên,Trung,Huyện Đồng Xuân
+700079,Thành phố Hồ Chí Minh,Nam,Thành phố Thủ Đức
+830080,Tỉnh Bình Phước,Nam,Thị xã Chơn Thành
+440081,Tỉnh Thanh Hóa,Trung,Huyện Vĩnh Lộc
+700082,Thành phố Hồ Chí Minh,Nam,Quận Bình Tân
+380083,Tỉnh Điện Biên,Bắc,Huyện Nậm Pồ
+100084,Thành phố Hà Nội,Bắc,Quận Hai Bà Trưng
+100085,Thành phố Hà Nội,Bắc,Huyện Chương Mỹ
+810086,Tỉnh Đồng Nai,Nam,Huyện Vĩnh Cửu
+510087,Tỉnh Quảng Bình,Trung,Thị xã Ba Đồn
+380088,Tỉnh Điện Biên,Bắc,Huyện Tủa Chùa
+550089,Thành phố Đà Nẵng,Trung,Quận Ngũ Hành Sơn
+330090,Tỉnh Lào Cai,Bắc,Huyện Bắc Hà
+820091,Tỉnh Bình Dương,Nam,Thành phố Tân Uyên
+480092,Tỉnh Hà Tĩnh,Trung,Huyện Vũ Quang
+420093,Tỉnh Nam Định,Bắc,Huyện Nghĩa Hưng
+180094,Thành phố Hải Phòng,Bắc,Quận Ngô Quyền
+630095,Tỉnh Đắk Lắk,Trung,Huyện Krông Bông
+160096,Tỉnh Hưng Yên,Bắc,Huyện Phù Cừ
+100097,Thành phố Hà Nội,Bắc,Huyện Thạch Thất
+310098,Tỉnh Hà Giang,Bắc,Huyện Hoàng Su Phì
+900099,Thành phố Cần Thơ,Nam,Huyện Thới Lai
+880100,Tỉnh An Giang,Nam,Huyện Châu Phú
+820101,Tỉnh Bình Dương,Nam,Thành phố Dĩ An
+290102,Tỉnh Phú Thọ,Bắc,Huyện Tân Sơn
+910103,Tỉnh Hậu Giang,Nam,Huyện Vị Thuỷ
+700104,Thành phố Hồ Chí Minh,Nam,Quận Phú Nhuận
+810105,Tỉnh Đồng Nai,Nam,Huyện Tân Phú
+480106,Tỉnh Hà Tĩnh,Trung,Huyện Hương Khê
+280107,Tỉnh Vĩnh Phúc,Bắc,Huyện Bình Xuyên
+100108,Thành phố Hà Nội,Bắc,Huyện Thường Tín
+870109,Tỉnh Đồng Tháp,Nam,Huyện Châu Thành
+510110,Tỉnh Quảng Bình,Trung,Huyện Minh Hóa
+350111,Tỉnh Hoà Bình,Bắc,Huyện Cao Phong
+180112,Thành phố Hải Phòng,Bắc,Quận Lê Chân
+660113,Tỉnh Ninh Thuận,Trung,Huyện Thuận Bắc
+360114,Tỉnh Sơn La,Bắc,Thành phố Sơn La
+860115,Tỉnh Tiền Giang,Nam,Huyện Cái Bè
+700116,Thành phố Hồ Chí Minh,Nam,Quận 1
+810117,Tỉnh Đồng Nai,Nam,Huyện Vĩnh Cửu
+460118,Tỉnh Nghệ An,Trung,Huyện Tân Kỳ
+630119,Tỉnh Đắk Lắk,Trung,Huyện Krông Năng
+800120,Tỉnh Bình Thuận,Trung,Huyện Tuy Phong
+670121,Tỉnh Lâm Đồng,Trung,Huyện Đơn Dương
+100122,Thành phố Hà Nội,Bắc,Huyện Thạch Thất
+440123,Tỉnh Thanh Hóa,Trung,Huyện Như Xuân
+100124,Thành phố Hà Nội,Bắc,Huyện Gia Lâm
+550125,Thành phố Đà Nẵng,Trung,Quận Sơn Trà
+180126,Thành phố Hải Phòng,Bắc,Quận An Dương
+300127,Tỉnh Tuyên Quang,Bắc,Huyện Hàm Yên
+100128,Thành phố Hà Nội,Bắc,Huyện Ứng Hòa
+800129,Tỉnh Bình Thuận,Trung,Huyện Tánh Linh
+390130,Tỉnh Lai Châu,Bắc,Huyện Sìn Hồ
+920131,Tỉnh Kiên Giang,Nam,Huyện An Minh
+660132,Tỉnh Ninh Thuận,Trung,Huyện Thuận Nam
+180133,Thành phố Hải Phòng,Bắc,Huyện Cát Hải
+800134,Tỉnh Bình Thuận,Trung,Huyện Phú Quí
+100135,Thành phố Hà Nội,Bắc,Quận Hai Bà Trưng
+900136,Thành phố Cần Thơ,Nam,Huyện Phong Điền
+560137,Thành phố Huế,Trung,Huyện Phú Lộc
+700138,Thành phố Hồ Chí Minh,Nam,Thành phố Thủ Đức
+100139,Thành phố Hà Nội,Bắc,Huyện Quốc Oai
+550140,Thành phố Đà Nẵng,Trung,Quận Thanh Khê
+550141,Thành phố Đà Nẵng,Trung,Quận Hải Châu
+900142,Thành phố Cần Thơ,Nam,Quận Bình Thuỷ
+650143,Tỉnh Khánh Hòa,Trung,Huyện Khánh Sơn
+560144,Thành phố Huế,Trung,Quận Thuận Hóa
+280145,Tỉnh Vĩnh Phúc,Bắc,Thành phố Vĩnh Yên
+180146,Thành phố Hải Phòng,Bắc,Huyện An Lão
+560147,Tỉnh Quảng Nam,Trung,Huyện Nam Giang
+460148,Tỉnh Nghệ An,Trung,Huyện Nam Đàn
+100149,Thành phố Hà Nội,Bắc,Quận Đống Đa
+700150,Thành phố Hồ Chí Minh,Nam,Huyện Bình Chánh
+870151,Tỉnh Đồng Tháp,Nam,Huyện Tam Nông
+300152,Tỉnh Tuyên Quang,Bắc,Thành phố Tuyên Quang
+590153,Tỉnh Bình Định,Trung,Huyện Vân Canh
+100154,Thành phố Hà Nội,Bắc,Huyện Mỹ Đức
+840155,Tỉnh Tây Ninh,Nam,Huyện Gò Dầu
+220156,Tỉnh Bắc Ninh,Bắc,Thành phố Từ Sơn
+830157,Tỉnh Bình Phước,Nam,Huyện Lộc Ninh
+810158,Tỉnh Đồng Nai,Nam,Huyện Trảng Bom
+700159,Thành phố Hồ Chí Minh,Nam,Quận Bình Thạnh
+100160,Thành phố Hà Nội,Bắc,Huyện Mỹ Đức
+920161,Tỉnh Kiên Giang,Nam,Thành phố Hà Tiên
+200162,Tỉnh Quảng Ninh,Bắc,Thành phố Móng Cái
+100163,Thành phố Hà Nội,Bắc,Huyện Đông Anh
+590164,Tỉnh Bình Định,Trung,Huyện Vân Canh
+400165,Tỉnh Hà Nam,Bắc,Thành phố Phủ Lý
+700166,Thành phố Hồ Chí Minh,Nam,Huyện Nhà Bè
+700167,Thành phố Hồ Chí Minh,Nam,Quận 8
+180168,Thành phố Hải Phòng,Bắc,Quận Đồ Sơn
+900169,Thành phố Cần Thơ,Nam,Huyện Cờ Đỏ
+170170,Tỉnh Hải Dương,Bắc,Huyện Cẩm Giàng
+560171,Tỉnh Quảng Nam,Trung,Huyện Tây Giang
+290172,Tỉnh Phú Thọ,Bắc,Huyện Đoan Hùng
+900173,Thành phố Cần Thơ,Nam,Quận Ô Môn
+380174,Tỉnh Điện Biên,Bắc,Huyện Điện Biên Đông
+100175,Thành phố Hà Nội,Bắc,Quận Nam Từ Liêm
+460176,Tỉnh Nghệ An,Trung,Huyện Yên Thành
+970177,Tỉnh Cà Mau,Nam,Huyện U Minh
+870178,Tỉnh Đồng Tháp,Nam,Thành phố Cao Lãnh
+790179,Tỉnh Bà Rịa - Vũng Tàu,Nam,Thành phố Vũng Tàu
+870180,Tỉnh Đồng Tháp,Nam,Thành phố Cao Lãnh
+870181,Tỉnh Đồng Tháp,Nam,Thành phố Hồng Ngự
+560182,Tỉnh Quảng Nam,Trung,Huyện Duy Xuyên
+180183,Thành phố Hải Phòng,Bắc,Quận Đồ Sơn
+700184,Thành phố Hồ Chí Minh,Nam,Quận Tân Bình
+830185,Tỉnh Bình Phước,Nam,Huyện Đồng Phú
+400186,Tỉnh Hà Nam,Bắc,Thị xã Kim Bảng
+100187,Thành phố Hà Nội,Bắc,Huyện Thanh Oai
+810188,Tỉnh Đồng Nai,Nam,Huyện Nhơn Trạch
+290189,Tỉnh Phú Thọ,Bắc,Huyện Tam Nông
+900190,Thành phố Cần Thơ,Nam,Quận Ô Môn
+200191,Tỉnh Quảng Ninh,Bắc,Thị xã Quảng Yên
+270192,Tỉnh Cao Bằng,Bắc,Huyện Bảo Lâm
+700193,Thành phố Hồ Chí Minh,Nam,Huyện Nhà Bè
+330194,Tỉnh Lào Cai,Bắc,Huyện Bảo Thắng
+360195,Tỉnh Sơn La,Bắc,Huyện Mường La
+580196,Tỉnh Kon Tum,Trung,Huyện Sa Thầy
+940197,Tỉnh Trà Vinh,Nam,Huyện Càng Long
+320198,Tỉnh Yên Bái,Bắc,Huyện Văn Chấn
+180199,Thành phố Hải Phòng,Bắc,Quận Hải An
+700200,Thành phố Hồ Chí Minh,Nam,Quận Tân Phú
+950201,Tỉnh Sóc Trăng,Nam,Thành phố Sóc Trăng
+550202,Thành phố Đà Nẵng,Trung,Quận Ngũ Hành Sơn
+300203,Tỉnh Tuyên Quang,Bắc,Huyện Chiêm Hóa
+100204,Thành phố Hà Nội,Bắc,Quận Long Biên
+200205,Tỉnh Quảng Ninh,Bắc,Thành phố Hạ Long
+960206,Tỉnh Bắc Kạn,Bắc,Thành Phố Bắc Kạn
+820207,Tỉnh Bình Dương,Nam,Thành phố Thủ Dầu Một
+270208,Tỉnh Cao Bằng,Bắc,Thành phố Cao Bằng
+550209,Thành phố Đà Nẵng,Trung,Huyện Hòa Vang
+820210,Tỉnh Bình Dương,Nam,Thành phố Tân Uyên
+800211,Tỉnh Bình Thuận,Trung,Thành phố Phan Thiết
+350212,Tỉnh Hoà Bình,Bắc,Huyện Đà Bắc
+700213,Thành phố Hồ Chí Minh,Nam,Quận 6
+810214,Tỉnh Đồng Nai,Nam,Thành phố Long Khánh
+810215,Tỉnh Đồng Nai,Nam,Huyện Long Thành
+270216,Tỉnh Cao Bằng,Bắc,Huyện Thạch An
+270217,Tỉnh Cao Bằng,Bắc,Huyện Bảo Lạc
+920218,Tỉnh Kiên Giang,Nam,Huyện Kiên Hải
+440219,Tỉnh Thanh Hóa,Trung,Huyện Mường Lát
+180220,Thành phố Hải Phòng,Bắc,Quận Ngô Quyền
+550221,Thành phố Đà Nẵng,Trung,Quận Thanh Khê
+830222,Tỉnh Bình Phước,Nam,Huyện Bù Đăng
+900223,Thành phố Cần Thơ,Nam,Huyện Cờ Đỏ
+170224,Tỉnh Hải Dương,Bắc,Thành phố Chí Linh
+920225,Tỉnh Kiên Giang,Nam,Huyện An Minh
+100226,Thành phố Hà Nội,Bắc,Quận Hai Bà Trưng
+620227,Tỉnh Phú Yên,Trung,Thành phố Tuy Hoà
+630228,Tỉnh Đắk Lắk,Trung,Huyện Lắk
+100229,Thành phố Hà Nội,Bắc,Huyện Ứng Hòa
+300230,Tỉnh Tuyên Quang,Bắc,Thành phố Tuyên Quang
+440231,Tỉnh Thanh Hóa,Trung,Huyện Quảng Xương
+910232,Tỉnh Hậu Giang,Nam,Huyện Châu Thành A
+580233,Tỉnh Kon Tum,Trung,Huyện Kon Plông
+900234,Thành phố Cần Thơ,Nam,Quận Ninh Kiều
+700235,Thành phố Hồ Chí Minh,Nam,Quận 6
+520236,Tỉnh Quảng Trị,Trung,Huyện Gio Linh
+700237,Thành phố Hồ Chí Minh,Nam,Thành phố Thủ Đức
+100238,Thành phố Hà Nội,Bắc,Quận Cầu Giấy
+100239,Thành phố Hà Nội,Bắc,Huyện Mỹ Đức
+700240,Thành phố Hồ Chí Minh,Nam,Huyện Nhà Bè
+700241,Thành phố Hồ Chí Minh,Nam,Quận 4
+200242,Tỉnh Quảng Ninh,Bắc,Thành phố Uông Bí
+570243,Tỉnh Quảng Ngãi,Trung,Thành phố Quảng Ngãi
+600244,Tỉnh Gia Lai,Trung,Huyện KBang
+930245,Tỉnh Bến Tre,Nam,Huyện Giồng Trôm
+600246,Tỉnh Gia Lai,Trung,Thị xã An Khê
+440247,Tỉnh Thanh Hóa,Trung,Huyện Thiệu Hóa
+400248,Tỉnh Hà Nam,Bắc,Huyện Thanh Liêm
+460249,Tỉnh Nghệ An,Trung,Huyện Kỳ Sơn
+670250,Tỉnh Lâm Đồng,Trung,Huyện Di Linh
+930251,Tỉnh Bến Tre,Nam,Huyện Mỏ Cày Nam
+480252,Tỉnh Hà Tĩnh,Trung,Thị xã Kỳ Anh
+220253,Tỉnh Bắc Giang,Bắc,Huyện Lục Nam
+200254,Tỉnh Quảng Ninh,Bắc,Huyện Hải Hà
+810255,Tỉnh Đồng Nai,Nam,Huyện Nhơn Trạch
+700256,Thành phố Hồ Chí Minh,Nam,Quận 7
+100257,Thành phố Hà Nội,Bắc,Huyện Ứng Hòa
+100258,Thành phố Hà Nội,Bắc,Huyện Ba Vì
+580259,Tỉnh Kon Tum,Trung,Huyện Ngọc Hồi
+300260,Tỉnh Tuyên Quang,Bắc,Huyện Yên Sơn
+700261,Thành phố Hồ Chí Minh,Nam,Huyện Hóc Môn
+180262,Thành phố Hải Phòng,Bắc,Quận Hải An
+300263,Tỉnh Tuyên Quang,Bắc,Huyện Chiêm Hóa
+920264,Tỉnh Kiên Giang,Nam,Huyện Châu Thành
+380265,Tỉnh Điện Biên,Bắc,Huyện Mường Ảng
+170266,Tỉnh Hải Dương,Bắc,Thành phố Hải Dương
+330267,Tỉnh Lào Cai,Bắc,Huyện Bảo Thắng
+310268,Tỉnh Hà Giang,Bắc,Huyện Vị Xuyên
+100269,Thành phố Hà Nội,Bắc,Quận Đống Đa
+100270,Thành phố Hà Nội,Bắc,Huyện Mê Linh
+390271,Tỉnh Lai Châu,Bắc,Huyện Tân Uyên
+100272,Thành phố Hà Nội,Bắc,Quận Bắc Từ Liêm
+800273,Tỉnh Bình Thuận,Trung,Huyện Phú Quí
+820274,Tỉnh Bình Dương,Nam,Huyện Bàu Bàng
+430275,Tỉnh Ninh Bình,Bắc,Huyện Yên Mô
+180276,Thành phố Hải Phòng,Bắc,Quận Đồ Sơn
+550277,Thành phố Đà Nẵng,Trung,Quận Cẩm Lệ
+940278,Tỉnh Trà Vinh,Nam,Huyện Cầu Kè
+850279,Tỉnh Long An,Nam,Huyện Châu Thành
+100280,Thành phố Hà Nội,Bắc,Huyện Gia Lâm
+360281,Tỉnh Sơn La,Bắc,Huyện Phù Yên
+200282,Tỉnh Quảng Ninh,Bắc,Huyện Hải Hà
+220283,Tỉnh Bắc Giang,Bắc,Huyện Sơn Động
+650284,Tỉnh Khánh Hòa,Trung,Huyện Diên Khánh
+440285,Tỉnh Thanh Hóa,Trung,Huyện Như Xuân
+100286,Thành phố Hà Nội,Bắc,Huyện Thanh Trì
+400287,Tỉnh Hà Nam,Bắc,Thị xã Kim Bảng
+560288,Tỉnh Quảng Nam,Trung,Huyện Thăng Bình
+100289,Thành phố Hà Nội,Bắc,Huyện Phú Xuyên
+700290,Thành phố Hồ Chí Minh,Nam,Huyện Cần Giờ
+100291,Thành phố Hà Nội,Bắc,Quận Bắc Từ Liêm
+920292,Tỉnh Kiên Giang,Nam,Huyện An Minh
+100293,Thành phố Hà Nội,Bắc,Huyện Phú Xuyên
+850294,Tỉnh Long An,Nam,Huyện Thạnh Hóa
+870295,Tỉnh Đồng Tháp,Nam,Huyện Châu Thành
+950296,Tỉnh Sóc Trăng,Nam,Thị xã Ngã Năm
+700297,Thành phố Hồ Chí Minh,Nam,Quận 5
+700298,Thành phố Hồ Chí Minh,Nam,Quận Phú Nhuận
+640299,Tỉnh Đắk Nông,Trung,Huyện Đắk R'Lấp
+700300,Thành phố Hồ Chí Minh,Nam,Quận Phú Nhuận
+960301,Tỉnh Bắc Kạn,Bắc,Huyện Ba Bể
+570302,Tỉnh Quảng Ngãi,Trung,Huyện Sơn Hà
+560303,Tỉnh Quảng Nam,Trung,Huyện Tây Giang
+860304,Tỉnh Tiền Giang,Nam,Huyện Cai Lậy
+510305,Tỉnh Quảng Bình,Trung,Thị xã Ba Đồn
+420306,Tỉnh Nam Định,Bắc,Huyện Giao Thủy
+640307,Tỉnh Đắk Nông,Trung,Huyện Đắk Mil
+290308,Tỉnh Phú Thọ,Bắc,Huyện Tân Sơn
+960309,Tỉnh Bắc Kạn,Bắc,Huyện Na Rì
+560310,Thành phố Huế,Trung,Huyện Phú Vang
+440311,Tỉnh Thanh Hóa,Trung,Huyện Như Thanh
+200312,Tỉnh Quảng Ninh,Bắc,Thành phố Uông Bí
+410313,Tỉnh Thái Bình,Bắc,Huyện Thái Thụy
+410314,Tỉnh Thái Bình,Bắc,Huyện Đông Hưng
+180315,Thành phố Hải Phòng,Bắc,Quận An Dương
+420316,Tỉnh Nam Định,Bắc,Huyện Ý Yên
+820317,Tỉnh Bình Dương,Nam,Huyện Dầu Tiếng
+170318,Tỉnh Hải Dương,Bắc,Huyện Thanh Miện
+900319,Thành phố Cần Thơ,Nam,Huyện Vĩnh Thạnh
+920320,Tỉnh Kiên Giang,Nam,Thành phố Hà Tiên
+560321,Thành phố Huế,Trung,Huyện A Lưới
+180322,Thành phố Hải Phòng,Bắc,Quận An Dương
+570323,Tỉnh Quảng Ngãi,Trung,Huyện Sơn Hà
+850324,Tỉnh Long An,Nam,Huyện Tân Trụ
+670325,Tỉnh Lâm Đồng,Trung,Huyện Bảo Lâm
+700326,Thành phố Hồ Chí Minh,Nam,Quận 6
+570327,Tỉnh Quảng Ngãi,Trung,Huyện Trà Bồng
+630328,Tỉnh Đắk Lắk,Trung,Huyện Krông A Na
+170329,Tỉnh Hải Dương,Bắc,Thị xã Kinh Môn
+810330,Tỉnh Đồng Nai,Nam,Huyện Cẩm Mỹ
+350331,Tỉnh Hoà Bình,Bắc,Huyện Cao Phong
+820332,Tỉnh Bình Dương,Nam,Thành phố Tân Uyên
+860333,Tỉnh Tiền Giang,Nam,Huyện Gò Công Tây
+960334,Tỉnh Bắc Kạn,Bắc,Thành Phố Bắc Kạn
+600335,Tỉnh Gia Lai,Trung,Huyện Chư Sê
+100336,Thành phố Hà Nội,Bắc,Huyện Thanh Oai
+810337,Tỉnh Đồng Nai,Nam,Huyện Định Quán
+100338,Thành phố Hà Nội,Bắc,Huyện Thạch Thất
+900339,Thành phố Cần Thơ,Nam,Quận Ô Môn
+960340,Tỉnh Bắc Kạn,Bắc,Huyện Chợ Đồn
+900341,Thành phố Cần Thơ,Nam,Huyện Phong Điền
+700342,Thành phố Hồ Chí Minh,Nam,Quận 5
+580343,Tỉnh Kon Tum,Trung,Huyện Ngọc Hồi
+700344,Thành phố Hồ Chí Minh,Nam,Thành phố Thủ Đức
+700345,Thành phố Hồ Chí Minh,Nam,Quận 11
+900346,Thành phố Cần Thơ,Nam,Quận Thốt Nốt
+290347,Tỉnh Phú Thọ,Bắc,Thành phố Việt Trì
+800348,Tỉnh Bình Thuận,Trung,Huyện Hàm Tân
+100349,Thành phố Hà Nội,Bắc,Huyện Thanh Oai
+600350,Tỉnh Gia Lai,Trung,Huyện Ia Pa
+390351,Tỉnh Lai Châu,Bắc,Huyện Sìn Hồ
+650352,Tỉnh Khánh Hòa,Trung,Thành phố Nha Trang
+650353,Tỉnh Khánh Hòa,Trung,Huyện Khánh Sơn
+520354,Tỉnh Quảng Trị,Trung,Huyện Vĩnh Linh
+560355,Tỉnh Quảng Nam,Trung,Huyện Hiệp Đức
+700356,Thành phố Hồ Chí Minh,Nam,Quận Gò Vấp
+700357,Thành phố Hồ Chí Minh,Nam,Quận 4
+550358,Thành phố Đà Nẵng,Trung,Quận Hải Châu
+580359,Tỉnh Kon Tum,Trung,Huyện Sa Thầy
+900360,Thành phố Cần Thơ,Nam,Quận Ninh Kiều
+310361,Tỉnh Hà Giang,Bắc,Huyện Bắc Quang
+310362,Tỉnh Hà Giang,Bắc,Huyện Bắc Mê
+100363,Thành phố Hà Nội,Bắc,Huyện Thạch Thất
+830364,Tỉnh Bình Phước,Nam,Huyện Bù Gia Mập
+440365,Tỉnh Thanh Hóa,Trung,Huyện Nông Cống
+700366,Thành phố Hồ Chí Minh,Nam,Quận Tân Phú
+840367,Tỉnh Tây Ninh,Nam,Thị xã Hòa Thành
+180368,Thành phố Hải Phòng,Bắc,Huyện An Lão
+870369,Tỉnh Đồng Tháp,Nam,Huyện Cao Lãnh
+700370,Thành phố Hồ Chí Minh,Nam,Quận 12
+280371,Tỉnh Vĩnh Phúc,Bắc,Huyện Tam Dương
+410372,Tỉnh Thái Bình,Bắc,Huyện Quỳnh Phụ
+180373,Thành phố Hải Phòng,Bắc,Quận Kiến An
+380374,Tỉnh Điện Biên,Bắc,Thành phố Điện Biên Phủ
+330375,Tỉnh Lào Cai,Bắc,Thành phố Lào Cai
+900376,Thành phố Cần Thơ,Nam,Quận Ô Môn
+460377,Tỉnh Nghệ An,Trung,Huyện Nghi Lộc
+420378,Tỉnh Nam Định,Bắc,Huyện Trực Ninh
+810379,Tỉnh Đồng Nai,Nam,Huyện Trảng Bom
+590380,Tỉnh Bình Định,Trung,Huyện Tuy Phước
+900381,Thành phố Cần Thơ,Nam,Quận Ô Môn
+700382,Thành phố Hồ Chí Minh,Nam,Quận Phú Nhuận
+560383,Thành phố Huế,Trung,Thị xã Hương Thủy
+400384,Tỉnh Hà Nam,Bắc,Huyện Lý Nhân
+960385,Tỉnh Bạc Liêu,Nam,Huyện Vĩnh Lợi
+810386,Tỉnh Đồng Nai,Nam,Huyện Tân Phú
+900387,Thành phố Cần Thơ,Nam,Huyện Vĩnh Thạnh
+310388,Tỉnh Hà Giang,Bắc,Huyện Xín Mần
+850389,Tỉnh Long An,Nam,Huyện Cần Giuộc
+640390,Tỉnh Đắk Nông,Trung,Huyện Đăk Glong
+270391,Tỉnh Cao Bằng,Bắc,Thành phố Cao Bằng
+800392,Tỉnh Bình Thuận,Trung,Huyện Tánh Linh
+820393,Tỉnh Bình Dương,Nam,Huyện Dầu Tiếng
+100394,Thành phố Hà Nội,Bắc,Quận Long Biên
+480395,Tỉnh Hà Tĩnh,Trung,Thị xã Kỳ Anh
+700396,Thành phố Hồ Chí Minh,Nam,Huyện Bình Chánh
+170397,Tỉnh Hải Dương,Bắc,Huyện Ninh Giang
+510398,Tỉnh Quảng Bình,Trung,Huyện Quảng Trạch
+480399,Tỉnh Hà Tĩnh,Trung,Thành phố Hà Tĩnh
+180400,Thành phố Hải Phòng,Bắc,Quận Ngô Quyền
+920401,Tỉnh Kiên Giang,Nam,Huyện Hòn Đất
+700402,Thành phố Hồ Chí Minh,Nam,Quận Phú Nhuận
+310403,Tỉnh Hà Giang,Bắc,Thành phố Hà Giang
+970404,Tỉnh Cà Mau,Nam,Huyện Năm Căn
+940405,Tỉnh Trà Vinh,Nam,Huyện Trà Cú
+220406,Tỉnh Bắc Ninh,Bắc,Huyện Lương Tài
+850407,Tỉnh Long An,Nam,Thành phố Tân An
+100408,Thành phố Hà Nội,Bắc,Huyện Mỹ Đức
+970409,Tỉnh Cà Mau,Nam,Huyện Ngọc Hiển
+830410,Tỉnh Bình Phước,Nam,Huyện Phú Riềng
+670411,Tỉnh Lâm Đồng,Trung,Huyện Đức Trọng
+100412,Thành phố Hà Nội,Bắc,Huyện Chương Mỹ
+870413,Tỉnh Đồng Tháp,Nam,Huyện Tháp Mười
+100414,Thành phố Hà Nội,Bắc,Quận Hoàng Mai
+200415,Tỉnh Quảng Ninh,Bắc,Thị xã Quảng Yên
+300416,Tỉnh Tuyên Quang,Bắc,Huyện Na Hang
+700417,Thành phố Hồ Chí Minh,Nam,Quận Tân Phú
+350418,Tỉnh Hoà Bình,Bắc,Thành phố Hòa Bình
+880419,Tỉnh An Giang,Nam,Huyện Tri Tôn
+830420,Tỉnh Bình Phước,Nam,Thành phố Đồng Xoài
+100421,Thành phố Hà Nội,Bắc,Huyện Sóc Sơn
+100422,Thành phố Hà Nội,Bắc,Quận Hoàn Kiếm
+100423,Thành phố Hà Nội,Bắc,Quận Bắc Từ Liêm
+600424,Tỉnh Gia Lai,Trung,Huyện KBang
+700425,Thành phố Hồ Chí Minh,Nam,Quận 5
+200426,Tỉnh Quảng Ninh,Bắc,Huyện Vân Đồn
+850427,Tỉnh Long An,Nam,Huyện Cần Đước
+100428,Thành phố Hà Nội,Bắc,Huyện Mê Linh
+700429,Thành phố Hồ Chí Minh,Nam,Quận 5
+920430,Tỉnh Kiên Giang,Nam,Huyện Kiên Hải
+700431,Thành phố Hồ Chí Minh,Nam,Quận Tân Bình
+820432,Tỉnh Bình Dương,Nam,Thành phố Dĩ An
+850433,Tỉnh Long An,Nam,Thị xã Kiến Tường
+100434,Thành phố Hà Nội,Bắc,Huyện Đông Anh
+350435,Tỉnh Hoà Bình,Bắc,Huyện Kim Bôi
+270436,Tỉnh Cao Bằng,Bắc,Huyện Hà Quảng
+550437,Thành phố Đà Nẵng,Trung,Quận Cẩm Lệ
+810438,Tỉnh Đồng Nai,Nam,Huyện Nhơn Trạch
+630439,Tỉnh Đắk Lắk,Trung,Huyện M'Đrắk
+850440,Tỉnh Long An,Nam,Huyện Châu Thành
+330441,Tỉnh Lào Cai,Bắc,Thị xã Sa Pa
+810442,Tỉnh Đồng Nai,Nam,Huyện Cẩm Mỹ
+320443,Tỉnh Yên Bái,Bắc,Huyện Mù Căng Chải
+280444,Tỉnh Vĩnh Phúc,Bắc,Huyện Tam Dương
+810445,Tỉnh Đồng Nai,Nam,Thành phố Biên Hòa
+950446,Tỉnh Sóc Trăng,Nam,Huyện Thạnh Trị
+600447,Tỉnh Gia Lai,Trung,Huyện Đức Cơ
+100448,Thành phố Hà Nội,Bắc,Quận Bắc Từ Liêm
+600449,Tỉnh Gia Lai,Trung,Huyện Ia Pa
+100450,Thành phố Hà Nội,Bắc,Huyện Gia Lâm
+890451,Tỉnh Vĩnh Long,Nam,Huyện Long Hồ
+810452,Tỉnh Đồng Nai,Nam,Thành phố Biên Hòa
+390453,Tỉnh Lai Châu,Bắc,Huyện Than Uyên
+100454,Thành phố Hà Nội,Bắc,Huyện Thanh Oai
+360455,Tỉnh Sơn La,Bắc,Huyện Yên Châu
+950456,Tỉnh Sóc Trăng,Nam,Thị xã Ngã Năm
+510457,Tỉnh Quảng Bình,Trung,Huyện Quảng Trạch
+700458,Thành phố Hồ Chí Minh,Nam,Thành phố Thủ Đức
+640459,Tỉnh Đắk Nông,Trung,Thành phố Gia Nghĩa
+650460,Tỉnh Khánh Hòa,Trung,Huyện Khánh Sơn
+300461,Tỉnh Tuyên Quang,Bắc,Huyện Hàm Yên
+900462,Thành phố Cần Thơ,Nam,Quận Thốt Nốt
+180463,Thành phố Hải Phòng,Bắc,Quận Ngô Quyền
+660464,Tỉnh Ninh Thuận,Trung,Huyện Ninh Phước
+820465,Tỉnh Bình Dương,Nam,Thành phố Dĩ An
+670466,Tỉnh Lâm Đồng,Trung,Huyện Đơn Dương
+900467,Thành phố Cần Thơ,Nam,Quận Bình Thuỷ
+330468,Tỉnh Lào Cai,Bắc,Thành phố Lào Cai
+550469,Thành phố Đà Nẵng,Trung,Huyện Hòa Vang
+440470,Tỉnh Thanh Hóa,Trung,Huyện Cẩm Thủy
+560471,Thành phố Huế,Trung,Quận Thuận Hóa
+310472,Tỉnh Hà Giang,Bắc,Huyện Xín Mần
+960473,Tỉnh Bắc Kạn,Bắc,Huyện Ba Bể
+220474,Tỉnh Bắc Ninh,Bắc,Huyện Yên Phong
+180475,Thành phố Hải Phòng,Bắc,Quận Lê Chân
+460476,Tỉnh Nghệ An,Trung,Huyện Nghĩa Đàn
+600477,Tỉnh Gia Lai,Trung,Huyện Kông Chro
+630478,Tỉnh Đắk Lắk,Trung,Huyện Cư Kuin
+440479,Tỉnh Thanh Hóa,Trung,Huyện Thiệu Hóa
+440480,Tỉnh Thanh Hóa,Trung,Huyện Thọ Xuân
+240481,Tỉnh Lạng Sơn,Bắc,Thành phố Lạng Sơn
+800482,Tỉnh Bình Thuận,Trung,Huyện Tánh Linh
+180483,Thành phố Hải Phòng,Bắc,Quận Đồ Sơn
+100484,Thành phố Hà Nội,Bắc,Huyện Sóc Sơn
+440485,Tỉnh Thanh Hóa,Trung,Huyện Nông Cống
+560486,Thành phố Huế,Trung,Quận Thuận Hóa
+240487,Tỉnh Lạng Sơn,Bắc,Huyện Hữu Lũng
+650488,Tỉnh Khánh Hòa,Trung,Huyện Khánh Sơn
+650489,Tỉnh Khánh Hòa,Trung,Thành phố Cam Ranh
+820490,Tỉnh Bình Dương,Nam,Thành phố Thuận An
+670491,Tỉnh Lâm Đồng,Trung,Huyện Lạc Dương
+670492,Tỉnh Lâm Đồng,Trung,Huyện Bảo Lâm
+180493,Thành phố Hải Phòng,Bắc,Quận Đồ Sơn
+700494,Thành phố Hồ Chí Minh,Nam,Quận 3
+590495,Tỉnh Bình Định,Trung,Huyện Vĩnh Thạnh
+460496,Tỉnh Nghệ An,Trung,Huyện Con Cuông
+630497,Tỉnh Đắk Lắk,Trung,Huyện Cư M'gar
+160498,Tỉnh Hưng Yên,Bắc,Huyện Tiên Lữ
+560499,Tỉnh Quảng Nam,Trung,Thành phố Tam Kỳ
+810500,Tỉnh Đồng Nai,Nam,Huyện Cẩm Mỹ
+890501,Tỉnh Vĩnh Long,Nam,Huyện Vũng Liêm
+920502,Tỉnh Kiên Giang,Nam,Huyện Giồng Riềng
+550503,Thành phố Đà Nẵng,Trung,Quận Cẩm Lệ
+560504,Tỉnh Quảng Nam,Trung,Huyện Quế Sơn
+700505,Thành phố Hồ Chí Minh,Nam,Quận 5
+180506,Thành phố Hải Phòng,Bắc,Quận Kiến An
+850507,Tỉnh Long An,Nam,Thị xã Kiến Tường
+550508,Thành phố Đà Nẵng,Trung,Quận Sơn Trà
+310509,Tỉnh Hà Giang,Bắc,Huyện Vị Xuyên
+100510,Thành phố Hà Nội,Bắc,Huyện Phúc Thọ
+850511,Tỉnh Long An,Nam,Huyện Tân Thạnh
+100512,Thành phố Hà Nội,Bắc,Huyện Mê Linh
+220513,Tỉnh Bắc Ninh,Bắc,Thành phố Từ Sơn
+180514,Thành phố Hải Phòng,Bắc,Huyện Kiến Thuỵ
+390515,Tỉnh Lai Châu,Bắc,Huyện Than Uyên
+180516,Thành phố Hải Phòng,Bắc,Quận Kiến An
+810517,Tỉnh Đồng Nai,Nam,Huyện Xuân Lộc
+100518,Thành phố Hà Nội,Bắc,Quận Cầu Giấy
+700519,Thành phố Hồ Chí Minh,Nam,Huyện Bình Chánh
+860520,Tỉnh Tiền Giang,Nam,Huyện Cái Bè
+400521,Tỉnh Hà Nam,Bắc,Thị xã Duy Tiên
+330522,Tỉnh Lào Cai,Bắc,Huyện Bảo Thắng
+580523,Tỉnh Kon Tum,Trung,Huyện Tu Mơ Rông
+310524,Tỉnh Hà Giang,Bắc,Huyện Bắc Quang
+410525,Tỉnh Thái Bình,Bắc,Huyện Hưng Hà
+900526,Thành phố Cần Thơ,Nam,Huyện Phong Điền
+970527,Tỉnh Cà Mau,Nam,Huyện Cái Nước
+700528,Thành phố Hồ Chí Minh,Nam,Quận Tân Bình
+180529,Thành phố Hải Phòng,Bắc,Quận Hải An
+820530,Tỉnh Bình Dương,Nam,Thành phố Bến Cát
+820531,Tỉnh Bình Dương,Nam,Huyện Bắc Tân Uyên
+430532,Tỉnh Ninh Bình,Bắc,Huyện Nho Quan
+640533,Tỉnh Đắk Nông,Trung,Huyện Đắk Song
+100534,Thành phố Hà Nội,Bắc,Quận Tây Hồ
+250535,Tỉnh Thái Nguyên,Bắc,Thành phố Thái Nguyên
+560536,Tỉnh Quảng Nam,Trung,Huyện Tiên Phước
+380537,Tỉnh Điện Biên,Bắc,Huyện Điện Biên
+380538,Tỉnh Điện Biên,Bắc,Huyện Mường Ảng
+850539,Tỉnh Long An,Nam,Thành phố Tân An
+960540,Tỉnh Bạc Liêu,Nam,Huyện Đông Hải
+620541,Tỉnh Phú Yên,Trung,Thị xã Sông Cầu
+850542,Tỉnh Long An,Nam,Huyện Tân Hưng
+960543,Tỉnh Bạc Liêu,Nam,Huyện Hoà Bình
+300544,Tỉnh Tuyên Quang,Bắc,Huyện Lâm Bình
+480545,Tỉnh Hà Tĩnh,Trung,Huyện Can Lộc
+430546,Tỉnh Ninh Bình,Bắc,Huyện Kim Sơn
+100547,Thành phố Hà Nội,Bắc,Huyện Hoài Đức
+790548,Tỉnh Bà Rịa - Vũng Tàu,Nam,Huyện Côn Đảo
+460549,Tỉnh Nghệ An,Trung,Huyện Diễn Châu
+520550,Tỉnh Quảng Trị,Trung,Huyện Cam Lộ
+330551,Tỉnh Lào Cai,Bắc,Huyện Si Ma Cai
+360552,Tỉnh Sơn La,Bắc,Huyện Bắc Yên
+880553,Tỉnh An Giang,Nam,Thị xã Tân Châu
+100554,Thành phố Hà Nội,Bắc,Quận Nam Từ Liêm
+200555,Tỉnh Quảng Ninh,Bắc,Thành phố Uông Bí
+170556,Tỉnh Hải Dương,Bắc,Huyện Bình Giang
+550557,Thành phố Đà Nẵng,Trung,Quận Hải Châu
+800558,Tỉnh Bình Thuận,Trung,Huyện Hàm Thuận Nam
+550559,Thành phố Đà Nẵng,Trung,Quận Hải Châu
+100560,Thành phố Hà Nội,Bắc,Huyện Quốc Oai
+220561,Tỉnh Bắc Giang,Bắc,Thành phố Bắc Giang
+850562,Tỉnh Long An,Nam,Huyện Thạnh Hóa
+640563,Tỉnh Đắk Nông,Trung,Huyện Cư Jút
+670564,Tỉnh Lâm Đồng,Trung,Huyện Đơn Dương
+840565,Tỉnh Tây Ninh,Nam,Huyện Châu Thành
+700566,Thành phố Hồ Chí Minh,Nam,Quận 12
+100567,Thành phố Hà Nội,Bắc,Huyện Mê Linh
+410568,Tỉnh Thái Bình,Bắc,Huyện Đông Hưng
+570569,Tỉnh Quảng Ngãi,Trung,Huyện Mộ Đức
+180570,Thành phố Hải Phòng,Bắc,Huyện Tiên Lãng
+850571,Tỉnh Long An,Nam,Huyện Đức Huệ
+560572,Thành phố Huế,Trung,Huyện Phú Lộc
+700573,Thành phố Hồ Chí Minh,Nam,Quận Bình Thạnh
+860574,Tỉnh Tiền Giang,Nam,Thành phố Mỹ Tho
+550575,Thành phố Đà Nẵng,Trung,Huyện Hòa Vang
+880576,Tỉnh An Giang,Nam,Thị xã Tịnh Biên
+800577,Tỉnh Bình Thuận,Trung,Huyện Hàm Thuận Nam
+850578,Tỉnh Long An,Nam,Huyện Cần Giuộc
+180579,Thành phố Hải Phòng,Bắc,Huyện Tiên Lãng
+550580,Thành phố Đà Nẵng,Trung,Quận Ngũ Hành Sơn
+570581,Tỉnh Quảng Ngãi,Trung,Huyện Bình Sơn
+100582,Thành phố Hà Nội,Bắc,Huyện Ứng Hòa
+440583,Tỉnh Thanh Hóa,Trung,Huyện Quan Hóa
+920584,Tỉnh Kiên Giang,Nam,Huyện Kiên Lương
+630585,Tỉnh Đắk Lắk,Trung,Huyện Krông Bông
+360586,Tỉnh Sơn La,Bắc,Huyện Quỳnh Nhai
+180587,Thành phố Hải Phòng,Bắc,Huyện Tiên Lãng
+320588,Tỉnh Yên Bái,Bắc,Huyện Văn Yên
+100589,Thành phố Hà Nội,Bắc,Quận Hai Bà Trưng
+920590,Tỉnh Kiên Giang,Nam,Huyện Kiên Hải
+480591,Tỉnh Hà Tĩnh,Trung,Huyện Nghi Xuân
+180592,Thành phố Hải Phòng,Bắc,Quận Lê Chân
+580593,Tỉnh Kon Tum,Trung,Huyện Đắk Hà
+100594,Thành phố Hà Nội,Bắc,Quận Hoàn Kiếm
+220595,Tỉnh Bắc Ninh,Bắc,Huyện Yên Phong
+820596,Tỉnh Bình Dương,Nam,Thành phố Thuận An
+630597,Tỉnh Đắk Lắk,Trung,Huyện Lắk
+950598,Tỉnh Sóc Trăng,Nam,Thị xã Vĩnh Châu
+630599,Tỉnh Đắk Lắk,Trung,Thành phố Buôn Ma Thuột
+560600,Thành phố Huế,Trung,Huyện Quảng Điền
+700601,Thành phố Hồ Chí Minh,Nam,Quận 12
+880602,Tỉnh An Giang,Nam,Thành phố Long Xuyên
+810603,Tỉnh Đồng Nai,Nam,Huyện Vĩnh Cửu
+900604,Thành phố Cần Thơ,Nam,Huyện Thới Lai
+700605,Thành phố Hồ Chí Minh,Nam,Thành phố Thủ Đức
+930606,Tỉnh Bến Tre,Nam,Huyện Mỏ Cày Nam
+310607,Tỉnh Hà Giang,Bắc,Huyện Quản Bạ
+810608,Tỉnh Đồng Nai,Nam,Huyện Thống Nhất
+460609,Tỉnh Nghệ An,Trung,Huyện Hưng Nguyên
+590610,Tỉnh Bình Định,Trung,Huyện Tuy Phước
+670611,Tỉnh Lâm Đồng,Trung,Huyện Đạ Huoai
+910612,Tỉnh Hậu Giang,Nam,Huyện Long Mỹ
+960613,Tỉnh Bạc Liêu,Nam,Huyện Hồng Dân
+170614,Tỉnh Hải Dương,Bắc,Thị xã Kinh Môn
+810615,Tỉnh Đồng Nai,Nam,Huyện Thống Nhất
+790616,Tỉnh Bà Rịa - Vũng Tàu,Nam,Thành phố Bà Rịa
+180617,Thành phố Hải Phòng,Bắc,Huyện Cát Hải
+270618,Tỉnh Cao Bằng,Bắc,Huyện Bảo Lạc
+100619,Thành phố Hà Nội,Bắc,Huyện Gia Lâm
+700620,Thành phố Hồ Chí Minh,Nam,Quận Tân Phú
+550621,Thành phố Đà Nẵng,Trung,Quận Thanh Khê
+960622,Tỉnh Bạc Liêu,Nam,Huyện Phước Long
+520623,Tỉnh Quảng Trị,Trung,Huyện Vĩnh Linh
+950624,Tỉnh Sóc Trăng,Nam,Huyện Long Phú
+440625,Tỉnh Thanh Hóa,Trung,Huyện Triệu Sơn
+700626,Thành phố Hồ Chí Minh,Nam,Quận 11
+100627,Thành phố Hà Nội,Bắc,Huyện Thạch Thất
+620628,Tỉnh Phú Yên,Trung,Thành phố Tuy Hoà
+700629,Thành phố Hồ Chí Minh,Nam,Quận 5
+920630,Tỉnh Kiên Giang,Nam,Huyện An Minh
+700631,Thành phố Hồ Chí Minh,Nam,Huyện Hóc Môn
+100632,Thành phố Hà Nội,Bắc,Huyện Đông Anh
+400633,Tỉnh Hà Nam,Bắc,Thị xã Duy Tiên
+100634,Thành phố Hà Nội,Bắc,Huyện Thanh Trì
+100635,Thành phố Hà Nội,Bắc,Huyện Mỹ Đức
+820636,Tỉnh Bình Dương,Nam,Thành phố Thủ Dầu Một
+810637,Tỉnh Đồng Nai,Nam,Thành phố Long Khánh
+700638,Thành phố Hồ Chí Minh,Nam,Quận Tân Bình
+930639,Tỉnh Bến Tre,Nam,Huyện Châu Thành
+810640,Tỉnh Đồng Nai,Nam,Huyện Long Thành
+700641,Thành phố Hồ Chí Minh,Nam,Quận 5
+100642,Thành phố Hà Nội,Bắc,Huyện Thanh Trì
+200643,Tỉnh Quảng Ninh,Bắc,Huyện Tiên Yên
+630644,Tỉnh Đắk Lắk,Trung,Huyện Ea H'leo
+860645,Tỉnh Tiền Giang,Nam,Huyện Cai Lậy
+100646,Thành phố Hà Nội,Bắc,Quận Hoàn Kiếm
+560647,Tỉnh Quảng Nam,Trung,Huyện Tây Giang
+820648,Tỉnh Bình Dương,Nam,Thành phố Thủ Dầu Một
+100649,Thành phố Hà Nội,Bắc,Quận Thanh Xuân
+440650,Tỉnh Thanh Hóa,Trung,Huyện Lang Chánh
+870651,Tỉnh Đồng Tháp,Nam,Huyện Hồng Ngự
+840652,Tỉnh Tây Ninh,Nam,Thị xã Hòa Thành
+200653,Tỉnh Quảng Ninh,Bắc,Huyện Ba Chẽ
+860654,Tỉnh Tiền Giang,Nam,Thành phố Mỹ Tho
+180655,Thành phố Hải Phòng,Bắc,Huyện Cát Hải
+860656,Tỉnh Tiền Giang,Nam,Thành phố Gò Công
+180657,Thành phố Hải Phòng,Bắc,Quận Hồng Bàng
+800658,Tỉnh Bình Thuận,Trung,Huyện Hàm Tân
+440659,Tỉnh Thanh Hóa,Trung,Thành phố Sầm Sơn
+280660,Tỉnh Vĩnh Phúc,Bắc,Huyện Vĩnh Tường
+890661,Tỉnh Vĩnh Long,Nam,Huyện Tam Bình
+360662,Tỉnh Sơn La,Bắc,Huyện Vân Hồ
+100663,Thành phố Hà Nội,Bắc,Huyện Thạch Thất
+180664,Thành phố Hải Phòng,Bắc,Huyện Vĩnh Bảo
+810665,Tỉnh Đồng Nai,Nam,Huyện Tân Phú
+700666,Thành phố Hồ Chí Minh,Nam,Quận 8
+970667,Tỉnh Cà Mau,Nam,Huyện Phú Tân
+170668,Tỉnh Hải Dương,Bắc,Huyện Thanh Miện
+440669,Tỉnh Thanh Hóa,Trung,Huyện Yên Định
+960670,Tỉnh Bắc Kạn,Bắc,Huyện Bạch Thông
+660671,Tỉnh Ninh Thuận,Trung,Huyện Bác Ái
+970672,Tỉnh Cà Mau,Nam,Huyện Năm Căn
+820673,Tỉnh Bình Dương,Nam,Thành phố Thuận An
+580674,Tỉnh Kon Tum,Trung,Huyện Đắk Tô
+430675,Tỉnh Ninh Bình,Bắc,Huyện Kim Sơn
+920676,Tỉnh Kiên Giang,Nam,Thành phố Rạch Giá
+550677,Thành phố Đà Nẵng,Trung,Quận Sơn Trà
+960678,Tỉnh Bắc Kạn,Bắc,Huyện Ba Bể
+410679,Tỉnh Thái Bình,Bắc,Huyện Hưng Hà
+100680,Thành phố Hà Nội,Bắc,Huyện Ba Vì
+350681,Tỉnh Hoà Bình,Bắc,Huyện Cao Phong
+100682,Thành phố Hà Nội,Bắc,Quận Cầu Giấy
+480683,Tỉnh Hà Tĩnh,Trung,Huyện Kỳ Anh
+630684,Tỉnh Đắk Lắk,Trung,Huyện Cư Kuin
+180685,Thành phố Hải Phòng,Bắc,Huyện Vĩnh Bảo
+440686,Tỉnh Thanh Hóa,Trung,Thị xã Nghi Sơn
+900687,Thành phố Cần Thơ,Nam,Huyện Phong Điền
+790688,Tỉnh Bà Rịa - Vũng Tàu,Nam,Huyện Xuyên Mộc
+570689,Tỉnh Quảng Ngãi,Trung,Thị xã Đức Phổ
+170690,Tỉnh Hải Dương,Bắc,Thành phố Hải Dương
+870691,Tỉnh Đồng Tháp,Nam,Huyện Tháp Mười
+200692,Tỉnh Quảng Ninh,Bắc,Huyện Tiên Yên
+180693,Thành phố Hải Phòng,Bắc,Thành phố Thuỷ Nguyên
+880694,Tỉnh An Giang,Nam,Huyện Châu Phú
+560695,Tỉnh Quảng Nam,Trung,Huyện Phú Ninh
+810696,Tỉnh Đồng Nai,Nam,Huyện Xuân Lộc
+800697,Tỉnh Bình Thuận,Trung,Huyện Phú Quí
+670698,Tỉnh Lâm Đồng,Trung,Huyện Đạ Huoai
+180699,Thành phố Hải Phòng,Bắc,Quận Hồng Bàng
+200700,Tỉnh Quảng Ninh,Bắc,Thị xã Quảng Yên
+180701,Thành phố Hải Phòng,Bắc,Quận Dương Kinh
+330702,Tỉnh Lào Cai,Bắc,Thị xã Sa Pa
+940703,Tỉnh Trà Vinh,Nam,Huyện Càng Long
+220704,Tỉnh Bắc Ninh,Bắc,Huyện Gia Bình
+620705,Tỉnh Phú Yên,Trung,Huyện Tây Hoà
+700706,Thành phố Hồ Chí Minh,Nam,Quận 10
+700707,Thành phố Hồ Chí Minh,Nam,Thành phố Thủ Đức
+460708,Tỉnh Nghệ An,Trung,Huyện Nghi Lộc
+560709,Thành phố Huế,Trung,Thị xã Phong Điền
+970710,Tỉnh Cà Mau,Nam,Huyện Trần Văn Thời
+840711,Tỉnh Tây Ninh,Nam,Thị xã Trảng Bàng
+700712,Thành phố Hồ Chí Minh,Nam,Quận 7
+870713,Tỉnh Đồng Tháp,Nam,Huyện Châu Thành
+700714,Thành phố Hồ Chí Minh,Nam,Quận 3
+360715,Tỉnh Sơn La,Bắc,Huyện Sông Mã
+620716,Tỉnh Phú Yên,Trung,Huyện Tây Hoà
+100717,Thành phố Hà Nội,Bắc,Huyện Phú Xuyên
+670718,Tỉnh Lâm Đồng,Trung,Huyện Bảo Lâm
+900719,Thành phố Cần Thơ,Nam,Huyện Cờ Đỏ
+560720,Tỉnh Quảng Nam,Trung,Thành phố Tam Kỳ
+460721,Tỉnh Nghệ An,Trung,Huyện Anh Sơn
+100722,Thành phố Hà Nội,Bắc,Huyện Sóc Sơn
+900723,Thành phố Cần Thơ,Nam,Huyện Thới Lai
+100724,Thành phố Hà Nội,Bắc,Huyện Ứng Hòa
+100725,Thành phố Hà Nội,Bắc,Huyện Gia Lâm
+220726,Tỉnh Bắc Giang,Bắc,Huyện Lạng Giang
+100727,Thành phố Hà Nội,Bắc,Thị xã Sơn Tây
+510728,Tỉnh Quảng Bình,Trung,Thành Phố Đồng Hới
+560729,Tỉnh Quảng Nam,Trung,Huyện Đông Giang
+180730,Thành phố Hải Phòng,Bắc,Quận Kiến An
+100731,Thành phố Hà Nội,Bắc,Huyện Thanh Trì
+310732,Tỉnh Hà Giang,Bắc,Huyện Đồng Văn
+420733,Tỉnh Nam Định,Bắc,Huyện Giao Thủy
+100734,Thành phố Hà Nội,Bắc,Quận Hà Đông
+820735,Tỉnh Bình Dương,Nam,Thành phố Dĩ An
+350736,Tỉnh Hoà Bình,Bắc,Huyện Yên Thủy
+180737,Thành phố Hải Phòng,Bắc,Quận Ngô Quyền
+440738,Tỉnh Thanh Hóa,Trung,Thành phố Thanh Hóa
+440739,Tỉnh Thanh Hóa,Trung,Huyện Như Xuân
+100740,Thành phố Hà Nội,Bắc,Quận Ba Đình
+310741,Tỉnh Hà Giang,Bắc,Huyện Mèo Vạc
+860742,Tỉnh Tiền Giang,Nam,Huyện Tân Phú Đông
+100743,Thành phố Hà Nội,Bắc,Quận Ba Đình
+550744,Thành phố Đà Nẵng,Trung,Huyện Hòa Vang
+550745,Thành phố Đà Nẵng,Trung,Quận Thanh Khê
+180746,Thành phố Hải Phòng,Bắc,Huyện An Lão
+460747,Tỉnh Nghệ An,Trung,Huyện Con Cuông
+700748,Thành phố Hồ Chí Minh,Nam,Quận Phú Nhuận
+850749,Tỉnh Long An,Nam,Huyện Mộc Hóa
+290750,Tỉnh Phú Thọ,Bắc,Huyện Yên Lập
+180751,Thành phố Hải Phòng,Bắc,Quận Dương Kinh
+200752,Tỉnh Quảng Ninh,Bắc,Huyện Cô Tô
+560753,Thành phố Huế,Trung,Thị xã Hương Trà
+820754,Tỉnh Bình Dương,Nam,Huyện Dầu Tiếng
+240755,Tỉnh Lạng Sơn,Bắc,Huyện Đình Lập
+180756,Thành phố Hải Phòng,Bắc,Huyện An Lão
+920757,Tỉnh Kiên Giang,Nam,Huyện Giang Thành
+100758,Thành phố Hà Nội,Bắc,Huyện Thanh Trì
+510759,Tỉnh Quảng Bình,Trung,Huyện Quảng Ninh
+810760,Tỉnh Đồng Nai,Nam,Thành phố Biên Hòa
+330761,Tỉnh Lào Cai,Bắc,Huyện Mường Khương
+100762,Thành phố Hà Nội,Bắc,Quận Nam Từ Liêm
+960763,Tỉnh Bắc Kạn,Bắc,Huyện Chợ Mới
+920764,Tỉnh Kiên Giang,Nam,Huyện Hòn Đất
+100765,Thành phố Hà Nội,Bắc,Quận Tây Hồ
+320766,Tỉnh Yên Bái,Bắc,Thành phố Yên Bái
+100767,Thành phố Hà Nội,Bắc,Quận Thanh Xuân
+310768,Tỉnh Hà Giang,Bắc,Thành phố Hà Giang
+630769,Tỉnh Đắk Lắk,Trung,Thành phố Buôn Ma Thuột
+200770,Tỉnh Quảng Ninh,Bắc,Huyện Cô Tô
+650771,Tỉnh Khánh Hòa,Trung,Thị xã Ninh Hòa
+800772,Tỉnh Bình Thuận,Trung,Huyện Hàm Tân
+850773,Tỉnh Long An,Nam,Huyện Cần Đước
+100774,Thành phố Hà Nội,Bắc,Quận Hoàn Kiếm
+860775,Tỉnh Tiền Giang,Nam,Thành phố Gò Công
+600776,Tỉnh Gia Lai,Trung,Huyện Chư Pưh
+380777,Tỉnh Điện Biên,Bắc,Huyện Tuần Giáo
+700778,Thành phố Hồ Chí Minh,Nam,Quận Tân Bình
+860779,Tỉnh Tiền Giang,Nam,Huyện Tân Phước
+290780,Tỉnh Phú Thọ,Bắc,Thị xã Phú Thọ
+920781,Tỉnh Kiên Giang,Nam,Huyện Hòn Đất
+480782,Tỉnh Hà Tĩnh,Trung,Thị xã Kỳ Anh
+600783,Tỉnh Gia Lai,Trung,Thị xã An Khê
+960784,Tỉnh Bạc Liêu,Nam,Huyện Hồng Dân
+160785,Tỉnh Hưng Yên,Bắc,Huyện Phù Cừ
+700786,Thành phố Hồ Chí Minh,Nam,Quận Bình Tân
+180787,Thành phố Hải Phòng,Bắc,Quận Đồ Sơn
+700788,Thành phố Hồ Chí Minh,Nam,Quận 4
+580789,Tỉnh Kon Tum,Trung,Huyện Tu Mơ Rông
+250790,Tỉnh Thái Nguyên,Bắc,Thành phố Phổ Yên
+440791,Tỉnh Thanh Hóa,Trung,Huyện Hậu Lộc
+180792,Thành phố Hải Phòng,Bắc,Quận Đồ Sơn
+100793,Thành phố Hà Nội,Bắc,Huyện Hoài Đức
+100794,Thành phố Hà Nội,Bắc,Quận Thanh Xuân
+180795,Thành phố Hải Phòng,Bắc,Huyện Cát Hải
+100796,Thành phố Hà Nội,Bắc,Quận Đống Đa
+380797,Tỉnh Điện Biên,Bắc,Huyện Mường Ảng
+810798,Tỉnh Đồng Nai,Nam,Huyện Định Quán
+820799,Tỉnh Bình Dương,Nam,Huyện Bắc Tân Uyên
+810800,Tỉnh Đồng Nai,Nam,Huyện Long Thành
+180801,Thành phố Hải Phòng,Bắc,Quận Đồ Sơn
+890802,Tỉnh Vĩnh Long,Nam,Huyện Bình Tân
+580803,Tỉnh Kon Tum,Trung,Huyện Ngọc Hồi
+270804,Tỉnh Cao Bằng,Bắc,Huyện Trùng Khánh
+300805,Tỉnh Tuyên Quang,Bắc,Huyện Chiêm Hóa
+820806,Tỉnh Bình Dương,Nam,Huyện Phú Giáo
+390807,Tỉnh Lai Châu,Bắc,Huyện Than Uyên
+550808,Thành phố Đà Nẵng,Trung,Huyện Hòa Vang
+970809,Tỉnh Cà Mau,Nam,Huyện U Minh
+100810,Thành phố Hà Nội,Bắc,Quận Hoàn Kiếm
+100811,Thành phố Hà Nội,Bắc,Quận Cầu Giấy
+970812,Tỉnh Cà Mau,Nam,Huyện Thới Bình
+800813,Tỉnh Bình Thuận,Trung,Huyện Bắc Bình
+270814,Tỉnh Cao Bằng,Bắc,Huyện Hạ Lang
+870815,Tỉnh Đồng Tháp,Nam,Huyện Tháp Mười
+940816,Tỉnh Trà Vinh,Nam,Huyện Duyên Hải
+570817,Tỉnh Quảng Ngãi,Trung,Huyện Sơn Tây
+630818,Tỉnh Đắk Lắk,Trung,Thị xã Buôn Hồ
+280819,Tỉnh Vĩnh Phúc,Bắc,Huyện Yên Lạc
+100820,Thành phố Hà Nội,Bắc,Huyện Thanh Trì
+580821,Tỉnh Kon Tum,Trung,Huyện Ngọc Hồi
+170822,Tỉnh Hải Dương,Bắc,Huyện Tứ Kỳ
+830823,Tỉnh Bình Phước,Nam,Huyện Bù Đăng
+700824,Thành phố Hồ Chí Minh,Nam,Huyện Cần Giờ
+100825,Thành phố Hà Nội,Bắc,Quận Cầu Giấy
+580826,Tỉnh Kon Tum,Trung,Huyện Kon Plông
+200827,Tỉnh Quảng Ninh,Bắc,Thành phố Cẩm Phả
+940828,Tỉnh Trà Vinh,Nam,Thành phố Trà Vinh
+290829,Tỉnh Phú Thọ,Bắc,Thành phố Việt Trì
+600830,Tỉnh Gia Lai,Trung,Huyện Kông Chro
+590831,Tỉnh Bình Định,Trung,Huyện Tuy Phước
+440832,Tỉnh Thanh Hóa,Trung,Thành phố Sầm Sơn
+820833,Tỉnh Bình Dương,Nam,Thành phố Thủ Dầu Một
+810834,Tỉnh Đồng Nai,Nam,Huyện Định Quán
+650835,Tỉnh Khánh Hòa,Trung,Huyện Cam Lâm
+700836,Thành phố Hồ Chí Minh,Nam,Quận 1
+960837,Tỉnh Bạc Liêu,Nam,Thành phố Bạc Liêu
+440838,Tỉnh Thanh Hóa,Trung,Huyện Quảng Xương
+560839,Tỉnh Quảng Nam,Trung,Huyện Tây Giang
+100840,Thành phố Hà Nội,Bắc,Quận Long Biên
+700841,Thành phố Hồ Chí Minh,Nam,Quận 4
+560842,Tỉnh Quảng Nam,Trung,Huyện Quế Sơn
+440843,Tỉnh Thanh Hóa,Trung,Huyện Yên Định
+100844,Thành phố Hà Nội,Bắc,Huyện Thanh Oai
+890845,Tỉnh Vĩnh Long,Nam,Huyện Bình Tân
+440846,Tỉnh Thanh Hóa,Trung,Thị xã Bỉm Sơn
+820847,Tỉnh Bình Dương,Nam,Huyện Dầu Tiếng
+330848,Tỉnh Lào Cai,Bắc,Huyện Bát Xát
+900849,Thành phố Cần Thơ,Nam,Huyện Thới Lai
+360850,Tỉnh Sơn La,Bắc,Huyện Thuận Châu
+350851,Tỉnh Hoà Bình,Bắc,Huyện Đà Bắc
+860852,Tỉnh Tiền Giang,Nam,Huyện Châu Thành
+880853,Tỉnh An Giang,Nam,Huyện Châu Thành
+250854,Tỉnh Thái Nguyên,Bắc,Huyện Phú Lương
+520855,Tỉnh Quảng Trị,Trung,Huyện Cam Lộ
+810856,Tỉnh Đồng Nai,Nam,Huyện Thống Nhất
+940857,Tỉnh Trà Vinh,Nam,Huyện Cầu Ngang
+420858,Tỉnh Nam Định,Bắc,Huyện Vụ Bản
+560859,Tỉnh Quảng Nam,Trung,Huyện Đại Lộc
+810860,Tỉnh Đồng Nai,Nam,Huyện Xuân Lộc
+810861,Tỉnh Đồng Nai,Nam,Huyện Thống Nhất
+700862,Thành phố Hồ Chí Minh,Nam,Thành phố Thủ Đức
+650863,Tỉnh Khánh Hòa,Trung,Huyện Khánh Vĩnh
+100864,Thành phố Hà Nội,Bắc,Huyện Ứng Hòa
+880865,Tỉnh An Giang,Nam,Thành phố Long Xuyên
+930866,Tỉnh Bến Tre,Nam,Huyện Châu Thành
+700867,Thành phố Hồ Chí Minh,Nam,Quận 4
+100868,Thành phố Hà Nội,Bắc,Huyện Phú Xuyên
+350869,Tỉnh Hoà Bình,Bắc,Huyện Mai Châu
+810870,Tỉnh Đồng Nai,Nam,Huyện Xuân Lộc
+100871,Thành phố Hà Nội,Bắc,Quận Hai Bà Trưng
+950872,Tỉnh Sóc Trăng,Nam,Thị xã Ngã Năm
+420873,Tỉnh Nam Định,Bắc,Thành phố Nam Định
+810874,Tỉnh Đồng Nai,Nam,Huyện Vĩnh Cửu
+890875,Tỉnh Vĩnh Long,Nam,Thị xã Bình Minh
+440876,Tỉnh Thanh Hóa,Trung,Thành phố Thanh Hóa
+180877,Thành phố Hải Phòng,Bắc,Quận Dương Kinh
+600878,Tỉnh Gia Lai,Trung,Huyện Ia Grai
+660879,Tỉnh Ninh Thuận,Trung,Huyện Thuận Nam
+440880,Tỉnh Thanh Hóa,Trung,Huyện Thọ Xuân
+580881,Tỉnh Kon Tum,Trung,Huyện Ia H' Drai
+900882,Thành phố Cần Thơ,Nam,Quận Ô Môn
+520883,Tỉnh Quảng Trị,Trung,Huyện Gio Linh
+320884,Tỉnh Yên Bái,Bắc,Huyện Yên Bình
+420885,Tỉnh Nam Định,Bắc,Thành phố Nam Định
+440886,Tỉnh Thanh Hóa,Trung,Thành phố Thanh Hóa
+270887,Tỉnh Cao Bằng,Bắc,Huyện Thạch An
+380888,Tỉnh Điện Biên,Bắc,Huyện Tuần Giáo
+820889,Tỉnh Bình Dương,Nam,Huyện Dầu Tiếng
+180890,Thành phố Hải Phòng,Bắc,Huyện Tiên Lãng
+900891,Thành phố Cần Thơ,Nam,Huyện Cờ Đỏ
+220892,Tỉnh Bắc Giang,Bắc,Thành phố Bắc Giang
+100893,Thành phố Hà Nội,Bắc,Huyện Phú Xuyên
+790894,Tỉnh Bà Rịa - Vũng Tàu,Nam,Huyện Long Đất
+940895,Tỉnh Trà Vinh,Nam,Huyện Duyên Hải
+220896,Tỉnh Bắc Ninh,Bắc,Huyện Yên Phong
+350897,Tỉnh Hoà Bình,Bắc,Huyện Cao Phong
+360898,Tỉnh Sơn La,Bắc,Huyện Sông Mã
+560899,Tỉnh Quảng Nam,Trung,Huyện Phước Sơn
+520900,Tỉnh Quảng Trị,Trung,Huyện Đa Krông
+290901,Tỉnh Phú Thọ,Bắc,Huyện Yên Lập
+100902,Thành phố Hà Nội,Bắc,Quận Nam Từ Liêm
+560903,Thành phố Huế,Trung,Huyện A Lưới
+900904,Thành phố Cần Thơ,Nam,Huyện Phong Điền
+670905,Tỉnh Lâm Đồng,Trung,Huyện Bảo Lâm
+550906,Thành phố Đà Nẵng,Trung,Quận Sơn Trà
+310907,Tỉnh Hà Giang,Bắc,Thành phố Hà Giang
+220908,Tỉnh Bắc Giang,Bắc,Thị xã Chũ
+170909,Tỉnh Hải Dương,Bắc,Huyện Tứ Kỳ
+700910,Thành phố Hồ Chí Minh,Nam,Quận Gò Vấp
+940911,Tỉnh Trà Vinh,Nam,Huyện Tiểu Cần
+870912,Tỉnh Đồng Tháp,Nam,Huyện Lai Vung
+960913,Tỉnh Bạc Liêu,Nam,Huyện Hồng Dân
+950914,Tỉnh Sóc Trăng,Nam,Huyện Trần Đề
+900915,Thành phố Cần Thơ,Nam,Huyện Cờ Đỏ
+100916,Thành phố Hà Nội,Bắc,Huyện Phúc Thọ
+960917,Tỉnh Bắc Kạn,Bắc,Huyện Chợ Đồn
+180918,Thành phố Hải Phòng,Bắc,Quận Lê Chân
+590919,Tỉnh Bình Định,Trung,Huyện Tuy Phước
+100920,Thành phố Hà Nội,Bắc,Huyện Thường Tín
+850921,Tỉnh Long An,Nam,Huyện Bến Lức
+600922,Tỉnh Gia Lai,Trung,Huyện Krông Pa
+570923,Tỉnh Quảng Ngãi,Trung,Huyện Lý Sơn
+380924,Tỉnh Điện Biên,Bắc,Huyện Mường Ảng
+290925,Tỉnh Phú Thọ,Bắc,Thành phố Việt Trì
+380926,Tỉnh Điện Biên,Bắc,Huyện Mường Chà
+850927,Tỉnh Long An,Nam,Huyện Châu Thành
+800928,Tỉnh Bình Thuận,Trung,Huyện Bắc Bình
+810929,Tỉnh Đồng Nai,Nam,Huyện Cẩm Mỹ
+170930,Tỉnh Hải Dương,Bắc,Huyện Thanh Miện
+400931,Tỉnh Hà Nam,Bắc,Thành phố Phủ Lý
+440932,Tỉnh Thanh Hóa,Trung,Huyện Thạch Thành
+700933,Thành phố Hồ Chí Minh,Nam,Quận 12
+700934,Thành phố Hồ Chí Minh,Nam,Quận Tân Bình
+350935,Tỉnh Hoà Bình,Bắc,Huyện Yên Thủy
+900936,Thành phố Cần Thơ,Nam,Quận Cái Răng
+310937,Tỉnh Hà Giang,Bắc,Huyện Quang Bình
+870938,Tỉnh Đồng Tháp,Nam,Huyện Tam Nông
+100939,Thành phố Hà Nội,Bắc,Huyện Phú Xuyên
+290940,Tỉnh Phú Thọ,Bắc,Huyện Thanh Sơn
+850941,Tỉnh Long An,Nam,Huyện Bến Lức
+360942,Tỉnh Sơn La,Bắc,Huyện Mường La
+440943,Tỉnh Thanh Hóa,Trung,Huyện Hoằng Hóa
+480944,Tỉnh Hà Tĩnh,Trung,Huyện Hương Khê
+220945,Tỉnh Bắc Giang,Bắc,Huyện Tân Yên
+810946,Tỉnh Đồng Nai,Nam,Thành phố Biên Hòa
+850947,Tỉnh Long An,Nam,Huyện Châu Thành
+940948,Tỉnh Trà Vinh,Nam,Huyện Càng Long
+180949,Thành phố Hải Phòng,Bắc,Huyện Tiên Lãng
+570950,Tỉnh Quảng Ngãi,Trung,Thành phố Quảng Ngãi
+220951,Tỉnh Bắc Giang,Bắc,Huyện Lục Ngạn
+220952,Tỉnh Bắc Giang,Bắc,Huyện Tân Yên
+380953,Tỉnh Điện Biên,Bắc,Huyện Tủa Chùa
+900954,Thành phố Cần Thơ,Nam,Quận Bình Thuỷ
+890955,Tỉnh Vĩnh Long,Nam,Thị xã Bình Minh
+700956,Thành phố Hồ Chí Minh,Nam,Quận Tân Phú
+560957,Tỉnh Quảng Nam,Trung,Thị xã Điện Bàn
+550958,Thành phố Đà Nẵng,Trung,Quận Hải Châu
+560959,Tỉnh Quảng Nam,Trung,Huyện Phú Ninh
+570960,Tỉnh Quảng Ngãi,Trung,Huyện Sơn Tây
+460961,Tỉnh Nghệ An,Trung,Huyện Diễn Châu
+270962,Tỉnh Cao Bằng,Bắc,Huyện Thạch An
+270963,Tỉnh Cao Bằng,Bắc,Huyện Trùng Khánh
+900964,Thành phố Cần Thơ,Nam,Huyện Vĩnh Thạnh
+560965,Thành phố Huế,Trung,Huyện Phú Lộc
+900966,Thành phố Cần Thơ,Nam,Huyện Cờ Đỏ
+380967,Tỉnh Điện Biên,Bắc,Huyện Điện Biên
+590968,Tỉnh Bình Định,Trung,Huyện Vân Canh
+350969,Tỉnh Hoà Bình,Bắc,Huyện Lạc Thủy
+290970,Tỉnh Phú Thọ,Bắc,Thành phố Việt Trì
+100971,Thành phố Hà Nội,Bắc,Quận Thanh Xuân
+310972,Tỉnh Hà Giang,Bắc,Huyện Xín Mần
+920973,Tỉnh Kiên Giang,Nam,Huyện Kiên Lương
+180974,Thành phố Hải Phòng,Bắc,Quận Dương Kinh
+600975,Tỉnh Gia Lai,Trung,Huyện Chư Păh
+520976,Tỉnh Quảng Trị,Trung,Huyện Vĩnh Linh
+440977,Tỉnh Thanh Hóa,Trung,Huyện Quan Sơn
+570978,Tỉnh Quảng Ngãi,Trung,Huyện Bình Sơn
+360979,Tỉnh Sơn La,Bắc,Huyện Vân Hồ
+960980,Tỉnh Bạc Liêu,Nam,Huyện Đông Hải
+700981,Thành phố Hồ Chí Minh,Nam,Huyện Củ Chi
+810982,Tỉnh Đồng Nai,Nam,Huyện Xuân Lộc
+520983,Tỉnh Quảng Trị,Trung,Huyện Đa Krông
+330984,Tỉnh Lào Cai,Bắc,Huyện Bảo Thắng
+920985,Tỉnh Kiên Giang,Nam,Huyện Châu Thành
+180986,Thành phố Hải Phòng,Bắc,Huyện Vĩnh Bảo
+100987,Thành phố Hà Nội,Bắc,Huyện Thanh Trì
+180988,Thành phố Hải Phòng,Bắc,Huyện Vĩnh Bảo
+700989,Thành phố Hồ Chí Minh,Nam,Quận 11
+630990,Tỉnh Đắk Lắk,Trung,Huyện Ea H'leo
+790991,Tỉnh Bà Rịa - Vũng Tàu,Nam,Huyện Châu Đức
+700992,Thành phố Hồ Chí Minh,Nam,Quận 11
+250993,Tỉnh Thái Nguyên,Bắc,Huyện Phú Lương
+920994,Tỉnh Kiên Giang,Nam,Huyện An Biên
+460995,Tỉnh Nghệ An,Trung,Huyện Nghi Lộc
+640996,Tỉnh Đắk Nông,Trung,Huyện Đắk Mil
+100997,Thành phố Hà Nội,Bắc,Quận Ba Đình
+970998,Tỉnh Cà Mau,Nam,Huyện Thới Bình
+220999,Tỉnh Bắc Ninh,Bắc,Thành phố Từ Sơn
+101000,Thành phố Hà Nội,Bắc,Quận Hà Đông
+511001,Tỉnh Quảng Bình,Trung,Huyện Quảng Trạch
+271002,Tỉnh Cao Bằng,Bắc,Huyện Hoà An
+331003,Tỉnh Lào Cai,Bắc,Huyện Bắc Hà
+631004,Tỉnh Đắk Lắk,Trung,Huyện Krông Pắc
+431005,Tỉnh Ninh Bình,Bắc,Huyện Yên Mô
+921006,Tỉnh Kiên Giang,Nam,Huyện Giồng Riềng
+181007,Thành phố Hải Phòng,Bắc,Quận Dương Kinh
+811008,Tỉnh Đồng Nai,Nam,Huyện Định Quán
+511009,Tỉnh Quảng Bình,Trung,Huyện Lệ Thủy
+831010,Tỉnh Bình Phước,Nam,Huyện Bù Đốp
+581011,Tỉnh Kon Tum,Trung,Huyện Sa Thầy
+521012,Tỉnh Quảng Trị,Trung,Huyện Cồn Cỏ
+901013,Thành phố Cần Thơ,Nam,Huyện Vĩnh Thạnh
+181014,Thành phố Hải Phòng,Bắc,Huyện Vĩnh Bảo
+361015,Tỉnh Sơn La,Bắc,Huyện Quỳnh Nhai
+821016,Tỉnh Bình Dương,Nam,Thành phố Thủ Dầu Một
+851017,Tỉnh Long An,Nam,Huyện Bến Lức
+101018,Thành phố Hà Nội,Bắc,Huyện Đông Anh
+481019,Tỉnh Hà Tĩnh,Trung,Huyện Hương Khê
+871020,Tỉnh Đồng Tháp,Nam,Thành phố Sa Đéc
+791021,Tỉnh Bà Rịa - Vũng Tàu,Nam,Thành phố Bà Rịa
+971022,Tỉnh Cà Mau,Nam,Huyện U Minh
+571023,Tỉnh Quảng Ngãi,Trung,Huyện Bình Sơn
+831024,Tỉnh Bình Phước,Nam,Huyện Bù Đốp
+181025,Thành phố Hải Phòng,Bắc,Quận Ngô Quyền
+901026,Thành phố Cần Thơ,Nam,Quận Thốt Nốt
+411027,Tỉnh Thái Bình,Bắc,Huyện Đông Hưng
+811028,Tỉnh Đồng Nai,Nam,Huyện Long Thành
+441029,Tỉnh Thanh Hóa,Trung,Huyện Ngọc Lặc
+621030,Tỉnh Phú Yên,Trung,Huyện Tây Hoà
+811031,Tỉnh Đồng Nai,Nam,Huyện Vĩnh Cửu
+551032,Thành phố Đà Nẵng,Trung,Huyện Hoàng Sa
+881033,Tỉnh An Giang,Nam,Thị xã Tân Châu
+441034,Tỉnh Thanh Hóa,Trung,Huyện Quảng Xương
+671035,Tỉnh Lâm Đồng,Trung,Huyện Lạc Dương
+181036,Thành phố Hải Phòng,Bắc,Huyện Vĩnh Bảo
+441037,Tỉnh Thanh Hóa,Trung,Huyện Yên Định
+461038,Tỉnh Nghệ An,Trung,Huyện Hưng Nguyên
+271039,Tỉnh Cao Bằng,Bắc,Huyện Trùng Khánh
+101040,Thành phố Hà Nội,Bắc,Huyện Thanh Oai
+841041,Tỉnh Tây Ninh,Nam,Huyện Tân Biên
+831042,Tỉnh Bình Phước,Nam,Thành phố Đồng Xoài
+831043,Tỉnh Bình Phước,Nam,Huyện Bù Đăng
+101044,Thành phố Hà Nội,Bắc,Quận Đống Đa
+181045,Thành phố Hải Phòng,Bắc,Quận An Dương
+351046,Tỉnh Hoà Bình,Bắc,Thành phố Hòa Bình
+701047,Thành phố Hồ Chí Minh,Nam,Quận Phú Nhuận
+861048,Tỉnh Tiền Giang,Nam,Huyện Gò Công Tây
+221049,Tỉnh Bắc Giang,Bắc,Huyện Lạng Giang
+841050,Tỉnh Tây Ninh,Nam,Huyện Tân Biên
+271051,Tỉnh Cao Bằng,Bắc,Huyện Hoà An
+281052,Tỉnh Vĩnh Phúc,Bắc,Huyện Sông Lô
+961053,Tỉnh Bắc Kạn,Bắc,Huyện Chợ Mới
+221054,Tỉnh Bắc Ninh,Bắc,Huyện Lương Tài
+841055,Tỉnh Tây Ninh,Nam,Thị xã Trảng Bàng
+881056,Tỉnh An Giang,Nam,Thị xã Tịnh Biên
+351057,Tỉnh Hoà Bình,Bắc,Huyện Cao Phong
+571058,Tỉnh Quảng Ngãi,Trung,Huyện Ba Tơ
+821059,Tỉnh Bình Dương,Nam,Thành phố Thuận An
+901060,Thành phố Cần Thơ,Nam,Huyện Cờ Đỏ
+601061,Tỉnh Gia Lai,Trung,Huyện Mang Yang
+291062,Tỉnh Phú Thọ,Bắc,Thị xã Phú Thọ
+631063,Tỉnh Đắk Lắk,Trung,Huyện Cư M'gar
+181064,Thành phố Hải Phòng,Bắc,Quận Dương Kinh
+951065,Tỉnh Sóc Trăng,Nam,Huyện Cù Lao Dung
+441066,Tỉnh Thanh Hóa,Trung,Huyện Bá Thước
+821067,Tỉnh Bình Dương,Nam,Huyện Dầu Tiếng
+101068,Thành phố Hà Nội,Bắc,Quận Hai Bà Trưng
+441069,Tỉnh Thanh Hóa,Trung,Huyện Bá Thước
+941070,Tỉnh Trà Vinh,Nam,Huyện Cầu Kè
+601071,Tỉnh Gia Lai,Trung,Huyện Mang Yang
+481072,Tỉnh Hà Tĩnh,Trung,Thị xã Hồng Lĩnh
+901073,Thành phố Cần Thơ,Nam,Quận Ô Môn
+861074,Tỉnh Tiền Giang,Nam,Thành phố Gò Công
+181075,Thành phố Hải Phòng,Bắc,Quận Dương Kinh
+591076,Tỉnh Bình Định,Trung,Huyện An Lão
+551077,Thành phố Đà Nẵng,Trung,Quận Thanh Khê
+631078,Tỉnh Đắk Lắk,Trung,Huyện Krông Pắc
+181079,Thành phố Hải Phòng,Bắc,Huyện Kiến Thuỵ
+221080,Tỉnh Bắc Giang,Bắc,Huyện Yên Thế
+881081,Tỉnh An Giang,Nam,Huyện Chợ Mới
+921082,Tỉnh Kiên Giang,Nam,Huyện An Biên
+851083,Tỉnh Long An,Nam,Huyện Thạnh Hóa
+951084,Tỉnh Sóc Trăng,Nam,Huyện Mỹ Xuyên
+811085,Tỉnh Đồng Nai,Nam,Huyện Nhơn Trạch
+701086,Thành phố Hồ Chí Minh,Nam,Quận Gò Vấp
+701087,Thành phố Hồ Chí Minh,Nam,Quận 12
+561088,Thành phố Huế,Trung,Thị xã Hương Trà
+511089,Tỉnh Quảng Bình,Trung,Huyện Minh Hóa
+201090,Tỉnh Quảng Ninh,Bắc,Thành phố Đông Triều
+671091,Tỉnh Lâm Đồng,Trung,Thành phố Đà Lạt
+171092,Tỉnh Hải Dương,Bắc,Huyện Kim Thành
+291093,Tỉnh Phú Thọ,Bắc,Huyện Thanh Ba
+801094,Tỉnh Bình Thuận,Trung,Huyện Hàm Thuận Bắc
+441095,Tỉnh Thanh Hóa,Trung,Huyện Thường Xuân
+241096,Tỉnh Lạng Sơn,Bắc,Huyện Tràng Định
+701097,Thành phố Hồ Chí Minh,Nam,Quận 7
+861098,Tỉnh Tiền Giang,Nam,Huyện Gò Công Tây
+391099,Tỉnh Lai Châu,Bắc,Thành phố Lai Châu
+101100,Thành phố Hà Nội,Bắc,Quận Tây Hồ
+181101,Thành phố Hải Phòng,Bắc,Huyện Kiến Thuỵ
+701102,Thành phố Hồ Chí Minh,Nam,Quận 4
+851103,Tỉnh Long An,Nam,Huyện Tân Hưng
+961104,Tỉnh Bắc Kạn,Bắc,Huyện Chợ Mới
+701105,Thành phố Hồ Chí Minh,Nam,Quận Tân Phú
+311106,Tỉnh Hà Giang,Bắc,Huyện Vị Xuyên
+431107,Tỉnh Ninh Bình,Bắc,Thành phố Hoa Lư
+971108,Tỉnh Cà Mau,Nam,Huyện Phú Tân
+321109,Tỉnh Yên Bái,Bắc,Huyện Mù Căng Chải
+331110,Tỉnh Lào Cai,Bắc,Huyện Bảo Yên
+461111,Tỉnh Nghệ An,Trung,Thị xã Thái Hoà
+601112,Tỉnh Gia Lai,Trung,Huyện Chư Pưh
+901113,Thành phố Cần Thơ,Nam,Quận Ninh Kiều
+951114,Tỉnh Sóc Trăng,Nam,Huyện Thạnh Trị
+101115,Thành phố Hà Nội,Bắc,Huyện Phúc Thọ
+961116,Tỉnh Bắc Kạn,Bắc,Huyện Chợ Đồn
+701117,Thành phố Hồ Chí Minh,Nam,Quận 10
+281118,Tỉnh Vĩnh Phúc,Bắc,Huyện Tam Dương
+891119,Tỉnh Vĩnh Long,Nam,Huyện Mang Thít
+831120,Tỉnh Bình Phước,Nam,Huyện Bù Đăng
+311121,Tỉnh Hà Giang,Bắc,Huyện Đồng Văn
+701122,Thành phố Hồ Chí Minh,Nam,Huyện Nhà Bè
+361123,Tỉnh Sơn La,Bắc,Thành phố Sơn La
+461124,Tỉnh Nghệ An,Trung,Huyện Quế Phong
+591125,Tỉnh Bình Định,Trung,Thị xã An Nhơn
+551126,Thành phố Đà Nẵng,Trung,Quận Ngũ Hành Sơn
+821127,Tỉnh Bình Dương,Nam,Huyện Dầu Tiếng
+671128,Tỉnh Lâm Đồng,Trung,Huyện Bảo Lâm
+971129,Tỉnh Cà Mau,Nam,Huyện U Minh
+971130,Tỉnh Cà Mau,Nam,Huyện Ngọc Hiển
+561131,Tỉnh Quảng Nam,Trung,Huyện Đại Lộc
+101132,Thành phố Hà Nội,Bắc,Huyện Thường Tín
+811133,Tỉnh Đồng Nai,Nam,Huyện Trảng Bom
+951134,Tỉnh Sóc Trăng,Nam,Huyện Cù Lao Dung
+181135,Thành phố Hải Phòng,Bắc,Quận Đồ Sơn
+511136,Tỉnh Quảng Bình,Trung,Huyện Lệ Thủy
+461137,Tỉnh Nghệ An,Trung,Huyện Quỳ Châu
+101138,Thành phố Hà Nội,Bắc,Quận Bắc Từ Liêm
+841139,Tỉnh Tây Ninh,Nam,Huyện Gò Dầu
+161140,Tỉnh Hưng Yên,Bắc,Huyện Văn Lâm
+701141,Thành phố Hồ Chí Minh,Nam,Quận 3
+701142,Thành phố Hồ Chí Minh,Nam,Huyện Nhà Bè
+701143,Thành phố Hồ Chí Minh,Nam,Huyện Củ Chi
+441144,Tỉnh Thanh Hóa,Trung,Huyện Như Xuân
+181145,Thành phố Hải Phòng,Bắc,Quận Dương Kinh
+791146,Tỉnh Bà Rịa - Vũng Tàu,Nam,Thành phố Vũng Tàu
+701147,Thành phố Hồ Chí Minh,Nam,Quận 5
+551148,Thành phố Đà Nẵng,Trung,Quận Hải Châu
+871149,Tỉnh Đồng Tháp,Nam,Thành phố Hồng Ngự
+301150,Tỉnh Tuyên Quang,Bắc,Huyện Chiêm Hóa
+941151,Tỉnh Trà Vinh,Nam,Huyện Cầu Ngang
+101152,Thành phố Hà Nội,Bắc,Huyện Thường Tín
+331153,Tỉnh Lào Cai,Bắc,Huyện Bảo Thắng
+571154,Tỉnh Quảng Ngãi,Trung,Huyện Sơn Tịnh
+101155,Thành phố Hà Nội,Bắc,Huyện Ba Vì
+101156,Thành phố Hà Nội,Bắc,Quận Bắc Từ Liêm
+101157,Thành phố Hà Nội,Bắc,Quận Ba Đình
+461158,Tỉnh Nghệ An,Trung,Huyện Đô Lương
+701159,Thành phố Hồ Chí Minh,Nam,Quận Tân Phú
+101160,Thành phố Hà Nội,Bắc,Huyện Sóc Sơn
+671161,Tỉnh Lâm Đồng,Trung,Huyện Bảo Lâm
+701162,Thành phố Hồ Chí Minh,Nam,Huyện Hóc Môn
+391163,Tỉnh Lai Châu,Bắc,Thành phố Lai Châu
+301164,Tỉnh Tuyên Quang,Bắc,Huyện Sơn Dương
+861165,Tỉnh Tiền Giang,Nam,Huyện Gò Công Tây
+701166,Thành phố Hồ Chí Minh,Nam,Huyện Hóc Môn
+571167,Tỉnh Quảng Ngãi,Trung,Huyện Nghĩa Hành
+701168,Thành phố Hồ Chí Minh,Nam,Huyện Củ Chi
+101169,Thành phố Hà Nội,Bắc,Huyện Thanh Oai
+441170,Tỉnh Thanh Hóa,Trung,Thành phố Thanh Hóa
+811171,Tỉnh Đồng Nai,Nam,Huyện Long Thành
+291172,Tỉnh Phú Thọ,Bắc,Huyện Thanh Ba
+791173,Tỉnh Bà Rịa - Vũng Tàu,Nam,Huyện Xuyên Mộc
+551174,Thành phố Đà Nẵng,Trung,Quận Cẩm Lệ
+791175,Tỉnh Bà Rịa - Vũng Tàu,Nam,Thành phố Bà Rịa
+521176,Tỉnh Quảng Trị,Trung,Thị xã Quảng Trị
+411177,Tỉnh Thái Bình,Bắc,Huyện Tiền Hải
+241178,Tỉnh Lạng Sơn,Bắc,Huyện Tràng Định
+251179,Tỉnh Thái Nguyên,Bắc,Thành phố Thái Nguyên
+791180,Tỉnh Bà Rịa - Vũng Tàu,Nam,Huyện Châu Đức
+311181,Tỉnh Hà Giang,Bắc,Huyện Xín Mần
+101182,Thành phố Hà Nội,Bắc,Huyện Thạch Thất
+361183,Tỉnh Sơn La,Bắc,Thành phố Sơn La
+391184,Tỉnh Lai Châu,Bắc,Huyện Nậm Nhùn
+701185,Thành phố Hồ Chí Minh,Nam,Huyện Hóc Môn
+441186,Tỉnh Thanh Hóa,Trung,Huyện Quan Hóa
+961187,Tỉnh Bạc Liêu,Nam,Huyện Hoà Bình
+961188,Tỉnh Bắc Kạn,Bắc,Huyện Chợ Đồn
+671189,Tỉnh Lâm Đồng,Trung,Huyện Đạ Huoai
+481190,Tỉnh Hà Tĩnh,Trung,Huyện Can Lộc
+431191,Tỉnh Ninh Bình,Bắc,Huyện Yên Mô
+941192,Tỉnh Trà Vinh,Nam,Huyện Cầu Kè
+951193,Tỉnh Sóc Trăng,Nam,Huyện Mỹ Tú
+931194,Tỉnh Bến Tre,Nam,Huyện Mỏ Cày Bắc
+321195,Tỉnh Yên Bái,Bắc,Huyện Văn Yên
+241196,Tỉnh Lạng Sơn,Bắc,Huyện Văn Lãng
+831197,Tỉnh Bình Phước,Nam,Thành phố Đồng Xoài
+171198,Tỉnh Hải Dương,Bắc,Huyện Kim Thành
+811199,Tỉnh Đồng Nai,Nam,Huyện Cẩm Mỹ
+651200,Tỉnh Khánh Hòa,Trung,Thành phố Cam Ranh
+591201,Tỉnh Bình Định,Trung,Huyện Phù Cát
+701202,Thành phố Hồ Chí Minh,Nam,Huyện Bình Chánh
+811203,Tỉnh Đồng Nai,Nam,Thành phố Biên Hòa
+101204,Thành phố Hà Nội,Bắc,Quận Hoàng Mai
+101205,Thành phố Hà Nội,Bắc,Huyện Thanh Trì
+581206,Tỉnh Kon Tum,Trung,Huyện Ia H' Drai
+551207,Thành phố Đà Nẵng,Trung,Quận Liên Chiểu
+291208,Tỉnh Phú Thọ,Bắc,Huyện Yên Lập
+441209,Tỉnh Thanh Hóa,Trung,Huyện Nông Cống
+701210,Thành phố Hồ Chí Minh,Nam,Quận 1
+701211,Thành phố Hồ Chí Minh,Nam,Huyện Bình Chánh
+621212,Tỉnh Phú Yên,Trung,Huyện Tây Hoà
+421213,Tỉnh Nam Định,Bắc,Huyện Giao Thủy
+281214,Tỉnh Vĩnh Phúc,Bắc,Huyện Tam Dương
+561215,Tỉnh Quảng Nam,Trung,Huyện Phước Sơn
+181216,Thành phố Hải Phòng,Bắc,Quận Kiến An
+621217,Tỉnh Phú Yên,Trung,Thị xã Đông Hòa
+821218,Tỉnh Bình Dương,Nam,Thành phố Thủ Dầu Một
+101219,Thành phố Hà Nội,Bắc,Huyện Ba Vì
+101220,Thành phố Hà Nội,Bắc,Quận Ba Đình
+251221,Tỉnh Thái Nguyên,Bắc,Huyện Phú Lương
+871222,Tỉnh Đồng Tháp,Nam,Huyện Tân Hồng
+671223,Tỉnh Lâm Đồng,Trung,Huyện Đam Rông
+391224,Tỉnh Lai Châu,Bắc,Huyện Phong Thổ
+891225,Tỉnh Vĩnh Long,Nam,Huyện Bình Tân
+521226,Tỉnh Quảng Trị,Trung,Huyện Cam Lộ
+561227,Thành phố Huế,Trung,Thị xã Phong Điền
+901228,Thành phố Cần Thơ,Nam,Quận Ô Môn
+101229,Thành phố Hà Nội,Bắc,Quận Hà Đông
+251230,Tỉnh Thái Nguyên,Bắc,Huyện Đại Từ
+801231,Tỉnh Bình Thuận,Trung,Huyện Hàm Thuận Bắc
+321232,Tỉnh Yên Bái,Bắc,Huyện Trạm Tấu
+821233,Tỉnh Bình Dương,Nam,Huyện Bàu Bàng
+251234,Tỉnh Thái Nguyên,Bắc,Huyện Võ Nhai
+101235,Thành phố Hà Nội,Bắc,Huyện Phú Xuyên
+351236,Tỉnh Hoà Bình,Bắc,Huyện Yên Thủy
+461237,Tỉnh Nghệ An,Trung,Thị xã Thái Hoà
+361238,Tỉnh Sơn La,Bắc,Thành phố Sơn La
+961239,Tỉnh Bắc Kạn,Bắc,Huyện Ba Bể
+861240,Tỉnh Tiền Giang,Nam,Huyện Chợ Gạo
+181241,Thành phố Hải Phòng,Bắc,Quận Dương Kinh
+161242,Tỉnh Hưng Yên,Bắc,Huyện Tiên Lữ
+101243,Thành phố Hà Nội,Bắc,Huyện Mê Linh
+161244,Tỉnh Hưng Yên,Bắc,Huyện Ân Thi
+291245,Tỉnh Phú Thọ,Bắc,Huyện Thanh Thuỷ
+601246,Tỉnh Gia Lai,Trung,Huyện Kông Chro
+351247,Tỉnh Hoà Bình,Bắc,Huyện Lạc Sơn
+891248,Tỉnh Vĩnh Long,Nam,Thị xã Bình Minh
+921249,Tỉnh Kiên Giang,Nam,Huyện Giang Thành
+101250,Thành phố Hà Nội,Bắc,Huyện Phú Xuyên
+101251,Thành phố Hà Nội,Bắc,Huyện Mỹ Đức
+311252,Tỉnh Hà Giang,Bắc,Huyện Vị Xuyên
+601253,Tỉnh Gia Lai,Trung,Huyện Chư Pưh
+271254,Tỉnh Cao Bằng,Bắc,Thành phố Cao Bằng
+861255,Tỉnh Tiền Giang,Nam,Thành phố Mỹ Tho
+791256,Tỉnh Bà Rịa - Vũng Tàu,Nam,Thị xã Phú Mỹ
+701257,Thành phố Hồ Chí Minh,Nam,Huyện Củ Chi
+561258,Tỉnh Quảng Nam,Trung,Huyện Bắc Trà My
+971259,Tỉnh Cà Mau,Nam,Huyện Đầm Dơi
+101260,Thành phố Hà Nội,Bắc,Quận Nam Từ Liêm
+441261,Tỉnh Thanh Hóa,Trung,Huyện Lang Chánh
+181262,Thành phố Hải Phòng,Bắc,Thành phố Thuỷ Nguyên
+901263,Thành phố Cần Thơ,Nam,Quận Thốt Nốt
+661264,Tỉnh Ninh Thuận,Trung,Huyện Ninh Sơn
+701265,Thành phố Hồ Chí Minh,Nam,Quận 6
+391266,Tỉnh Lai Châu,Bắc,Huyện Mường Tè
+951267,Tỉnh Sóc Trăng,Nam,Huyện Mỹ Xuyên
+551268,Thành phố Đà Nẵng,Trung,Quận Ngũ Hành Sơn
+551269,Thành phố Đà Nẵng,Trung,Quận Hải Châu
+911270,Tỉnh Hậu Giang,Nam,Thị xã Long Mỹ
+421271,Tỉnh Nam Định,Bắc,Huyện Nghĩa Hưng
+441272,Tỉnh Thanh Hóa,Trung,Huyện Mường Lát
+801273,Tỉnh Bình Thuận,Trung,Huyện Bắc Bình
+271274,Tỉnh Cao Bằng,Bắc,Huyện Quảng Hòa
+181275,Thành phố Hải Phòng,Bắc,Quận Dương Kinh
+321276,Tỉnh Yên Bái,Bắc,Huyện Mù Căng Chải
+101277,Thành phố Hà Nội,Bắc,Huyện Ứng Hòa
+931278,Tỉnh Bến Tre,Nam,Huyện Chợ Lách
+801279,Tỉnh Bình Thuận,Trung,Huyện Đức Linh
+161280,Tỉnh Hưng Yên,Bắc,Huyện Khoái Châu
+441281,Tỉnh Thanh Hóa,Trung,Huyện Thọ Xuân
+461282,Tỉnh Nghệ An,Trung,Huyện Tân Kỳ
+631283,Tỉnh Đắk Lắk,Trung,Huyện Krông A Na
+921284,Tỉnh Kiên Giang,Nam,Thành phố Phú Quốc
+901285,Thành phố Cần Thơ,Nam,Quận Ninh Kiều
+431286,Tỉnh Ninh Bình,Bắc,Huyện Yên Khánh
+181287,Thành phố Hải Phòng,Bắc,Quận An Dương
+481288,Tỉnh Hà Tĩnh,Trung,Huyện Thạch Hà
+651289,Tỉnh Khánh Hòa,Trung,Huyện Vạn Ninh
+511290,Tỉnh Quảng Bình,Trung,Huyện Lệ Thủy
+831291,Tỉnh Bình Phước,Nam,Huyện Lộc Ninh
+591292,Tỉnh Bình Định,Trung,Huyện Vân Canh
+181293,Thành phố Hải Phòng,Bắc,Quận Dương Kinh
+181294,Thành phố Hải Phòng,Bắc,Huyện Cát Hải
+421295,Tỉnh Nam Định,Bắc,Huyện Vụ Bản
+101296,Thành phố Hà Nội,Bắc,Huyện Thanh Oai
+381297,Tỉnh Điện Biên,Bắc,Huyện Mường Ảng
+811298,Tỉnh Đồng Nai,Nam,Huyện Định Quán
+431299,Tỉnh Ninh Bình,Bắc,Huyện Gia Viễn
+251300,Tỉnh Thái Nguyên,Bắc,Huyện Đại Từ
+621301,Tỉnh Phú Yên,Trung,Huyện Phú Hoà
+791302,Tỉnh Bà Rịa - Vũng Tàu,Nam,Huyện Côn Đảo
+291303,Tỉnh Phú Thọ,Bắc,Huyện Thanh Ba
+701304,Thành phố Hồ Chí Minh,Nam,Huyện Bình Chánh
+921305,Tỉnh Kiên Giang,Nam,Huyện Kiên Hải
+581306,Tỉnh Kon Tum,Trung,Huyện Kon Rẫy
+841307,Tỉnh Tây Ninh,Nam,Huyện Dương Minh Châu
+101308,Thành phố Hà Nội,Bắc,Quận Bắc Từ Liêm
+901309,Thành phố Cần Thơ,Nam,Quận Thốt Nốt
+431310,Tỉnh Ninh Bình,Bắc,Huyện Kim Sơn
+921311,Tỉnh Kiên Giang,Nam,Huyện An Biên
+661312,Tỉnh Ninh Thuận,Trung,Huyện Thuận Bắc
+101313,Thành phố Hà Nội,Bắc,Quận Hoàn Kiếm
+101314,Thành phố Hà Nội,Bắc,Huyện Đông Anh
+821315,Tỉnh Bình Dương,Nam,Huyện Bàu Bàng
+621316,Tỉnh Phú Yên,Trung,Huyện Phú Hoà
+101317,Thành phố Hà Nội,Bắc,Quận Hoàng Mai
+811318,Tỉnh Đồng Nai,Nam,Huyện Xuân Lộc
+861319,Tỉnh Tiền Giang,Nam,Thành phố Mỹ Tho
+551320,Thành phố Đà Nẵng,Trung,Quận Sơn Trà
+521321,Tỉnh Quảng Trị,Trung,Huyện Vĩnh Linh
+101322,Thành phố Hà Nội,Bắc,Quận Hoàn Kiếm
+701323,Thành phố Hồ Chí Minh,Nam,Quận 3
+181324,Thành phố Hải Phòng,Bắc,Huyện An Lão
+941325,Tỉnh Trà Vinh,Nam,Huyện Cầu Ngang
+401326,Tỉnh Hà Nam,Bắc,Thị xã Kim Bảng
+651327,Tỉnh Khánh Hòa,Trung,Thành phố Nha Trang
+281328,Tỉnh Vĩnh Phúc,Bắc,Huyện Tam Dương
+381329,Tỉnh Điện Biên,Bắc,Huyện Mường Chà
+701330,Thành phố Hồ Chí Minh,Nam,Quận Tân Phú
+551331,Thành phố Đà Nẵng,Trung,Quận Sơn Trà
+571332,Tỉnh Quảng Ngãi,Trung,Huyện Sơn Tây
+911333,Tỉnh Hậu Giang,Nam,Thành phố Ngã Bảy
+911334,Tỉnh Hậu Giang,Nam,Thành phố Vị Thanh
+861335,Tỉnh Tiền Giang,Nam,Huyện Tân Phước
+361336,Tỉnh Sơn La,Bắc,Huyện Vân Hồ
+581337,Tỉnh Kon Tum,Trung,Huyện Ngọc Hồi
+941338,Tỉnh Trà Vinh,Nam,Huyện Cầu Ngang
+401339,Tỉnh Hà Nam,Bắc,Huyện Thanh Liêm
+101340,Thành phố Hà Nội,Bắc,Huyện Phú Xuyên
+701341,Thành phố Hồ Chí Minh,Nam,Quận Bình Tân
+561342,Thành phố Huế,Trung,Huyện Phú Lộc
+651343,Tỉnh Khánh Hòa,Trung,Thành phố Nha Trang
+951344,Tỉnh Sóc Trăng,Nam,Thị xã Vĩnh Châu
+601345,Tỉnh Gia Lai,Trung,Huyện Đăk Đoa
+461346,Tỉnh Nghệ An,Trung,Huyện Quỳ Châu
+411347,Tỉnh Thái Bình,Bắc,Huyện Vũ Thư
+441348,Tỉnh Thanh Hóa,Trung,Huyện Như Thanh
+311349,Tỉnh Hà Giang,Bắc,Huyện Xín Mần
+701350,Thành phố Hồ Chí Minh,Nam,Quận 11
+851351,Tỉnh Long An,Nam,Thị xã Kiến Tường
+221352,Tỉnh Bắc Ninh,Bắc,Huyện Lương Tài
+181353,Thành phố Hải Phòng,Bắc,Quận Ngô Quyền
+941354,Tỉnh Trà Vinh,Nam,Huyện Càng Long
+101355,Thành phố Hà Nội,Bắc,Quận Hai Bà Trưng
+561356,Tỉnh Quảng Nam,Trung,Huyện Nam Giang
+521357,Tỉnh Quảng Trị,Trung,Thành phố Đông Hà
+821358,Tỉnh Bình Dương,Nam,Huyện Phú Giáo
+381359,Tỉnh Điện Biên,Bắc,Huyện Điện Biên
+841360,Tỉnh Tây Ninh,Nam,Huyện Tân Châu
+401361,Tỉnh Hà Nam,Bắc,Huyện Lý Nhân
+601362,Tỉnh Gia Lai,Trung,Huyện Phú Thiện
+101363,Thành phố Hà Nội,Bắc,Huyện Đông Anh
+511364,Tỉnh Quảng Bình,Trung,Huyện Lệ Thủy
+561365,Tỉnh Quảng Nam,Trung,Huyện Phước Sơn
+251366,Tỉnh Thái Nguyên,Bắc,Huyện Võ Nhai
+961367,Tỉnh Bắc Kạn,Bắc,Huyện Na Rì
+321368,Tỉnh Yên Bái,Bắc,Thành phố Yên Bái
+181369,Thành phố Hải Phòng,Bắc,Huyện Vĩnh Bảo
+101370,Thành phố Hà Nội,Bắc,Huyện Thường Tín
+901371,Thành phố Cần Thơ,Nam,Quận Thốt Nốt
+441372,Tỉnh Thanh Hóa,Trung,Huyện Thạch Thành
+701373,Thành phố Hồ Chí Minh,Nam,Quận 8
+951374,Tỉnh Sóc Trăng,Nam,Huyện Kế Sách
+101375,Thành phố Hà Nội,Bắc,Huyện Quốc Oai
+671376,Tỉnh Lâm Đồng,Trung,Huyện Di Linh
+931377,Tỉnh Bến Tre,Nam,Huyện Thạnh Phú
+631378,Tỉnh Đắk Lắk,Trung,Huyện Lắk
+461379,Tỉnh Nghệ An,Trung,Huyện Quỳ Hợp
+461380,Tỉnh Nghệ An,Trung,Huyện Con Cuông
+101381,Thành phố Hà Nội,Bắc,Huyện Sóc Sơn
+571382,Tỉnh Quảng Ngãi,Trung,Huyện Tư Nghĩa
+971383,Tỉnh Cà Mau,Nam,Huyện Thới Bình
+901384,Thành phố Cần Thơ,Nam,Huyện Phong Điền
+101385,Thành phố Hà Nội,Bắc,Huyện Gia Lâm
+821386,Tỉnh Bình Dương,Nam,Huyện Bắc Tân Uyên
+181387,Thành phố Hải Phòng,Bắc,Quận Ngô Quyền
+871388,Tỉnh Đồng Tháp,Nam,Huyện Châu Thành
+101389,Thành phố Hà Nội,Bắc,Quận Nam Từ Liêm
+901390,Thành phố Cần Thơ,Nam,Quận Ô Môn
+851391,Tỉnh Long An,Nam,Thị xã Kiến Tường
+311392,Tỉnh Hà Giang,Bắc,Huyện Hoàng Su Phì
+101393,Thành phố Hà Nội,Bắc,Quận Hà Đông
+701394,Thành phố Hồ Chí Minh,Nam,Huyện Cần Giờ
+331395,Tỉnh Lào Cai,Bắc,Thị xã Sa Pa
+571396,Tỉnh Quảng Ngãi,Trung,Huyện Tư Nghĩa
+921397,Tỉnh Kiên Giang,Nam,Thành phố Rạch Giá
+651398,Tỉnh Khánh Hòa,Trung,Huyện Cam Lâm
+441399,Tỉnh Thanh Hóa,Trung,Huyện Mường Lát
+481400,Tỉnh Hà Tĩnh,Trung,Huyện Hương Sơn
+101401,Thành phố Hà Nội,Bắc,Thị xã Sơn Tây
+911402,Tỉnh Hậu Giang,Nam,Huyện Vị Thuỷ
+181403,Thành phố Hải Phòng,Bắc,Quận Hải An
+321404,Tỉnh Yên Bái,Bắc,Thị xã Nghĩa Lộ
+171405,Tỉnh Hải Dương,Bắc,Thành phố Chí Linh
+911406,Tỉnh Hậu Giang,Nam,Thành phố Vị Thanh
+101407,Thành phố Hà Nội,Bắc,Huyện Thanh Oai
+931408,Tỉnh Bến Tre,Nam,Huyện Mỏ Cày Nam
+821409,Tỉnh Bình Dương,Nam,Huyện Bắc Tân Uyên
+701410,Thành phố Hồ Chí Minh,Nam,Huyện Nhà Bè
+951411,Tỉnh Sóc Trăng,Nam,Huyện Mỹ Tú
+851412,Tỉnh Long An,Nam,Huyện Tân Thạnh
+901413,Thành phố Cần Thơ,Nam,Quận Cái Răng
+271414,Tỉnh Cao Bằng,Bắc,Huyện Hạ Lang
+701415,Thành phố Hồ Chí Minh,Nam,Quận 11
+591416,Tỉnh Bình Định,Trung,Thị xã Hoài Nhơn
+591417,Tỉnh Bình Định,Trung,Thành phố Quy Nhơn
+871418,Tỉnh Đồng Tháp,Nam,Huyện Cao Lãnh
+951419,Tỉnh Sóc Trăng,Nam,Thành phố Sóc Trăng
+821420,Tỉnh Bình Dương,Nam,Huyện Bắc Tân Uyên
+551421,Thành phố Đà Nẵng,Trung,Quận Liên Chiểu
+511422,Tỉnh Quảng Bình,Trung,Huyện Minh Hóa
+421423,Tỉnh Nam Định,Bắc,Huyện Hải Hậu
+161424,Tỉnh Hưng Yên,Bắc,Huyện Phù Cừ
+431425,Tỉnh Ninh Bình,Bắc,Huyện Yên Khánh
+101426,Thành phố Hà Nội,Bắc,Huyện Chương Mỹ
+101427,Thành phố Hà Nội,Bắc,Huyện Hoài Đức
+701428,Thành phố Hồ Chí Minh,Nam,Quận Phú Nhuận
+481429,Tỉnh Hà Tĩnh,Trung,Huyện Đức Thọ
+901430,Thành phố Cần Thơ,Nam,Quận Ninh Kiều
+601431,Tỉnh Gia Lai,Trung,Huyện Đức Cơ
+101432,Thành phố Hà Nội,Bắc,Huyện Sóc Sơn
+381433,Tỉnh Điện Biên,Bắc,Thành phố Điện Biên Phủ
+351434,Tỉnh Hoà Bình,Bắc,Huyện Lạc Sơn
+951435,Tỉnh Sóc Trăng,Nam,Huyện Mỹ Tú
+241436,Tỉnh Lạng Sơn,Bắc,Huyện Tràng Định
+561437,Tỉnh Quảng Nam,Trung,Huyện Đông Giang
+901438,Thành phố Cần Thơ,Nam,Quận Ô Môn
+951439,Tỉnh Sóc Trăng,Nam,Huyện Long Phú
+201440,Tỉnh Quảng Ninh,Bắc,Huyện Đầm Hà
+101441,Thành phố Hà Nội,Bắc,Huyện Thanh Trì
+331442,Tỉnh Lào Cai,Bắc,Huyện Bảo Thắng
+101443,Thành phố Hà Nội,Bắc,Thị xã Sơn Tây
+321444,Tỉnh Yên Bái,Bắc,Huyện Trạm Tấu
+651445,Tỉnh Khánh Hòa,Trung,Thị xã Ninh Hòa
+881446,Tỉnh An Giang,Nam,Huyện Châu Thành
+571447,Tỉnh Quảng Ngãi,Trung,Huyện Minh Long
+631448,Tỉnh Đắk Lắk,Trung,Huyện Cư M'gar
+351449,Tỉnh Hoà Bình,Bắc,Huyện Kim Bôi
+701450,Thành phố Hồ Chí Minh,Nam,Quận 5
+601451,Tỉnh Gia Lai,Trung,Huyện Phú Thiện
+931452,Tỉnh Bến Tre,Nam,Thành phố Bến Tre
+901453,Thành phố Cần Thơ,Nam,Huyện Vĩnh Thạnh
+181454,Thành phố Hải Phòng,Bắc,Huyện Cát Hải
+101455,Thành phố Hà Nội,Bắc,Huyện Chương Mỹ
+241456,Tỉnh Lạng Sơn,Bắc,Huyện Hữu Lũng
+461457,Tỉnh Nghệ An,Trung,Huyện Nghi Lộc
+901458,Thành phố Cần Thơ,Nam,Quận Thốt Nốt
+421459,Tỉnh Nam Định,Bắc,Huyện Vụ Bản
+701460,Thành phố Hồ Chí Minh,Nam,Quận Tân Bình
+571461,Tỉnh Quảng Ngãi,Trung,Thị xã Đức Phổ
+361462,Tỉnh Sơn La,Bắc,Huyện Mộc Châu
+181463,Thành phố Hải Phòng,Bắc,Quận Dương Kinh
+671464,Tỉnh Lâm Đồng,Trung,Huyện Bảo Lâm
+841465,Tỉnh Tây Ninh,Nam,Huyện Gò Dầu
+461466,Tỉnh Nghệ An,Trung,Huyện Yên Thành
+241467,Tỉnh Lạng Sơn,Bắc,Huyện Đình Lập
+811468,Tỉnh Đồng Nai,Nam,Huyện Vĩnh Cửu
+391469,Tỉnh Lai Châu,Bắc,Huyện Tam Đường
+901470,Thành phố Cần Thơ,Nam,Quận Ô Môn
+361471,Tỉnh Sơn La,Bắc,Huyện Vân Hồ
+101472,Thành phố Hà Nội,Bắc,Huyện Mỹ Đức
+551473,Thành phố Đà Nẵng,Trung,Quận Ngũ Hành Sơn
+561474,Tỉnh Quảng Nam,Trung,Huyện Quế Sơn
+551475,Thành phố Đà Nẵng,Trung,Huyện Hòa Vang
+461476,Tỉnh Nghệ An,Trung,Huyện Đô Lương
+971477,Tỉnh Cà Mau,Nam,Huyện Cái Nước
+551478,Thành phố Đà Nẵng,Trung,Quận Liên Chiểu
+561479,Thành phố Huế,Trung,Huyện Phú Vang
+461480,Tỉnh Nghệ An,Trung,Thành phố Vinh
+101481,Thành phố Hà Nội,Bắc,Huyện Ba Vì
+581482,Tỉnh Kon Tum,Trung,Huyện Đắk Glei
+241483,Tỉnh Lạng Sơn,Bắc,Huyện Lộc Bình
+641484,Tỉnh Đắk Nông,Trung,Huyện Cư Jút
+101485,Thành phố Hà Nội,Bắc,Huyện Thanh Trì
+951486,Tỉnh Sóc Trăng,Nam,Thị xã Vĩnh Châu
+521487,Tỉnh Quảng Trị,Trung,Huyện Đa Krông
+871488,Tỉnh Đồng Tháp,Nam,Huyện Tam Nông
+561489,Thành phố Huế,Trung,Thị xã Phong Điền
+101490,Thành phố Hà Nội,Bắc,Quận Hà Đông
+701491,Thành phố Hồ Chí Minh,Nam,Huyện Hóc Môn
+671492,Tỉnh Lâm Đồng,Trung,Huyện Lâm Hà
+701493,Thành phố Hồ Chí Minh,Nam,Thành phố Thủ Đức
+461494,Tỉnh Nghệ An,Trung,Huyện Nghĩa Đàn
+641495,Tỉnh Đắk Nông,Trung,Huyện Cư Jút
+861496,Tỉnh Tiền Giang,Nam,Huyện Cái Bè
+631497,Tỉnh Đắk Lắk,Trung,Huyện Krông Bông
+181498,Thành phố Hải Phòng,Bắc,Huyện Cát Hải
+831499,Tỉnh Bình Phước,Nam,Huyện Đồng Phú
+841500,Tỉnh Tây Ninh,Nam,Thị xã Hòa Thành
+901501,Thành phố Cần Thơ,Nam,Huyện Thới Lai
+401502,Tỉnh Hà Nam,Bắc,Thành phố Phủ Lý
+461503,Tỉnh Nghệ An,Trung,Huyện Quỳ Châu
+701504,Thành phố Hồ Chí Minh,Nam,Quận Bình Tân
+551505,Thành phố Đà Nẵng,Trung,Huyện Hòa Vang
+811506,Tỉnh Đồng Nai,Nam,Huyện Cẩm Mỹ
+511507,Tỉnh Quảng Bình,Trung,Huyện Bố Trạch
+251508,Tỉnh Thái Nguyên,Bắc,Thành phố Phổ Yên
+811509,Tỉnh Đồng Nai,Nam,Huyện Nhơn Trạch
+271510,Tỉnh Cao Bằng,Bắc,Huyện Thạch An
+351511,Tỉnh Hoà Bình,Bắc,Thành phố Hòa Bình
+631512,Tỉnh Đắk Lắk,Trung,Huyện Krông Búk
+811513,Tỉnh Đồng Nai,Nam,Huyện Nhơn Trạch
+871514,Tỉnh Đồng Tháp,Nam,Huyện Tân Hồng
+281515,Tỉnh Vĩnh Phúc,Bắc,Huyện Bình Xuyên
+311516,Tỉnh Hà Giang,Bắc,Thành phố Hà Giang
+901517,Thành phố Cần Thơ,Nam,Huyện Cờ Đỏ
+331518,Tỉnh Lào Cai,Bắc,Huyện Bảo Yên
+321519,Tỉnh Yên Bái,Bắc,Huyện Yên Bình
+171520,Tỉnh Hải Dương,Bắc,Huyện Cẩm Giàng
+561521,Tỉnh Quảng Nam,Trung,Huyện Phú Ninh
+891522,Tỉnh Vĩnh Long,Nam,Thành phố Vĩnh Long
+701523,Thành phố Hồ Chí Minh,Nam,Quận 12
+821524,Tỉnh Bình Dương,Nam,Huyện Bắc Tân Uyên
+391525,Tỉnh Lai Châu,Bắc,Huyện Nậm Nhùn
+161526,Tỉnh Hưng Yên,Bắc,Huyện Ân Thi
+561527,Thành phố Huế,Trung,Huyện Phú Vang
+301528,Tỉnh Tuyên Quang,Bắc,Huyện Sơn Dương
+281529,Tỉnh Vĩnh Phúc,Bắc,Huyện Yên Lạc
+181530,Thành phố Hải Phòng,Bắc,Quận Hải An
+271531,Tỉnh Cao Bằng,Bắc,Huyện Hạ Lang
+591532,Tỉnh Bình Định,Trung,Huyện Tây Sơn
+821533,Tỉnh Bình Dương,Nam,Huyện Bắc Tân Uyên
+101534,Thành phố Hà Nội,Bắc,Huyện Phúc Thọ
+561535,Thành phố Huế,Trung,Huyện A Lưới
+701536,Thành phố Hồ Chí Minh,Nam,Thành phố Thủ Đức
+811537,Tỉnh Đồng Nai,Nam,Huyện Nhơn Trạch
+701538,Thành phố Hồ Chí Minh,Nam,Quận 7
+481539,Tỉnh Hà Tĩnh,Trung,Huyện Can Lộc
+701540,Thành phố Hồ Chí Minh,Nam,Huyện Củ Chi
+201541,Tỉnh Quảng Ninh,Bắc,Thị xã Quảng Yên
+161542,Tỉnh Hưng Yên,Bắc,Huyện Tiên Lữ
+361543,Tỉnh Sơn La,Bắc,Thành phố Sơn La
+521544,Tỉnh Quảng Trị,Trung,Huyện Gio Linh
+431545,Tỉnh Ninh Bình,Bắc,Huyện Kim Sơn
+201546,Tỉnh Quảng Ninh,Bắc,Thị xã Quảng Yên
+791547,Tỉnh Bà Rịa - Vũng Tàu,Nam,Huyện Xuyên Mộc
+181548,Thành phố Hải Phòng,Bắc,Quận Kiến An
+281549,Tỉnh Vĩnh Phúc,Bắc,Huyện Bình Xuyên
+271550,Tỉnh Cao Bằng,Bắc,Huyện Thạch An
+461551,Tỉnh Nghệ An,Trung,Huyện Nam Đàn
+181552,Thành phố Hải Phòng,Bắc,Quận Ngô Quyền
+411553,Tỉnh Thái Bình,Bắc,Huyện Kiến Xương
+201554,Tỉnh Quảng Ninh,Bắc,Huyện Đầm Hà
+701555,Thành phố Hồ Chí Minh,Nam,Quận Gò Vấp
+921556,Tỉnh Kiên Giang,Nam,Huyện Giang Thành
+551557,Thành phố Đà Nẵng,Trung,Quận Ngũ Hành Sơn
+641558,Tỉnh Đắk Nông,Trung,Huyện Tuy Đức
+931559,Tỉnh Bến Tre,Nam,Huyện Mỏ Cày Nam
+971560,Tỉnh Cà Mau,Nam,Huyện Phú Tân
+601561,Tỉnh Gia Lai,Trung,Huyện Chư Sê
+891562,Tỉnh Vĩnh Long,Nam,Huyện Bình Tân
+881563,Tỉnh An Giang,Nam,Huyện Châu Phú
+701564,Thành phố Hồ Chí Minh,Nam,Quận 10
+511565,Tỉnh Quảng Bình,Trung,Huyện Lệ Thủy
+101566,Thành phố Hà Nội,Bắc,Huyện Quốc Oai
+101567,Thành phố Hà Nội,Bắc,Quận Cầu Giấy
+561568,Thành phố Huế,Trung,Huyện Quảng Điền
+551569,Thành phố Đà Nẵng,Trung,Quận Sơn Trà
+441570,Tỉnh Thanh Hóa,Trung,Huyện Vĩnh Lộc
+651571,Tỉnh Khánh Hòa,Trung,Huyện Vạn Ninh
+591572,Tỉnh Bình Định,Trung,Thị xã An Nhơn
+851573,Tỉnh Long An,Nam,Thành phố Tân An
+101574,Thành phố Hà Nội,Bắc,Huyện Mỹ Đức
+241575,Tỉnh Lạng Sơn,Bắc,Huyện Hữu Lũng
+701576,Thành phố Hồ Chí Minh,Nam,Quận 11
+851577,Tỉnh Long An,Nam,Huyện Tân Trụ
+971578,Tỉnh Cà Mau,Nam,Huyện Cái Nước
+941579,Tỉnh Trà Vinh,Nam,Thành phố Trà Vinh
+891580,Tỉnh Vĩnh Long,Nam,Huyện Bình Tân
+181581,Thành phố Hải Phòng,Bắc,Quận Kiến An
+441582,Tỉnh Thanh Hóa,Trung,Huyện Lang Chánh
+281583,Tỉnh Vĩnh Phúc,Bắc,Thành phố Phúc Yên
+601584,Tỉnh Gia Lai,Trung,Huyện Đăk Đoa
+901585,Thành phố Cần Thơ,Nam,Quận Bình Thuỷ
+181586,Thành phố Hải Phòng,Bắc,Huyện Vĩnh Bảo
+621587,Tỉnh Phú Yên,Trung,Thị xã Sông Cầu
+171588,Tỉnh Hải Dương,Bắc,Huyện Thanh Miện
+391589,Tỉnh Lai Châu,Bắc,Huyện Mường Tè
+321590,Tỉnh Yên Bái,Bắc,Huyện Trạm Tấu
+101591,Thành phố Hà Nội,Bắc,Huyện Mê Linh
+901592,Thành phố Cần Thơ,Nam,Huyện Vĩnh Thạnh
+441593,Tỉnh Thanh Hóa,Trung,Huyện Ngọc Lặc
+701594,Thành phố Hồ Chí Minh,Nam,Huyện Cần Giờ
+821595,Tỉnh Bình Dương,Nam,Huyện Bàu Bàng
+321596,Tỉnh Yên Bái,Bắc,Huyện Văn Yên
+391597,Tỉnh Lai Châu,Bắc,Huyện Nậm Nhùn
+701598,Thành phố Hồ Chí Minh,Nam,Quận Bình Tân
+291599,Tỉnh Phú Thọ,Bắc,Huyện Thanh Thuỷ
+881600,Tỉnh An Giang,Nam,Huyện Chợ Mới
+961601,Tỉnh Bắc Kạn,Bắc,Huyện Na Rì
+821602,Tỉnh Bình Dương,Nam,Thành phố Thủ Dầu Một
+701603,Thành phố Hồ Chí Minh,Nam,Quận 7
+201604,Tỉnh Quảng Ninh,Bắc,Huyện Tiên Yên
+221605,Tỉnh Bắc Ninh,Bắc,Thành phố Bắc Ninh
+911606,Tỉnh Hậu Giang,Nam,Thành phố Ngã Bảy
+291607,Tỉnh Phú Thọ,Bắc,Huyện Thanh Sơn
+461608,Tỉnh Nghệ An,Trung,Huyện Quỳnh Lưu
+461609,Tỉnh Nghệ An,Trung,Huyện Tân Kỳ
+221610,Tỉnh Bắc Giang,Bắc,Thị xã Chũ
+701611,Thành phố Hồ Chí Minh,Nam,Quận Tân Phú
+701612,Thành phố Hồ Chí Minh,Nam,Quận Tân Bình
+421613,Tỉnh Nam Định,Bắc,Huyện Vụ Bản
+701614,Thành phố Hồ Chí Minh,Nam,Huyện Cần Giờ
+251615,Tỉnh Thái Nguyên,Bắc,Huyện Đồng Hỷ
+101616,Thành phố Hà Nội,Bắc,Quận Hoàn Kiếm
+651617,Tỉnh Khánh Hòa,Trung,Huyện Diên Khánh
+971618,Tỉnh Cà Mau,Nam,Huyện Trần Văn Thời
+101619,Thành phố Hà Nội,Bắc,Huyện Đông Anh
+351620,Tỉnh Hoà Bình,Bắc,Huyện Lạc Thủy
+561621,Tỉnh Quảng Nam,Trung,Huyện Duy Xuyên
+701622,Thành phố Hồ Chí Minh,Nam,Quận 8
+101623,Thành phố Hà Nội,Bắc,Huyện Chương Mỹ
+441624,Tỉnh Thanh Hóa,Trung,Thị xã Bỉm Sơn
+811625,Tỉnh Đồng Nai,Nam,Huyện Nhơn Trạch
+401626,Tỉnh Hà Nam,Bắc,Thành phố Phủ Lý
+321627,Tỉnh Yên Bái,Bắc,Thành phố Yên Bái
+321628,Tỉnh Yên Bái,Bắc,Huyện Trạm Tấu
+441629,Tỉnh Thanh Hóa,Trung,Huyện Thường Xuân
+561630,Thành phố Huế,Trung,Thị xã Hương Thủy
+861631,Tỉnh Tiền Giang,Nam,Huyện Gò Công Đông
+641632,Tỉnh Đắk Nông,Trung,Huyện Đắk R'Lấp
+821633,Tỉnh Bình Dương,Nam,Huyện Phú Giáo
+951634,Tỉnh Sóc Trăng,Nam,Huyện Trần Đề
+441635,Tỉnh Thanh Hóa,Trung,Huyện Thiệu Hóa
+441636,Tỉnh Thanh Hóa,Trung,Huyện Cẩm Thủy
+921637,Tỉnh Kiên Giang,Nam,Huyện An Biên
+221638,Tỉnh Bắc Giang,Bắc,Huyện Lạng Giang
+811639,Tỉnh Đồng Nai,Nam,Huyện Trảng Bom
+791640,Tỉnh Bà Rịa - Vũng Tàu,Nam,Thị xã Phú Mỹ
+101641,Thành phố Hà Nội,Bắc,Huyện Thường Tín
+521642,Tỉnh Quảng Trị,Trung,Huyện Đa Krông
+351643,Tỉnh Hoà Bình,Bắc,Huyện Lương Sơn
+361644,Tỉnh Sơn La,Bắc,Huyện Sông Mã
+521645,Tỉnh Quảng Trị,Trung,Thành phố Đông Hà
+171646,Tỉnh Hải Dương,Bắc,Huyện Kim Thành
+701647,Thành phố Hồ Chí Minh,Nam,Quận 4
+881648,Tỉnh An Giang,Nam,Huyện Phú Tân
+701649,Thành phố Hồ Chí Minh,Nam,Quận 5
+291650,Tỉnh Phú Thọ,Bắc,Huyện Tân Sơn
+281651,Tỉnh Vĩnh Phúc,Bắc,Huyện Vĩnh Tường
+291652,Tỉnh Phú Thọ,Bắc,Thị xã Phú Thọ
+961653,Tỉnh Bắc Kạn,Bắc,Huyện Ngân Sơn
+901654,Thành phố Cần Thơ,Nam,Quận Cái Răng
+441655,Tỉnh Thanh Hóa,Trung,Huyện Lang Chánh
+241656,Tỉnh Lạng Sơn,Bắc,Huyện Bắc Sơn
+851657,Tỉnh Long An,Nam,Huyện Bến Lức
+441658,Tỉnh Thanh Hóa,Trung,Huyện Bá Thước
+101659,Thành phố Hà Nội,Bắc,Huyện Sóc Sơn
+381660,Tỉnh Điện Biên,Bắc,Huyện Tủa Chùa
+641661,Tỉnh Đắk Nông,Trung,Huyện Đắk Mil
+701662,Thành phố Hồ Chí Minh,Nam,Thành phố Thủ Đức
+251663,Tỉnh Thái Nguyên,Bắc,Huyện Định Hóa
+921664,Tỉnh Kiên Giang,Nam,Huyện Kiên Lương
+851665,Tỉnh Long An,Nam,Huyện Châu Thành
+851666,Tỉnh Long An,Nam,Huyện Tân Trụ
+241667,Tỉnh Lạng Sơn,Bắc,Huyện Lộc Bình
+101668,Thành phố Hà Nội,Bắc,Huyện Thanh Trì
+931669,Tỉnh Bến Tre,Nam,Huyện Mỏ Cày Nam
+181670,Thành phố Hải Phòng,Bắc,Quận Lê Chân
+601671,Tỉnh Gia Lai,Trung,Huyện Chư Pưh
+701672,Thành phố Hồ Chí Minh,Nam,Quận 12
+271673,Tỉnh Cao Bằng,Bắc,Huyện Quảng Hòa
+701674,Thành phố Hồ Chí Minh,Nam,Quận Phú Nhuận
+901675,Thành phố Cần Thơ,Nam,Quận Bình Thuỷ
+811676,Tỉnh Đồng Nai,Nam,Huyện Trảng Bom
+461677,Tỉnh Nghệ An,Trung,Thị xã Hoàng Mai
+941678,Tỉnh Trà Vinh,Nam,Huyện Tiểu Cần
+561679,Tỉnh Quảng Nam,Trung,Huyện Nam Trà My
+811680,Tỉnh Đồng Nai,Nam,Huyện Nhơn Trạch
+701681,Thành phố Hồ Chí Minh,Nam,Huyện Củ Chi
+791682,Tỉnh Bà Rịa - Vũng Tàu,Nam,Thành phố Vũng Tàu
+171683,Tỉnh Hải Dương,Bắc,Thị xã Kinh Môn
+311684,Tỉnh Hà Giang,Bắc,Huyện Hoàng Su Phì
+201685,Tỉnh Quảng Ninh,Bắc,Huyện Ba Chẽ
+551686,Thành phố Đà Nẵng,Trung,Quận Cẩm Lệ
+551687,Thành phố Đà Nẵng,Trung,Huyện Hòa Vang
+801688,Tỉnh Bình Thuận,Trung,Thị xã La Gi
+441689,Tỉnh Thanh Hóa,Trung,Thị xã Bỉm Sơn
+701690,Thành phố Hồ Chí Minh,Nam,Quận 3
+881691,Tỉnh An Giang,Nam,Huyện Chợ Mới
+221692,Tỉnh Bắc Giang,Bắc,Huyện Lạng Giang
+811693,Tỉnh Đồng Nai,Nam,Huyện Cẩm Mỹ
+821694,Tỉnh Bình Dương,Nam,Thành phố Thủ Dầu Một
+561695,Tỉnh Quảng Nam,Trung,Huyện Hiệp Đức
+321696,Tỉnh Yên Bái,Bắc,Thành phố Yên Bái
+701697,Thành phố Hồ Chí Minh,Nam,Quận 11
+901698,Thành phố Cần Thơ,Nam,Huyện Thới Lai
+811699,Tỉnh Đồng Nai,Nam,Huyện Vĩnh Cửu
+921700,Tỉnh Kiên Giang,Nam,Huyện Kiên Lương
+961701,Tỉnh Bạc Liêu,Nam,Thành phố Bạc Liêu
+161702,Tỉnh Hưng Yên,Bắc,Thành phố Hưng Yên
+641703,Tỉnh Đắk Nông,Trung,Huyện Cư Jút
+561704,Thành phố Huế,Trung,Quận Thuận Hóa
+961705,Tỉnh Bạc Liêu,Nam,Huyện Vĩnh Lợi
+101706,Thành phố Hà Nội,Bắc,Huyện Thanh Oai
+441707,Tỉnh Thanh Hóa,Trung,Huyện Thiệu Hóa
+941708,Tỉnh Trà Vinh,Nam,Huyện Cầu Kè
+221709,Tỉnh Bắc Ninh,Bắc,Huyện Lương Tài
+701710,Thành phố Hồ Chí Minh,Nam,Quận 3
+421711,Tỉnh Nam Định,Bắc,Huyện Trực Ninh
+951712,Tỉnh Sóc Trăng,Nam,Thị xã Ngã Năm
+891713,Tỉnh Vĩnh Long,Nam,Huyện Long Hồ
+181714,Thành phố Hải Phòng,Bắc,Quận Ngô Quyền
+701715,Thành phố Hồ Chí Minh,Nam,Quận Bình Thạnh
+181716,Thành phố Hải Phòng,Bắc,Huyện Kiến Thuỵ
+601717,Tỉnh Gia Lai,Trung,Huyện Đăk Đoa
+831718,Tỉnh Bình Phước,Nam,Huyện Lộc Ninh
+701719,Thành phố Hồ Chí Minh,Nam,Huyện Nhà Bè
+101720,Thành phố Hà Nội,Bắc,Quận Hai Bà Trưng
+241721,Tỉnh Lạng Sơn,Bắc,Huyện Bình Gia
+811722,Tỉnh Đồng Nai,Nam,Thành phố Long Khánh
+621723,Tỉnh Phú Yên,Trung,Thị xã Đông Hòa
+551724,Thành phố Đà Nẵng,Trung,Quận Sơn Trà
+101725,Thành phố Hà Nội,Bắc,Huyện Mê Linh
+181726,Thành phố Hải Phòng,Bắc,Huyện Cát Hải
+931727,Tỉnh Bến Tre,Nam,Huyện Châu Thành
+101728,Thành phố Hà Nội,Bắc,Quận Thanh Xuân
+441729,Tỉnh Thanh Hóa,Trung,Thành phố Sầm Sơn
+901730,Thành phố Cần Thơ,Nam,Quận Thốt Nốt
+101731,Thành phố Hà Nội,Bắc,Huyện Thanh Trì
+791732,Tỉnh Bà Rịa - Vũng Tàu,Nam,Thành phố Bà Rịa
+291733,Tỉnh Phú Thọ,Bắc,Huyện Thanh Ba
+931734,Tỉnh Bến Tre,Nam,Huyện Chợ Lách
+811735,Tỉnh Đồng Nai,Nam,Huyện Nhơn Trạch
+891736,Tỉnh Vĩnh Long,Nam,Huyện Vũng Liêm
+251737,Tỉnh Thái Nguyên,Bắc,Thành phố Phổ Yên
+571738,Tỉnh Quảng Ngãi,Trung,Huyện Bình Sơn
+701739,Thành phố Hồ Chí Minh,Nam,Quận Phú Nhuận
+221740,Tỉnh Bắc Giang,Bắc,Huyện Tân Yên
+201741,Tỉnh Quảng Ninh,Bắc,Thành phố Móng Cái
+101742,Thành phố Hà Nội,Bắc,Quận Hoàng Mai
+901743,Thành phố Cần Thơ,Nam,Huyện Phong Điền
+811744,Tỉnh Đồng Nai,Nam,Thành phố Biên Hòa
+641745,Tỉnh Đắk Nông,Trung,Thành phố Gia Nghĩa
+811746,Tỉnh Đồng Nai,Nam,Huyện Xuân Lộc
+571747,Tỉnh Quảng Ngãi,Trung,Huyện Bình Sơn
+561748,Thành phố Huế,Trung,Thị xã Phong Điền
+481749,Tỉnh Hà Tĩnh,Trung,Huyện Hương Khê
+641750,Tỉnh Đắk Nông,Trung,Huyện Krông Nô
+351751,Tỉnh Hoà Bình,Bắc,Huyện Kim Bôi
+891752,Tỉnh Vĩnh Long,Nam,Thị xã Bình Minh
+701753,Thành phố Hồ Chí Minh,Nam,Quận Bình Tân
+181754,Thành phố Hải Phòng,Bắc,Huyện Bạch Long Vĩ
+661755,Tỉnh Ninh Thuận,Trung,Huyện Ninh Phước
+301756,Tỉnh Tuyên Quang,Bắc,Thành phố Tuyên Quang
+951757,Tỉnh Sóc Trăng,Nam,Thành phố Sóc Trăng
+871758,Tỉnh Đồng Tháp,Nam,Huyện Châu Thành
+921759,Tỉnh Kiên Giang,Nam,Huyện Giồng Riềng
+181760,Thành phố Hải Phòng,Bắc,Huyện An Lão
+391761,Tỉnh Lai Châu,Bắc,Huyện Tam Đường
+251762,Tỉnh Thái Nguyên,Bắc,Huyện Phú Lương
+101763,Thành phố Hà Nội,Bắc,Huyện Chương Mỹ
+311764,Tỉnh Hà Giang,Bắc,Huyện Bắc Quang
+101765,Thành phố Hà Nội,Bắc,Huyện Phúc Thọ
+961766,Tỉnh Bạc Liêu,Nam,Huyện Hoà Bình
+101767,Thành phố Hà Nội,Bắc,Huyện Đan Phượng
+961768,Tỉnh Bắc Kạn,Bắc,Thành Phố Bắc Kạn
+701769,Thành phố Hồ Chí Minh,Nam,Huyện Bình Chánh
+661770,Tỉnh Ninh Thuận,Trung,Huyện Thuận Nam
+701771,Thành phố Hồ Chí Minh,Nam,Quận Tân Phú
+631772,Tỉnh Đắk Lắk,Trung,Huyện Krông Bông
+941773,Tỉnh Trà Vinh,Nam,Thị xã Duyên Hải
+641774,Tỉnh Đắk Nông,Trung,Huyện Cư Jút
+561775,Tỉnh Quảng Nam,Trung,Huyện Phước Sơn
+811776,Tỉnh Đồng Nai,Nam,Thành phố Long Khánh
+481777,Tỉnh Hà Tĩnh,Trung,Huyện Nghi Xuân
+181778,Thành phố Hải Phòng,Bắc,Huyện Cát Hải
+521779,Tỉnh Quảng Trị,Trung,Huyện Gio Linh
+391780,Tỉnh Lai Châu,Bắc,Huyện Mường Tè
+701781,Thành phố Hồ Chí Minh,Nam,Quận 4
+291782,Tỉnh Phú Thọ,Bắc,Huyện Cẩm Khê
+331783,Tỉnh Lào Cai,Bắc,Huyện Bảo Thắng
+221784,Tỉnh Bắc Giang,Bắc,Huyện Lạng Giang
+851785,Tỉnh Long An,Nam,Huyện Tân Thạnh
+181786,Thành phố Hải Phòng,Bắc,Huyện An Lão
+821787,Tỉnh Bình Dương,Nam,Huyện Dầu Tiếng
+861788,Tỉnh Tiền Giang,Nam,Huyện Cái Bè
+101789,Thành phố Hà Nội,Bắc,Huyện Hoài Đức
+701790,Thành phố Hồ Chí Minh,Nam,Quận Gò Vấp
+181791,Thành phố Hải Phòng,Bắc,Quận Lê Chân
+251792,Tỉnh Thái Nguyên,Bắc,Huyện Phú Bình
+821793,Tỉnh Bình Dương,Nam,Thành phố Bến Cát
+881794,Tỉnh An Giang,Nam,Thị xã Tịnh Biên
+171795,Tỉnh Hải Dương,Bắc,Huyện Ninh Giang
+651796,Tỉnh Khánh Hòa,Trung,Thị xã Ninh Hòa
+171797,Tỉnh Hải Dương,Bắc,Huyện Thanh Hà
+591798,Tỉnh Bình Định,Trung,Huyện Vân Canh
+631799,Tỉnh Đắk Lắk,Trung,Huyện Ea H'leo
+601800,Tỉnh Gia Lai,Trung,Huyện Mang Yang
+631801,Tỉnh Đắk Lắk,Trung,Huyện Ea Súp
+961802,Tỉnh Bắc Kạn,Bắc,Huyện Ngân Sơn
+821803,Tỉnh Bình Dương,Nam,Thành phố Tân Uyên
+841804,Tỉnh Tây Ninh,Nam,Thị xã Trảng Bàng
+821805,Tỉnh Bình Dương,Nam,Huyện Dầu Tiếng
+101806,Thành phố Hà Nội,Bắc,Huyện Đan Phượng
+481807,Tỉnh Hà Tĩnh,Trung,Huyện Vũ Quang
+441808,Tỉnh Thanh Hóa,Trung,Huyện Thọ Xuân
+101809,Thành phố Hà Nội,Bắc,Huyện Thạch Thất
+241810,Tỉnh Lạng Sơn,Bắc,Huyện Cao Lộc
+461811,Tỉnh Nghệ An,Trung,Thị xã Hoàng Mai
+811812,Tỉnh Đồng Nai,Nam,Huyện Xuân Lộc
+201813,Tỉnh Quảng Ninh,Bắc,Huyện Hải Hà
+701814,Thành phố Hồ Chí Minh,Nam,Huyện Nhà Bè
+591815,Tỉnh Bình Định,Trung,Thị xã Hoài Nhơn
+701816,Thành phố Hồ Chí Minh,Nam,Quận 12
+521817,Tỉnh Quảng Trị,Trung,Huyện Cồn Cỏ
+551818,Thành phố Đà Nẵng,Trung,Quận Ngũ Hành Sơn
+601819,Tỉnh Gia Lai,Trung,Huyện Chư Pưh
+921820,Tỉnh Kiên Giang,Nam,Huyện Kiên Hải
+551821,Thành phố Đà Nẵng,Trung,Quận Hải Châu
+561822,Tỉnh Quảng Nam,Trung,Huyện Núi Thành
+601823,Tỉnh Gia Lai,Trung,Thành phố Pleiku
+811824,Tỉnh Đồng Nai,Nam,Huyện Long Thành
+101825,Thành phố Hà Nội,Bắc,Huyện Phúc Thọ
+561826,Tỉnh Quảng Nam,Trung,Huyện Đông Giang
+561827,Thành phố Huế,Trung,Huyện A Lưới
+921828,Tỉnh Kiên Giang,Nam,Huyện Giồng Riềng
+551829,Thành phố Đà Nẵng,Trung,Quận Hải Châu
+521830,Tỉnh Quảng Trị,Trung,Huyện Đa Krông
+901831,Thành phố Cần Thơ,Nam,Huyện Thới Lai
+481832,Tỉnh Hà Tĩnh,Trung,Huyện Thạch Hà
+361833,Tỉnh Sơn La,Bắc,Huyện Bắc Yên
+251834,Tỉnh Thái Nguyên,Bắc,Huyện Phú Bình
+101835,Thành phố Hà Nội,Bắc,Huyện Thanh Oai
+101836,Thành phố Hà Nội,Bắc,Quận Ba Đình
+461837,Tỉnh Nghệ An,Trung,Huyện Tân Kỳ
+701838,Thành phố Hồ Chí Minh,Nam,Quận Bình Thạnh
+811839,Tỉnh Đồng Nai,Nam,Huyện Thống Nhất
+101840,Thành phố Hà Nội,Bắc,Quận Thanh Xuân
+651841,Tỉnh Khánh Hòa,Trung,Huyện Khánh Vĩnh
+331842,Tỉnh Lào Cai,Bắc,Huyện Bảo Yên
+901843,Thành phố Cần Thơ,Nam,Quận Bình Thuỷ
+391844,Tỉnh Lai Châu,Bắc,Thành phố Lai Châu
+631845,Tỉnh Đắk Lắk,Trung,Huyện Krông Búk
+181846,Thành phố Hải Phòng,Bắc,Thành phố Thuỷ Nguyên
+641847,Tỉnh Đắk Nông,Trung,Huyện Đắk Song
+441848,Tỉnh Thanh Hóa,Trung,Huyện Thiệu Hóa
+701849,Thành phố Hồ Chí Minh,Nam,Quận 12
+201850,Tỉnh Quảng Ninh,Bắc,Thành phố Móng Cái
+881851,Tỉnh An Giang,Nam,Huyện An Phú
+551852,Thành phố Đà Nẵng,Trung,Quận Ngũ Hành Sơn
+701853,Thành phố Hồ Chí Minh,Nam,Quận 1
+851854,Tỉnh Long An,Nam,Huyện Cần Đước
+971855,Tỉnh Cà Mau,Nam,Huyện Phú Tân
+241856,Tỉnh Lạng Sơn,Bắc,Huyện Bắc Sơn
+171857,Tỉnh Hải Dương,Bắc,Huyện Nam Sách
+221858,Tỉnh Bắc Giang,Bắc,Thị xã Việt Yên
+291859,Tỉnh Phú Thọ,Bắc,Huyện Lâm Thao
+801860,Tỉnh Bình Thuận,Trung,Thị xã La Gi
+971861,Tỉnh Cà Mau,Nam,Huyện Thới Bình
+961862,Tỉnh Bạc Liêu,Nam,Huyện Hoà Bình
+561863,Tỉnh Quảng Nam,Trung,Huyện Nam Trà My
+641864,Tỉnh Đắk Nông,Trung,Huyện Đắk Mil
+861865,Tỉnh Tiền Giang,Nam,Huyện Chợ Gạo
+901866,Thành phố Cần Thơ,Nam,Quận Ninh Kiều
+351867,Tỉnh Hoà Bình,Bắc,Huyện Tân Lạc
+561868,Tỉnh Quảng Nam,Trung,Huyện Núi Thành
+701869,Thành phố Hồ Chí Minh,Nam,Huyện Cần Giờ
+181870,Thành phố Hải Phòng,Bắc,Quận Ngô Quyền
+461871,Tỉnh Nghệ An,Trung,Huyện Nam Đàn
+961872,Tỉnh Bạc Liêu,Nam,Huyện Phước Long
+961873,Tỉnh Bạc Liêu,Nam,Huyện Hồng Dân
+881874,Tỉnh An Giang,Nam,Huyện An Phú
+701875,Thành phố Hồ Chí Minh,Nam,Quận 4
+281876,Tỉnh Vĩnh Phúc,Bắc,Huyện Lập Thạch
+181877,Thành phố Hải Phòng,Bắc,Quận Dương Kinh
+591878,Tỉnh Bình Định,Trung,Huyện Hoài Ân
+621879,Tỉnh Phú Yên,Trung,Huyện Sông Hinh
+551880,Thành phố Đà Nẵng,Trung,Huyện Hòa Vang
+641881,Tỉnh Đắk Nông,Trung,Huyện Đăk Glong
+441882,Tỉnh Thanh Hóa,Trung,Huyện Yên Định
+791883,Tỉnh Bà Rịa - Vũng Tàu,Nam,Thành phố Vũng Tàu
+181884,Thành phố Hải Phòng,Bắc,Huyện An Lão
+181885,Thành phố Hải Phòng,Bắc,Huyện An Lão
+271886,Tỉnh Cao Bằng,Bắc,Huyện Hạ Lang
+321887,Tỉnh Yên Bái,Bắc,Thành phố Yên Bái
+851888,Tỉnh Long An,Nam,Huyện Cần Giuộc
+481889,Tỉnh Hà Tĩnh,Trung,Huyện Vũ Quang
+241890,Tỉnh Lạng Sơn,Bắc,Huyện Lộc Bình
+701891,Thành phố Hồ Chí Minh,Nam,Quận 1
+591892,Tỉnh Bình Định,Trung,Huyện Vân Canh
+101893,Thành phố Hà Nội,Bắc,Quận Đống Đa
+181894,Thành phố Hải Phòng,Bắc,Quận Đồ Sơn
+361895,Tỉnh Sơn La,Bắc,Huyện Quỳnh Nhai
+831896,Tỉnh Bình Phước,Nam,Thành phố Đồng Xoài
+281897,Tỉnh Vĩnh Phúc,Bắc,Huyện Vĩnh Tường
+101898,Thành phố Hà Nội,Bắc,Thị xã Sơn Tây
+101899,Thành phố Hà Nội,Bắc,Huyện Mê Linh
+801900,Tỉnh Bình Thuận,Trung,Thành phố Phan Thiết
+101901,Thành phố Hà Nội,Bắc,Quận Đống Đa
+851902,Tỉnh Long An,Nam,Huyện Tân Trụ
+331903,Tỉnh Lào Cai,Bắc,Thị xã Sa Pa
+601904,Tỉnh Gia Lai,Trung,Huyện Đăk Đoa
+481905,Tỉnh Hà Tĩnh,Trung,Huyện Hương Sơn
+481906,Tỉnh Hà Tĩnh,Trung,Thành phố Hà Tĩnh
+101907,Thành phố Hà Nội,Bắc,Huyện Phúc Thọ
+701908,Thành phố Hồ Chí Minh,Nam,Quận 5
+871909,Tỉnh Đồng Tháp,Nam,Thành phố Hồng Ngự
+101910,Thành phố Hà Nội,Bắc,Quận Long Biên
+361911,Tỉnh Sơn La,Bắc,Huyện Thuận Châu
+881912,Tỉnh An Giang,Nam,Thành phố Long Xuyên
+591913,Tỉnh Bình Định,Trung,Huyện Vĩnh Thạnh
+331914,Tỉnh Lào Cai,Bắc,Huyện Mường Khương
+351915,Tỉnh Hoà Bình,Bắc,Huyện Cao Phong
+831916,Tỉnh Bình Phước,Nam,Huyện Bù Đốp
+811917,Tỉnh Đồng Nai,Nam,Huyện Định Quán
+581918,Tỉnh Kon Tum,Trung,Huyện Sa Thầy
+901919,Thành phố Cần Thơ,Nam,Huyện Cờ Đỏ
+551920,Thành phố Đà Nẵng,Trung,Quận Sơn Trà
+181921,Thành phố Hải Phòng,Bắc,Quận Hồng Bàng
+561922,Thành phố Huế,Trung,Huyện Quảng Điền
+161923,Tỉnh Hưng Yên,Bắc,Huyện Kim Động
+241924,Tỉnh Lạng Sơn,Bắc,Huyện Bắc Sơn
+101925,Thành phố Hà Nội,Bắc,Quận Nam Từ Liêm
+161926,Tỉnh Hưng Yên,Bắc,Thành phố Hưng Yên
+811927,Tỉnh Đồng Nai,Nam,Thành phố Biên Hòa
+101928,Thành phố Hà Nội,Bắc,Quận Đống Đa
+461929,Tỉnh Nghệ An,Trung,Huyện Nam Đàn
+671930,Tỉnh Lâm Đồng,Trung,Thành phố Đà Lạt
+601931,Tỉnh Gia Lai,Trung,Huyện Kông Chro
+701932,Thành phố Hồ Chí Minh,Nam,Quận Tân Phú
+701933,Thành phố Hồ Chí Minh,Nam,Quận 8
+811934,Tỉnh Đồng Nai,Nam,Thành phố Biên Hòa
+101935,Thành phố Hà Nội,Bắc,Huyện Ứng Hòa
+561936,Thành phố Huế,Trung,Quận Phú Xuân
+601937,Tỉnh Gia Lai,Trung,Thị xã An Khê
+221938,Tỉnh Bắc Giang,Bắc,Huyện Tân Yên
+101939,Thành phố Hà Nội,Bắc,Huyện Gia Lâm
+241940,Tỉnh Lạng Sơn,Bắc,Huyện Văn Quan
+511941,Tỉnh Quảng Bình,Trung,Thành Phố Đồng Hới
+441942,Tỉnh Thanh Hóa,Trung,Huyện Hậu Lộc
+361943,Tỉnh Sơn La,Bắc,Thành phố Sơn La
+701944,Thành phố Hồ Chí Minh,Nam,Huyện Hóc Môn
+921945,Tỉnh Kiên Giang,Nam,Huyện Vĩnh Thuận
+351946,Tỉnh Hoà Bình,Bắc,Huyện Kim Bôi
+921947,Tỉnh Kiên Giang,Nam,Huyện Giang Thành
+101948,Thành phố Hà Nội,Bắc,Quận Cầu Giấy
+921949,Tỉnh Kiên Giang,Nam,Huyện An Minh
+901950,Thành phố Cần Thơ,Nam,Huyện Vĩnh Thạnh
+101951,Thành phố Hà Nội,Bắc,Quận Long Biên
+701952,Thành phố Hồ Chí Minh,Nam,Quận 12
+911953,Tỉnh Hậu Giang,Nam,Huyện Long Mỹ
+881954,Tỉnh An Giang,Nam,Huyện An Phú
+911955,Tỉnh Hậu Giang,Nam,Huyện Long Mỹ
+591956,Tỉnh Bình Định,Trung,Huyện Tây Sơn
+101957,Thành phố Hà Nội,Bắc,Huyện Hoài Đức
+851958,Tỉnh Long An,Nam,Huyện Cần Đước
+601959,Tỉnh Gia Lai,Trung,Huyện Chư Sê
+601960,Tỉnh Gia Lai,Trung,Huyện Đăk Pơ
+441961,Tỉnh Thanh Hóa,Trung,Huyện Như Thanh
+651962,Tỉnh Khánh Hòa,Trung,Huyện Khánh Sơn
+331963,Tỉnh Lào Cai,Bắc,Huyện Bảo Thắng
+811964,Tỉnh Đồng Nai,Nam,Huyện Long Thành
+101965,Thành phố Hà Nội,Bắc,Huyện Đan Phượng
+811966,Tỉnh Đồng Nai,Nam,Huyện Trảng Bom
+851967,Tỉnh Long An,Nam,Huyện Cần Đước
+521968,Tỉnh Quảng Trị,Trung,Huyện Cồn Cỏ
+551969,Thành phố Đà Nẵng,Trung,Huyện Hoàng Sa
+181970,Thành phố Hải Phòng,Bắc,Quận Kiến An
+911971,Tỉnh Hậu Giang,Nam,Huyện Vị Thuỷ
+811972,Tỉnh Đồng Nai,Nam,Huyện Thống Nhất
+411973,Tỉnh Thái Bình,Bắc,Huyện Kiến Xương
+391974,Tỉnh Lai Châu,Bắc,Huyện Nậm Nhùn
+241975,Tỉnh Lạng Sơn,Bắc,Huyện Tràng Định
+521976,Tỉnh Quảng Trị,Trung,Thị xã Quảng Trị
+901977,Thành phố Cần Thơ,Nam,Quận Cái Răng
+811978,Tỉnh Đồng Nai,Nam,Huyện Cẩm Mỹ
+251979,Tỉnh Thái Nguyên,Bắc,Huyện Đại Từ
+861980,Tỉnh Tiền Giang,Nam,Huyện Chợ Gạo
+421981,Tỉnh Nam Định,Bắc,Huyện Vụ Bản
+851982,Tỉnh Long An,Nam,Huyện Châu Thành
+201983,Tỉnh Quảng Ninh,Bắc,Huyện Cô Tô
+601984,Tỉnh Gia Lai,Trung,Huyện Phú Thiện
+921985,Tỉnh Kiên Giang,Nam,Thành phố Phú Quốc
+291986,Tỉnh Phú Thọ,Bắc,Huyện Thanh Ba
+821987,Tỉnh Bình Dương,Nam,Huyện Phú Giáo
+961988,Tỉnh Bạc Liêu,Nam,Huyện Vĩnh Lợi
+331989,Tỉnh Lào Cai,Bắc,Huyện Mường Khương
+101990,Thành phố Hà Nội,Bắc,Huyện Chương Mỹ
+841991,Tỉnh Tây Ninh,Nam,Thị xã Trảng Bàng
+181992,Thành phố Hải Phòng,Bắc,Huyện Tiên Lãng
+101993,Thành phố Hà Nội,Bắc,Huyện Phúc Thọ
+561994,Thành phố Huế,Trung,Quận Phú Xuân
+791995,Tỉnh Bà Rịa - Vũng Tàu,Nam,Thị xã Phú Mỹ
+171996,Tỉnh Hải Dương,Bắc,Thành phố Hải Dương
+181997,Thành phố Hải Phòng,Bắc,Huyện Kiến Thuỵ
+851998,Tỉnh Long An,Nam,Huyện Đức Hòa
+561999,Tỉnh Quảng Nam,Trung,Huyện Quế Sơn

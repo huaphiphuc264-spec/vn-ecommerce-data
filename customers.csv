@@ -1,0 +1,2001 @@
+﻿customer_id,zip,city,signup_date,gender,age_group,acquisition_channel
+CUST-00001,601584,Tỉnh Gia Lai,2025-07-18,Nữ,18-24,Google Search
+CUST-00002,871418,Tỉnh Đồng Tháp,2025-09-09,Nữ,35-44,KOL/KOC Affiliate
+CUST-00003,861240,Tỉnh Tiền Giang,2026-08-06,Nam,25-34,Shopee Mall Search
+CUST-00004,290925,Tỉnh Phú Thọ,2023-12-05,Nam,25-34,Giới thiệu bạn bè
+CUST-00005,361183,Tỉnh Sơn La,2025-10-08,Nam,18-24,TikTok Ads
+CUST-00006,101616,Thành phố Hà Nội,2023-06-20,Nam,25-34,Google Search
+CUST-00007,701662,Thành phố Hồ Chí Minh,2024-01-22,Nam,35-44,Shopee Mall Search
+CUST-00008,350869,Tỉnh Hoà Bình,2024-05-15,Nữ,35-44,Google Search
+CUST-00009,391184,Tỉnh Lai Châu,2026-01-28,Nam,18-24,TikTok Ads
+CUST-00010,331153,Tỉnh Lào Cai,2026-06-24,Nam,25-34,Facebook Ads
+CUST-00011,101898,Thành phố Hà Nội,2024-03-23,Nữ,25-34,Facebook Ads
+CUST-00012,701523,Thành phố Hồ Chí Minh,2024-02-13,Nữ,45-54,KOL/KOC Affiliate
+CUST-00013,620628,Tỉnh Phú Yên,2023-08-07,Nam,25-34,KOL/KOC Affiliate
+CUST-00014,941773,Tỉnh Trà Vinh,2026-04-12,Nữ,25-34,Tự nhiên (Organic)
+CUST-00015,180795,Thành phố Hải Phòng,2025-03-06,Nam,18-24,Facebook Ads
+CUST-00016,281515,Tỉnh Vĩnh Phúc,2023-10-20,Nam,18-24,Tự nhiên (Organic)
+CUST-00017,911955,Tỉnh Hậu Giang,2025-06-25,Nữ,18-24,KOL/KOC Affiliate
+CUST-00018,651617,Tỉnh Khánh Hòa,2025-05-03,Nữ,25-34,Shopee Mall Search
+CUST-00019,810215,Tỉnh Đồng Nai,2024-11-07,Nam,55+,TikTok Ads
+CUST-00020,670411,Tỉnh Lâm Đồng,2024-01-30,Nữ,25-34,Google Search
+CUST-00021,101591,Thành phố Hà Nội,2025-12-26,Nữ,25-34,TikTok Ads
+CUST-00022,600246,Tỉnh Gia Lai,2024-09-29,Nam,35-44,Facebook Ads
+CUST-00023,870023,Tỉnh Đồng Tháp,2025-01-04,Nữ,18-24,Giới thiệu bạn bè
+CUST-00024,180516,Thành phố Hải Phòng,2025-01-07,Nữ,35-44,Tự nhiên (Organic)
+CUST-00025,920973,Tỉnh Kiên Giang,2024-07-09,Nữ,18-24,Giới thiệu bạn bè
+CUST-00026,700256,Thành phố Hồ Chí Minh,2025-02-02,Nam,25-34,TikTok Ads
+CUST-00027,420306,Tỉnh Nam Định,2024-01-13,Nữ,45-54,Giới thiệu bạn bè
+CUST-00028,550677,Thành phố Đà Nẵng,2026-04-22,Nữ,25-34,Facebook Ads
+CUST-00029,831197,Tỉnh Bình Phước,2026-02-05,Nam,25-34,KOL/KOC Affiliate
+CUST-00030,561088,Thành phố Huế,2025-11-11,Nam,18-24,Shopee Mall Search
+CUST-00031,321596,Tỉnh Yên Bái,2023-03-22,Nữ,18-24,Shopee Mall Search
+CUST-00032,441961,Tỉnh Thanh Hóa,2024-07-18,Nam,35-44,Giới thiệu bạn bè
+CUST-00033,620066,Tỉnh Phú Yên,2023-02-18,Nữ,25-34,Giới thiệu bạn bè
+CUST-00034,671376,Tỉnh Lâm Đồng,2024-12-15,Nữ,35-44,Google Search
+CUST-00035,570327,Tỉnh Quảng Ngãi,2023-11-06,Nữ,35-44,Tự nhiên (Organic)
+CUST-00036,560720,Tỉnh Quảng Nam,2025-05-19,Nữ,25-34,TikTok Ads
+CUST-00037,180685,Thành phố Hải Phòng,2026-07-26,Nữ,25-34,Giới thiệu bạn bè
+CUST-00038,101401,Thành phố Hà Nội,2023-11-08,Nữ,25-34,Google Search
+CUST-00039,850511,Tỉnh Long An,2024-07-11,Nữ,35-44,Shopee Mall Search
+CUST-00040,101789,Thành phố Hà Nội,2024-06-26,Nam,25-34,Shopee Mall Search
+CUST-00041,320766,Tỉnh Yên Bái,2026-04-14,Nữ,25-34,TikTok Ads
+CUST-00042,561630,Thành phố Huế,2025-10-03,Nam,25-34,Tự nhiên (Organic)
+CUST-00043,331903,Tỉnh Lào Cai,2024-08-30,Nữ,25-34,Facebook Ads
+CUST-00044,791021,Tỉnh Bà Rịa - Vũng Tàu,2024-08-31,Nam,25-34,Giới thiệu bạn bè
+CUST-00045,550202,Thành phố Đà Nẵng,2024-10-09,Nam,55+,Shopee Mall Search
+CUST-00046,911402,Tỉnh Hậu Giang,2024-01-08,Nữ,18-24,Tự nhiên (Organic)
+CUST-00047,440846,Tỉnh Thanh Hóa,2025-09-12,Nữ,25-34,Shopee Mall Search
+CUST-00048,920676,Tỉnh Kiên Giang,2023-10-19,Nam,25-34,Giới thiệu bạn bè
+CUST-00049,950914,Tỉnh Sóc Trăng,2025-05-18,Nữ,18-24,KOL/KOC Affiliate
+CUST-00050,630599,Tỉnh Đắk Lắk,2023-04-07,Nữ,25-34,Facebook Ads
+CUST-00051,100560,Thành phố Hà Nội,2023-12-16,Nữ,18-24,Shopee Mall Search
+CUST-00052,251979,Tỉnh Thái Nguyên,2024-05-16,Nữ,18-24,KOL/KOC Affiliate
+CUST-00053,550557,Thành phố Đà Nẵng,2023-01-07,Nam,45-54,Giới thiệu bạn bè
+CUST-00054,960917,Tỉnh Bắc Kạn,2025-06-07,Nữ,55+,Shopee Mall Search
+CUST-00055,481429,Tỉnh Hà Tĩnh,2026-10-26,Nữ,18-24,Tự nhiên (Organic)
+CUST-00056,330441,Tỉnh Lào Cai,2025-10-26,Nam,35-44,Google Search
+CUST-00057,101235,Thành phố Hà Nội,2025-06-10,Nam,55+,Shopee Mall Search
+CUST-00058,181791,Thành phố Hải Phòng,2023-04-15,Nữ,35-44,Facebook Ads
+CUST-00059,811625,Tỉnh Đồng Nai,2023-07-27,Nữ,18-24,Google Search
+CUST-00060,650057,Tỉnh Khánh Hòa,2023-12-14,Nữ,25-34,Giới thiệu bạn bè
+CUST-00061,100810,Thành phố Hà Nội,2024-07-27,Nữ,25-34,Tự nhiên (Organic)
+CUST-00062,700000,Thành phố Hồ Chí Minh,2026-09-07,Nam,45-54,Tự nhiên (Organic)
+CUST-00063,421213,Tỉnh Nam Định,2024-05-15,Nữ,35-44,Giới thiệu bạn bè
+CUST-00064,440650,Tỉnh Thanh Hóa,2026-03-28,Nữ,25-34,TikTok Ads
+CUST-00065,821787,Tỉnh Bình Dương,2025-08-02,Nữ,25-34,Tự nhiên (Organic)
+CUST-00066,390351,Tỉnh Lai Châu,2023-12-14,Nữ,35-44,TikTok Ads
+CUST-00067,161702,Tỉnh Hưng Yên,2024-12-03,Nam,35-44,Tự nhiên (Organic)
+CUST-00068,630684,Tỉnh Đắk Lắk,2026-11-21,Nữ,25-34,Tự nhiên (Organic)
+CUST-00069,101840,Thành phố Hà Nội,2024-02-07,Nam,25-34,Facebook Ads
+CUST-00070,480399,Tỉnh Hà Tĩnh,2025-11-07,Nữ,18-24,Giới thiệu bạn bè
+CUST-00071,380537,Tỉnh Điện Biên,2026-05-17,Nam,25-34,Google Search
+CUST-00072,330702,Tỉnh Lào Cai,2025-09-13,Nữ,35-44,Google Search
+CUST-00073,181970,Thành phố Hải Phòng,2024-07-11,Nữ,18-24,KOL/KOC Affiliate
+CUST-00074,241467,Tỉnh Lạng Sơn,2023-09-07,Nam,25-34,Tự nhiên (Organic)
+CUST-00075,641632,Tỉnh Đắk Nông,2023-02-20,Nữ,25-34,TikTok Ads
+CUST-00076,701105,Thành phố Hồ Chí Minh,2025-10-22,Nữ,35-44,Shopee Mall Search
+CUST-00077,391589,Tỉnh Lai Châu,2026-05-11,Nữ,35-44,KOL/KOC Affiliate
+CUST-00078,601253,Tỉnh Gia Lai,2023-07-01,Nữ,18-24,Tự nhiên (Organic)
+CUST-00079,861335,Tỉnh Tiền Giang,2023-03-17,Nữ,18-24,Google Search
+CUST-00080,701674,Thành phố Hồ Chí Minh,2026-04-09,Nữ,45-54,Shopee Mall Search
+CUST-00081,811966,Tỉnh Đồng Nai,2025-02-07,Nam,18-24,Google Search
+CUST-00082,941151,Tỉnh Trà Vinh,2025-02-11,Nữ,45-54,Giới thiệu bạn bè
+CUST-00083,520883,Tỉnh Quảng Trị,2026-08-27,Nữ,25-34,Tự nhiên (Organic)
+CUST-00084,581306,Tỉnh Kon Tum,2025-06-30,Nữ,18-24,Google Search
+CUST-00085,241483,Tỉnh Lạng Sơn,2025-07-23,Nam,25-34,Tự nhiên (Organic)
+CUST-00086,811972,Tỉnh Đồng Nai,2025-01-05,Nữ,45-54,TikTok Ads
+CUST-00087,921397,Tỉnh Kiên Giang,2023-06-06,Nữ,18-24,KOL/KOC Affiliate
+CUST-00088,871909,Tỉnh Đồng Tháp,2026-03-26,Nam,18-24,Giới thiệu bạn bè
+CUST-00089,671464,Tỉnh Lâm Đồng,2023-09-20,Nam,25-34,KOL/KOC Affiliate
+CUST-00090,331903,Tỉnh Lào Cai,2023-02-07,Nam,18-24,KOL/KOC Affiliate
+CUST-00091,401502,Tỉnh Hà Nam,2024-12-30,Nữ,35-44,Shopee Mall Search
+CUST-00092,701769,Thành phố Hồ Chí Minh,2026-01-14,Nữ,25-34,Facebook Ads
+CUST-00093,900381,Thành phố Cần Thơ,2026-07-23,Nam,25-34,Google Search
+CUST-00094,921985,Tỉnh Kiên Giang,2024-09-22,Nam,18-24,TikTok Ads
+CUST-00095,670698,Tỉnh Lâm Đồng,2023-02-02,Nữ,35-44,TikTok Ads
+CUST-00096,821595,Tỉnh Bình Dương,2023-08-07,Nữ,25-34,Giới thiệu bạn bè
+CUST-00097,960784,Tỉnh Bạc Liêu,2023-09-21,Nữ,25-34,KOL/KOC Affiliate
+CUST-00098,100916,Thành phố Hà Nội,2023-11-22,Khác,18-24,Shopee Mall Search
+CUST-00099,641495,Tỉnh Đắk Nông,2026-04-29,Nữ,18-24,TikTok Ads
+CUST-00100,881081,Tỉnh An Giang,2023-06-19,Nữ,25-34,Facebook Ads
+CUST-00101,101432,Thành phố Hà Nội,2023-12-02,Nam,25-34,Facebook Ads
+CUST-00102,810158,Tỉnh Đồng Nai,2026-08-20,Nữ,18-24,TikTok Ads
+CUST-00103,851666,Tỉnh Long An,2025-05-01,Nữ,18-24,Giới thiệu bạn bè
+CUST-00104,940816,Tỉnh Trà Vinh,2023-05-16,Nữ,35-44,Giới thiệu bạn bè
+CUST-00105,851577,Tỉnh Long An,2024-02-08,Nam,18-24,TikTok Ads
+CUST-00106,850571,Tỉnh Long An,2024-05-21,Nữ,25-34,Tự nhiên (Organic)
+CUST-00107,941192,Tỉnh Trà Vinh,2026-05-29,Nam,18-24,Shopee Mall Search
+CUST-00108,521176,Tỉnh Quảng Trị,2024-08-07,Nam,18-24,Google Search
+CUST-00109,850279,Tỉnh Long An,2025-02-01,Nữ,25-34,Shopee Mall Search
+CUST-00110,940948,Tỉnh Trà Vinh,2024-08-23,Nữ,35-44,TikTok Ads
+CUST-00111,911270,Tỉnh Hậu Giang,2025-02-05,Nam,35-44,Giới thiệu bạn bè
+CUST-00112,701672,Thành phố Hồ Chí Minh,2024-05-16,Nữ,25-34,Facebook Ads
+CUST-00113,641774,Tỉnh Đắk Nông,2026-03-30,Nữ,45-54,KOL/KOC Affiliate
+CUST-00114,630769,Tỉnh Đắk Lắk,2025-04-09,Nam,25-34,KOL/KOC Affiliate
+CUST-00115,431286,Tỉnh Ninh Bình,2025-03-03,Nam,25-34,Facebook Ads
+CUST-00116,100349,Thành phố Hà Nội,2023-11-03,Nam,25-34,Tự nhiên (Organic)
+CUST-00117,181791,Thành phố Hải Phòng,2025-06-29,Nữ,18-24,TikTok Ads
+CUST-00118,891736,Tỉnh Vĩnh Long,2025-11-15,Nữ,25-34,Giới thiệu bạn bè
+CUST-00119,851998,Tỉnh Long An,2025-08-19,Nam,35-44,Tự nhiên (Organic)
+CUST-00120,310972,Tỉnh Hà Giang,2023-10-23,Nữ,25-34,Facebook Ads
+CUST-00121,670718,Tỉnh Lâm Đồng,2023-12-04,Nữ,18-24,Shopee Mall Search
+CUST-00122,281515,Tỉnh Vĩnh Phúc,2024-03-22,Khác,18-24,Giới thiệu bạn bè
+CUST-00123,881446,Tỉnh An Giang,2024-03-02,Nam,45-54,TikTok Ads
+CUST-00124,600424,Tỉnh Gia Lai,2023-11-24,Nam,18-24,Facebook Ads
+CUST-00125,181079,Thành phố Hải Phòng,2025-12-24,Nữ,25-34,TikTok Ads
+CUST-00126,181287,Thành phố Hải Phòng,2023-12-20,Nam,18-24,Shopee Mall Search
+CUST-00127,170909,Tỉnh Hải Dương,2024-10-26,Nam,18-24,KOL/KOC Affiliate
+CUST-00128,860742,Tỉnh Tiền Giang,2026-07-06,Nữ,18-24,Tự nhiên (Organic)
+CUST-00129,440479,Tỉnh Thanh Hóa,2023-11-19,Nữ,18-24,TikTok Ads
+CUST-00130,830823,Tỉnh Bình Phước,2024-12-30,Nam,25-34,TikTok Ads
+CUST-00131,670491,Tỉnh Lâm Đồng,2024-09-02,Nam,25-34,KOL/KOC Affiliate
+CUST-00132,560600,Thành phố Huế,2025-06-08,Nam,18-24,Facebook Ads
+CUST-00133,870369,Tỉnh Đồng Tháp,2025-06-04,Nam,25-34,Giới thiệu bạn bè
+CUST-00134,200752,Tỉnh Quảng Ninh,2026-10-27,Nữ,25-34,Shopee Mall Search
+CUST-00135,181262,Thành phố Hải Phòng,2024-03-20,Nữ,55+,Shopee Mall Search
+CUST-00136,240755,Tỉnh Lạng Sơn,2023-12-10,Nam,25-34,Facebook Ads
+CUST-00137,650284,Tỉnh Khánh Hòa,2026-07-15,Nam,25-34,Tự nhiên (Organic)
+CUST-00138,821602,Tỉnh Bình Dương,2026-11-29,Nam,25-34,Shopee Mall Search
+CUST-00139,700862,Thành phố Hồ Chí Minh,2025-07-24,Nữ,18-24,Tự nhiên (Organic)
+CUST-00140,571167,Tỉnh Quảng Ngãi,2024-01-02,Nữ,18-24,Giới thiệu bạn bè
+CUST-00141,351046,Tỉnh Hoà Bình,2025-01-04,Nam,25-34,Google Search
+CUST-00142,521012,Tỉnh Quảng Trị,2026-07-01,Nam,35-44,Facebook Ads
+CUST-00143,440876,Tỉnh Thanh Hóa,2025-06-05,Nữ,45-54,Tự nhiên (Organic)
+CUST-00144,351511,Tỉnh Hoà Bình,2023-09-07,Nữ,25-34,Giới thiệu bạn bè
+CUST-00145,221709,Tỉnh Bắc Ninh,2025-03-30,Nam,18-24,KOL/KOC Affiliate
+CUST-00146,481807,Tỉnh Hà Tĩnh,2026-01-16,Nữ,18-24,Giới thiệu bạn bè
+CUST-00147,440886,Tỉnh Thanh Hóa,2024-04-05,Nữ,35-44,KOL/KOC Affiliate
+CUST-00148,350681,Tỉnh Hoà Bình,2023-02-28,Nữ,18-24,TikTok Ads
+CUST-00149,400165,Tỉnh Hà Nam,2026-01-17,Khác,25-34,TikTok Ads
+CUST-00150,420885,Tỉnh Nam Định,2025-04-23,Nam,18-24,Tự nhiên (Organic)
+CUST-00151,601984,Tỉnh Gia Lai,2023-04-05,Nữ,18-24,Tự nhiên (Organic)
+CUST-00152,860520,Tỉnh Tiền Giang,2024-10-06,Nữ,25-34,TikTok Ads
+CUST-00153,441689,Tỉnh Thanh Hóa,2024-11-25,Nữ,18-24,Tự nhiên (Organic)
+CUST-00154,811513,Tỉnh Đồng Nai,2026-05-23,Nam,18-24,Tự nhiên (Organic)
+CUST-00155,551320,Thành phố Đà Nẵng,2023-06-15,Nữ,18-24,Giới thiệu bạn bè
+CUST-00156,971130,Tỉnh Cà Mau,2023-03-26,Nữ,35-44,KOL/KOC Affiliate
+CUST-00157,631512,Tỉnh Đắk Lắk,2026-03-29,Nam,25-34,Tự nhiên (Organic)
+CUST-00158,580196,Tỉnh Kon Tum,2025-10-30,Nam,35-44,Giới thiệu bạn bè
+CUST-00159,700256,Thành phố Hồ Chí Minh,2025-11-12,Nam,35-44,Facebook Ads
+CUST-00160,270391,Tỉnh Cao Bằng,2025-03-06,Nữ,18-24,Google Search
+CUST-00161,271531,Tỉnh Cao Bằng,2024-08-21,Nữ,18-24,Giới thiệu bạn bè
+CUST-00162,100864,Thành phố Hà Nội,2023-02-04,Nữ,45-54,Google Search
+CUST-00163,200415,Tỉnh Quảng Ninh,2024-06-25,Nữ,25-34,Shopee Mall Search
+CUST-00164,550089,Thành phố Đà Nẵng,2024-03-06,Nam,25-34,KOL/KOC Affiliate
+CUST-00165,440977,Tỉnh Thanh Hóa,2023-02-09,Nữ,18-24,Giới thiệu bạn bè
+CUST-00166,380797,Tỉnh Điện Biên,2025-08-25,Nam,45-54,Giới thiệu bạn bè
+CUST-00167,560355,Tỉnh Quảng Nam,2023-10-21,Nam,35-44,Google Search
+CUST-00168,430046,Tỉnh Ninh Bình,2026-05-20,Nữ,25-34,KOL/KOC Affiliate
+CUST-00169,511507,Tỉnh Quảng Bình,2023-11-13,Nữ,25-34,Facebook Ads
+CUST-00170,641558,Tỉnh Đắk Nông,2024-09-08,Nữ,35-44,Tự nhiên (Organic)
+CUST-00171,670491,Tỉnh Lâm Đồng,2024-12-09,Khác,35-44,Facebook Ads
+CUST-00172,100987,Thành phố Hà Nội,2026-05-27,Nam,18-24,TikTok Ads
+CUST-00173,180506,Thành phố Hải Phòng,2023-04-03,Nam,18-24,Google Search
+CUST-00174,570817,Tỉnh Quảng Ngãi,2024-07-13,Nam,18-24,TikTok Ads
+CUST-00175,920218,Tỉnh Kiên Giang,2023-11-18,Nữ,25-34,TikTok Ads
+CUST-00176,591892,Tỉnh Bình Định,2025-08-24,Nữ,25-34,KOL/KOC Affiliate
+CUST-00177,101441,Thành phố Hà Nội,2023-09-07,Nam,18-24,Shopee Mall Search
+CUST-00178,961802,Tỉnh Bắc Kạn,2023-10-10,Nam,18-24,TikTok Ads
+CUST-00179,480591,Tỉnh Hà Tĩnh,2025-11-19,Nữ,18-24,Tự nhiên (Organic)
+CUST-00180,641745,Tỉnh Đắk Nông,2024-03-03,Nam,25-34,Tự nhiên (Organic)
+CUST-00181,181036,Thành phố Hải Phòng,2023-12-15,Nữ,25-34,Giới thiệu bạn bè
+CUST-00182,700396,Thành phố Hồ Chí Minh,2026-02-03,Khác,25-34,Shopee Mall Search
+CUST-00183,180664,Thành phố Hải Phòng,2024-10-07,Nữ,55+,Facebook Ads
+CUST-00184,101623,Thành phố Hà Nội,2024-11-21,Nữ,45-54,Google Search
+CUST-00185,281549,Tỉnh Vĩnh Phúc,2026-10-05,Nữ,25-34,Google Search
+CUST-00186,201440,Tỉnh Quảng Ninh,2025-08-30,Nam,25-34,KOL/KOC Affiliate
+CUST-00187,810452,Tỉnh Đồng Nai,2024-04-17,Nữ,25-34,KOL/KOC Affiliate
+CUST-00188,421295,Tỉnh Nam Định,2023-06-18,Nam,18-24,Facebook Ads
+CUST-00189,641881,Tỉnh Đắk Nông,2024-07-23,Nam,25-34,Facebook Ads
+CUST-00190,100097,Thành phố Hà Nội,2024-02-26,Nam,18-24,Facebook Ads
+CUST-00191,100642,Thành phố Hà Nội,2026-06-18,Nữ,25-34,Google Search
+CUST-00192,100160,Thành phố Hà Nội,2025-06-21,Nữ,25-34,Shopee Mall Search
+CUST-00193,820207,Tỉnh Bình Dương,2023-10-19,Nữ,18-24,TikTok Ads
+CUST-00194,791995,Tỉnh Bà Rịa - Vũng Tàu,2026-02-11,Nam,25-34,Facebook Ads
+CUST-00195,440480,Tỉnh Thanh Hóa,2023-03-20,Nữ,25-34,KOL/KOC Affiliate
+CUST-00196,550358,Thành phố Đà Nẵng,2024-01-15,Nam,18-24,Giới thiệu bạn bè
+CUST-00197,560147,Tỉnh Quảng Nam,2023-10-26,Nam,18-24,Giới thiệu bạn bè
+CUST-00198,651962,Tỉnh Khánh Hòa,2023-12-17,Nam,35-44,KOL/KOC Affiliate
+CUST-00199,310937,Tỉnh Hà Giang,2023-03-15,Nữ,25-34,Shopee Mall Search
+CUST-00200,441582,Tỉnh Thanh Hóa,2025-04-27,Nữ,25-34,Google Search
+CUST-00201,810500,Tỉnh Đồng Nai,2025-12-16,Nam,25-34,Google Search
+CUST-00202,441281,Tỉnh Thanh Hóa,2023-08-22,Nữ,18-24,Tự nhiên (Organic)
+CUST-00203,631772,Tỉnh Đắk Lắk,2024-07-17,Nam,25-34,Tự nhiên (Organic)
+CUST-00204,561342,Thành phố Huế,2023-08-01,Nữ,55+,Tự nhiên (Organic)
+CUST-00205,441034,Tỉnh Thanh Hóa,2023-09-26,Nam,35-44,Tự nhiên (Organic)
+CUST-00206,100421,Thành phố Hà Nội,2024-07-27,Nam,25-34,Shopee Mall Search
+CUST-00207,670466,Tỉnh Lâm Đồng,2024-01-10,Nữ,18-24,Tự nhiên (Organic)
+CUST-00208,951193,Tỉnh Sóc Trăng,2025-10-07,Nam,25-34,KOL/KOC Affiliate
+CUST-00209,100902,Thành phố Hà Nội,2025-03-20,Nữ,18-24,Facebook Ads
+CUST-00210,480092,Tỉnh Hà Tĩnh,2025-08-06,Nữ,35-44,Shopee Mall Search
+CUST-00211,270391,Tỉnh Cao Bằng,2024-01-24,Nam,25-34,Giới thiệu bạn bè
+CUST-00212,100864,Thành phố Hà Nội,2024-06-11,Nam,25-34,KOL/KOC Affiliate
+CUST-00213,700357,Thành phố Hồ Chí Minh,2023-10-15,Nam,25-34,KOL/KOC Affiliate
+CUST-00214,431107,Tỉnh Ninh Bình,2023-05-27,Nữ,25-34,KOL/KOC Affiliate
+CUST-00215,700601,Thành phố Hồ Chí Minh,2025-05-21,Nam,25-34,Google Search
+CUST-00216,440583,Tỉnh Thanh Hóa,2023-11-16,Nữ,18-24,KOL/KOC Affiliate
+CUST-00217,270216,Tỉnh Cao Bằng,2025-11-17,Nữ,25-34,Tự nhiên (Organic)
+CUST-00218,921006,Tỉnh Kiên Giang,2025-05-03,Nam,18-24,Shopee Mall Search
+CUST-00219,460377,Tỉnh Nghệ An,2023-10-17,Nam,25-34,TikTok Ads
+CUST-00220,101260,Thành phố Hà Nội,2024-10-16,Nam,45-54,Facebook Ads
+CUST-00221,281876,Tỉnh Vĩnh Phúc,2024-01-11,Nam,18-24,Giới thiệu bạn bè
+CUST-00222,811824,Tỉnh Đồng Nai,2026-10-29,Nữ,18-24,KOL/KOC Affiliate
+CUST-00223,911333,Tỉnh Hậu Giang,2023-05-19,Nam,55+,Tự nhiên (Organic)
+CUST-00224,701614,Thành phố Hồ Chí Minh,2024-02-29,Nữ,18-24,Tự nhiên (Organic)
+CUST-00225,331842,Tỉnh Lào Cai,2023-08-10,Nam,18-24,Shopee Mall Search
+CUST-00226,101363,Thành phố Hà Nội,2026-10-14,Nam,18-24,Shopee Mall Search
+CUST-00227,220513,Tỉnh Bắc Ninh,2025-01-26,Khác,35-44,Facebook Ads
+CUST-00228,511001,Tỉnh Quảng Bình,2025-10-18,Nữ,18-24,Facebook Ads
+CUST-00229,181714,Thành phố Hải Phòng,2026-02-08,Nữ,25-34,Tự nhiên (Organic)
+CUST-00230,861335,Tỉnh Tiền Giang,2025-11-22,Nữ,18-24,Facebook Ads
+CUST-00231,100724,Thành phố Hà Nội,2024-07-06,Nam,25-34,TikTok Ads
+CUST-00232,100336,Thành phố Hà Nội,2023-03-31,Nam,25-34,Shopee Mall Search
+CUST-00233,560288,Tỉnh Quảng Nam,2025-02-11,Nam,25-34,TikTok Ads
+CUST-00234,820754,Tỉnh Bình Dương,2026-11-08,Nam,18-24,Facebook Ads
+CUST-00235,461609,Tỉnh Nghệ An,2024-06-14,Nữ,25-34,Facebook Ads
+CUST-00236,701105,Thành phố Hồ Chí Minh,2025-07-02,Nữ,45-54,Google Search
+CUST-00237,630119,Tỉnh Đắk Lắk,2024-11-05,Nam,25-34,Facebook Ads
+CUST-00238,101836,Thành phố Hà Nội,2025-01-10,Nữ,25-34,Google Search
+CUST-00239,970809,Tỉnh Cà Mau,2025-07-07,Nữ,35-44,Giới thiệu bạn bè
+CUST-00240,920781,Tỉnh Kiên Giang,2024-10-29,Nữ,35-44,Google Search
+CUST-00241,221638,Tỉnh Bắc Giang,2024-05-05,Nam,25-34,Facebook Ads
+CUST-00242,560753,Thành phố Huế,2023-03-17,Nữ,18-24,TikTok Ads
+CUST-00243,251234,Tỉnh Thái Nguyên,2023-10-13,Nam,18-24,KOL/KOC Affiliate
+CUST-00244,331842,Tỉnh Lào Cai,2026-10-16,Nữ,18-24,Tự nhiên (Organic)
+CUST-00245,181036,Thành phố Hải Phòng,2026-08-07,Nữ,25-34,Shopee Mall Search
+CUST-00246,901228,Thành phố Cần Thơ,2025-09-21,Nam,18-24,Giới thiệu bạn bè
+CUST-00247,700707,Thành phố Hồ Chí Minh,2023-04-27,Khác,18-24,Tự nhiên (Organic)
+CUST-00248,701781,Thành phố Hồ Chí Minh,2025-10-09,Nam,25-34,Tự nhiên (Organic)
+CUST-00249,700150,Thành phố Hồ Chí Minh,2026-01-27,Khác,18-24,Shopee Mall Search
+CUST-00250,360552,Tỉnh Sơn La,2025-05-28,Nam,25-34,TikTok Ads
+CUST-00251,421981,Tỉnh Nam Định,2026-06-29,Nữ,18-24,Facebook Ads
+CUST-00252,590968,Tỉnh Bình Định,2026-05-05,Nam,18-24,Google Search
+CUST-00253,100349,Thành phố Hà Nội,2025-12-10,Nữ,18-24,Facebook Ads
+CUST-00254,200827,Tỉnh Quảng Ninh,2024-01-08,Nam,18-24,TikTok Ads
+CUST-00255,100510,Thành phố Hà Nội,2023-07-06,Nam,25-34,Google Search
+CUST-00256,841050,Tỉnh Tây Ninh,2023-08-01,Nữ,35-44,Tự nhiên (Organic)
+CUST-00257,560471,Thành phố Huế,2025-06-09,Nam,18-24,Tự nhiên (Organic)
+CUST-00258,810798,Tỉnh Đồng Nai,2024-10-16,Nam,18-24,TikTok Ads
+CUST-00259,591815,Tỉnh Bình Định,2023-08-30,Nữ,25-34,KOL/KOC Affiliate
+CUST-00260,590164,Tỉnh Bình Định,2023-09-23,Nam,25-34,Tự nhiên (Organic)
+CUST-00261,561527,Thành phố Huế,2025-05-18,Nữ,25-34,TikTok Ads
+CUST-00262,220156,Tỉnh Bắc Ninh,2025-03-04,Nam,25-34,Tự nhiên (Organic)
+CUST-00263,950914,Tỉnh Sóc Trăng,2026-01-22,Nữ,25-34,Google Search
+CUST-00264,361336,Tỉnh Sơn La,2026-08-17,Nam,25-34,Google Search
+CUST-00265,101910,Thành phố Hà Nội,2026-06-05,Nam,18-24,Facebook Ads
+CUST-00266,810500,Tỉnh Đồng Nai,2023-10-07,Nữ,55+,KOL/KOC Affiliate
+CUST-00267,810105,Tỉnh Đồng Nai,2024-12-01,Nữ,25-34,Giới thiệu bạn bè
+CUST-00268,901501,Thành phố Cần Thơ,2023-04-03,Nữ,18-24,TikTok Ads
+CUST-00269,821787,Tỉnh Bình Dương,2023-02-09,Nam,25-34,Tự nhiên (Organic)
+CUST-00270,971130,Tỉnh Cà Mau,2023-08-29,Nữ,25-34,Shopee Mall Search
+CUST-00271,800120,Tỉnh Bình Thuận,2024-07-15,Nữ,18-24,KOL/KOC Affiliate
+CUST-00272,511001,Tỉnh Quảng Bình,2025-09-10,Nữ,18-24,Tự nhiên (Organic)
+CUST-00273,480782,Tỉnh Hà Tĩnh,2023-09-29,Nữ,18-24,KOL/KOC Affiliate
+CUST-00274,100902,Thành phố Hà Nội,2024-05-10,Nữ,18-24,TikTok Ads
+CUST-00275,100108,Thành phố Hà Nội,2026-05-29,Nữ,18-24,KOL/KOC Affiliate
+CUST-00276,100634,Thành phố Hà Nội,2025-01-15,Nữ,35-44,Shopee Mall Search
+CUST-00277,181997,Thành phố Hải Phòng,2023-03-29,Nữ,45-54,Google Search
+CUST-00278,820091,Tỉnh Bình Dương,2023-08-16,Nữ,25-34,Shopee Mall Search
+CUST-00279,921828,Tỉnh Kiên Giang,2026-11-01,Nữ,25-34,Facebook Ads
+CUST-00280,671035,Tỉnh Lâm Đồng,2023-08-06,Nam,18-24,Facebook Ads
+CUST-00281,101169,Thành phố Hà Nội,2025-05-26,Nữ,25-34,TikTok Ads
+CUST-00282,351867,Tỉnh Hoà Bình,2023-12-06,Nam,35-44,TikTok Ads
+CUST-00283,350435,Tỉnh Hoà Bình,2026-04-26,Khác,25-34,Giới thiệu bạn bè
+CUST-00284,521968,Tỉnh Quảng Trị,2025-08-16,Nữ,45-54,Giới thiệu bạn bè
+CUST-00285,880553,Tỉnh An Giang,2025-05-29,Nữ,25-34,KOL/KOC Affiliate
+CUST-00286,670698,Tỉnh Lâm Đồng,2025-12-19,Nam,35-44,KOL/KOC Affiliate
+CUST-00287,560899,Tỉnh Quảng Nam,2024-12-30,Nữ,45-54,TikTok Ads
+CUST-00288,811203,Tỉnh Đồng Nai,2025-06-25,Nữ,25-34,Google Search
+CUST-00289,860645,Tỉnh Tiền Giang,2025-06-19,Nam,25-34,Giới thiệu bạn bè
+CUST-00290,181586,Thành phố Hải Phòng,2026-06-04,Nam,25-34,Giới thiệu bạn bè
+CUST-00291,820042,Tỉnh Bình Dương,2023-08-29,Nữ,25-34,Google Search
+CUST-00292,911333,Tỉnh Hậu Giang,2025-01-17,Nam,18-24,Google Search
+CUST-00293,661312,Tỉnh Ninh Thuận,2024-02-15,Nam,45-54,Shopee Mall Search
+CUST-00294,441069,Tỉnh Thanh Hóa,2024-08-31,Nữ,25-34,KOL/KOC Affiliate
+CUST-00295,521226,Tỉnh Quảng Trị,2024-10-13,Nữ,18-24,Shopee Mall Search
+CUST-00296,641495,Tỉnh Đắk Nông,2024-03-22,Nam,25-34,TikTok Ads
+CUST-00297,441808,Tỉnh Thanh Hóa,2025-08-04,Nữ,25-34,KOL/KOC Affiliate
+CUST-00298,270436,Tỉnh Cao Bằng,2024-05-17,Nam,25-34,Shopee Mall Search
+CUST-00299,380953,Tỉnh Điện Biên,2025-05-16,Nữ,35-44,Giới thiệu bạn bè
+CUST-00300,461124,Tỉnh Nghệ An,2024-06-11,Nữ,35-44,Shopee Mall Search
+CUST-00301,570689,Tỉnh Quảng Ngãi,2023-08-19,Nam,25-34,Facebook Ads
+CUST-00302,921947,Tỉnh Kiên Giang,2026-11-09,Nam,18-24,Facebook Ads
+CUST-00303,571023,Tỉnh Quảng Ngãi,2026-04-14,Nam,25-34,KOL/KOC Affiliate
+CUST-00304,701185,Thành phố Hồ Chí Minh,2023-12-04,Nữ,25-34,Tự nhiên (Organic)
+CUST-00305,850389,Tỉnh Long An,2024-09-20,Nam,18-24,Facebook Ads
+CUST-00306,590831,Tỉnh Bình Định,2025-06-30,Nữ,25-34,Facebook Ads
+CUST-00307,101251,Thành phố Hà Nội,2023-03-11,Nữ,18-24,Shopee Mall Search
+CUST-00308,810856,Tỉnh Đồng Nai,2025-05-15,Nữ,35-44,Shopee Mall Search
+CUST-00309,701540,Thành phố Hồ Chí Minh,2023-06-13,Nữ,25-34,Shopee Mall Search
+CUST-00310,800273,Tỉnh Bình Thuận,2023-02-01,Nữ,25-34,TikTok Ads
+CUST-00311,420306,Tỉnh Nam Định,2025-05-20,Nam,18-24,KOL/KOC Affiliate
+CUST-00312,550677,Thành phố Đà Nẵng,2025-10-01,Nam,25-34,Giới thiệu bạn bè
+CUST-00313,820636,Tỉnh Bình Dương,2025-01-07,Nam,25-34,Google Search
+CUST-00314,561630,Thành phố Huế,2026-04-12,Nữ,35-44,Facebook Ads
+CUST-00315,811735,Tỉnh Đồng Nai,2026-11-25,Nam,25-34,TikTok Ads
+CUST-00316,440943,Tỉnh Thanh Hóa,2026-04-24,Nữ,25-34,TikTok Ads
+CUST-00317,581011,Tỉnh Kon Tum,2024-05-03,Nam,25-34,TikTok Ads
+CUST-00318,320588,Tỉnh Yên Bái,2023-01-13,Nữ,18-24,Tự nhiên (Organic)
+CUST-00319,631063,Tỉnh Đắk Lắk,2024-09-02,Nam,35-44,Shopee Mall Search
+CUST-00320,851412,Tỉnh Long An,2026-02-01,Nam,25-34,TikTok Ads
+CUST-00321,321444,Tỉnh Yên Bái,2024-12-24,Nữ,18-24,Tự nhiên (Organic)
+CUST-00322,601937,Tỉnh Gia Lai,2025-05-04,Nam,25-34,Google Search
+CUST-00323,101155,Thành phố Hà Nội,2025-12-01,Nữ,35-44,Tự nhiên (Organic)
+CUST-00324,100680,Thành phố Hà Nội,2023-10-25,Nam,18-24,Giới thiệu bạn bè
+CUST-00325,100139,Thành phố Hà Nội,2024-12-04,Nữ,18-24,Giới thiệu bạn bè
+CUST-00326,101375,Thành phố Hà Nội,2024-05-31,Nữ,25-34,TikTok Ads
+CUST-00327,291607,Tỉnh Phú Thọ,2026-07-28,Nữ,25-34,Facebook Ads
+CUST-00328,961104,Tỉnh Bắc Kạn,2026-05-16,Nữ,35-44,Facebook Ads
+CUST-00329,631845,Tỉnh Đắk Lắk,2024-09-29,Nữ,18-24,KOL/KOC Affiliate
+CUST-00330,400633,Tỉnh Hà Nam,2023-06-28,Nam,35-44,KOL/KOC Affiliate
+CUST-00331,480106,Tỉnh Hà Tĩnh,2023-07-13,Nam,25-34,Shopee Mall Search
+CUST-00332,391266,Tỉnh Lai Châu,2024-08-30,Nam,35-44,Shopee Mall Search
+CUST-00333,200242,Tỉnh Quảng Ninh,2025-01-20,Nữ,18-24,Tự nhiên (Organic)
+CUST-00334,180168,Thành phố Hải Phòng,2024-01-24,Nam,25-34,Facebook Ads
+CUST-00335,181403,Thành phố Hải Phòng,2025-09-19,Nữ,25-34,KOL/KOC Affiliate
+CUST-00336,100868,Thành phố Hà Nội,2024-05-18,Nữ,25-34,Google Search
+CUST-00337,291208,Tỉnh Phú Thọ,2026-11-17,Nam,25-34,Tự nhiên (Organic)
+CUST-00338,641495,Tỉnh Đắk Nông,2023-08-08,Nam,35-44,Shopee Mall Search
+CUST-00339,100765,Thành phố Hà Nội,2026-06-21,Nữ,18-24,Shopee Mall Search
+CUST-00340,871222,Tỉnh Đồng Tháp,2025-12-14,Nữ,25-34,Giới thiệu bạn bè
+CUST-00341,631078,Tỉnh Đắk Lắk,2024-07-12,Nữ,25-34,TikTok Ads
+CUST-00342,101160,Thành phố Hà Nội,2025-09-12,Nam,25-34,Tự nhiên (Organic)
+CUST-00343,911406,Tỉnh Hậu Giang,2023-03-19,Nam,25-34,Google Search
+CUST-00344,810760,Tỉnh Đồng Nai,2024-10-04,Nữ,25-34,Shopee Mall Search
+CUST-00345,811008,Tỉnh Đồng Nai,2025-08-21,Nữ,35-44,Shopee Mall Search
+CUST-00346,101182,Thành phố Hà Nội,2023-05-27,Khác,25-34,Giới thiệu bạn bè
+CUST-00347,100280,Thành phố Hà Nội,2023-04-05,Nữ,25-34,TikTok Ads
+CUST-00348,100423,Thành phố Hà Nội,2026-09-23,Nam,25-34,Google Search
+CUST-00349,870178,Tỉnh Đồng Tháp,2024-09-06,Khác,25-34,TikTok Ads
+CUST-00350,700396,Thành phố Hồ Chí Minh,2025-01-04,Nữ,25-34,Facebook Ads
+CUST-00351,180877,Thành phố Hải Phòng,2025-10-05,Nam,35-44,Tự nhiên (Organic)
+CUST-00352,701875,Thành phố Hồ Chí Minh,2025-03-02,Nam,25-34,Google Search
+CUST-00353,631845,Tỉnh Đắk Lắk,2025-12-25,Nữ,35-44,Google Search
+CUST-00354,391525,Tỉnh Lai Châu,2024-04-12,Nam,35-44,Giới thiệu bạn bè
+CUST-00355,101115,Thành phố Hà Nội,2026-01-04,Nữ,25-34,Google Search
+CUST-00356,940405,Tỉnh Trà Vinh,2023-10-23,Nữ,35-44,Giới thiệu bạn bè
+CUST-00357,620716,Tỉnh Phú Yên,2026-02-28,Nữ,45-54,Giới thiệu bạn bè
+CUST-00358,591532,Tỉnh Bình Định,2024-09-29,Nam,35-44,Tự nhiên (Organic)
+CUST-00359,521817,Tỉnh Quảng Trị,2026-07-11,Nam,55+,Shopee Mall Search
+CUST-00360,101925,Thành phố Hà Nội,2025-06-17,Nữ,25-34,Shopee Mall Search
+CUST-00361,380777,Tỉnh Điện Biên,2025-12-10,Nữ,45-54,KOL/KOC Affiliate
+CUST-00362,920973,Tỉnh Kiên Giang,2023-10-21,Nam,25-34,KOL/KOC Affiliate
+CUST-00363,101018,Thành phố Hà Nội,2026-04-16,Nam,25-34,Google Search
+CUST-00364,180112,Thành phố Hải Phòng,2025-09-22,Nữ,35-44,Giới thiệu bạn bè
+CUST-00365,910232,Tỉnh Hậu Giang,2026-03-17,Nữ,18-24,Facebook Ads
+CUST-00366,330090,Tỉnh Lào Cai,2024-09-08,Nữ,35-44,Facebook Ads
+CUST-00367,561474,Tỉnh Quảng Nam,2024-01-09,Nam,55+,Shopee Mall Search
+CUST-00368,100448,Thành phố Hà Nội,2026-07-22,Nam,18-24,TikTok Ads
+CUST-00369,481400,Tỉnh Hà Tĩnh,2026-02-27,Nam,55+,Giới thiệu bạn bè
+CUST-00370,290750,Tỉnh Phú Thọ,2024-06-23,Nữ,55+,Giới thiệu bạn bè
+CUST-00371,171588,Tỉnh Hải Dương,2026-04-12,Nữ,35-44,Shopee Mall Search
+CUST-00372,440231,Tỉnh Thanh Hóa,2023-01-01,Nữ,25-34,Tự nhiên (Organic)
+CUST-00373,440650,Tỉnh Thanh Hóa,2024-06-28,Nữ,18-24,Giới thiệu bạn bè
+CUST-00374,970409,Tỉnh Cà Mau,2024-10-11,Nữ,25-34,Facebook Ads
+CUST-00375,950872,Tỉnh Sóc Trăng,2025-04-05,Nam,25-34,Tự nhiên (Organic)
+CUST-00376,361123,Tỉnh Sơn La,2023-12-12,Nữ,35-44,Shopee Mall Search
+CUST-00377,100336,Thành phố Hà Nội,2026-05-31,Nam,45-54,Shopee Mall Search
+CUST-00378,911333,Tỉnh Hậu Giang,2025-06-24,Nam,25-34,KOL/KOC Affiliate
+CUST-00379,461929,Tỉnh Nghệ An,2026-01-30,Nam,35-44,KOL/KOC Affiliate
+CUST-00380,810086,Tỉnh Đồng Nai,2024-08-17,Nữ,18-24,Google Search
+CUST-00381,290172,Tỉnh Phú Thọ,2024-06-08,Nam,25-34,TikTok Ads
+CUST-00382,601904,Tỉnh Gia Lai,2023-12-24,Nam,25-34,Shopee Mall Search
+CUST-00383,811298,Tỉnh Đồng Nai,2025-03-08,Nữ,25-34,Tự nhiên (Organic)
+CUST-00384,811839,Tỉnh Đồng Nai,2025-11-08,Nam,35-44,TikTok Ads
+CUST-00385,701410,Thành phố Hồ Chí Minh,2024-07-12,Nam,18-24,Tự nhiên (Organic)
+CUST-00386,351434,Tỉnh Hoà Bình,2024-11-13,Nam,25-34,KOL/KOC Affiliate
+CUST-00387,180315,Thành phố Hải Phòng,2026-07-27,Nữ,35-44,Shopee Mall Search
+CUST-00388,571023,Tỉnh Quảng Ngãi,2024-03-20,Nữ,35-44,Giới thiệu bạn bè
+CUST-00389,180730,Thành phố Hải Phòng,2025-10-30,Nam,35-44,Shopee Mall Search
+CUST-00390,241667,Tỉnh Lạng Sơn,2024-01-30,Khác,45-54,Giới thiệu bạn bè
+CUST-00391,810086,Tỉnh Đồng Nai,2024-09-06,Nữ,25-34,Shopee Mall Search
+CUST-00392,270036,Tỉnh Cao Bằng,2026-04-09,Nam,35-44,TikTok Ads
+CUST-00393,901113,Thành phố Cần Thơ,2024-07-20,Nữ,25-34,Shopee Mall Search
+CUST-00394,241940,Tỉnh Lạng Sơn,2024-06-21,Nữ,18-24,Shopee Mall Search
+CUST-00395,331989,Tỉnh Lào Cai,2023-08-07,Nữ,35-44,Google Search
+CUST-00396,961187,Tỉnh Bạc Liêu,2024-06-29,Nữ,25-34,Shopee Mall Search
+CUST-00397,560859,Tỉnh Quảng Nam,2026-10-04,Nam,25-34,Google Search
+CUST-00398,480545,Tỉnh Hà Tĩnh,2025-11-28,Nam,25-34,Giới thiệu bạn bè
+CUST-00399,861980,Tỉnh Tiền Giang,2024-12-10,Nữ,25-34,TikTok Ads
+CUST-00400,700366,Thành phố Hồ Chí Minh,2024-07-18,Nữ,25-34,KOL/KOC Affiliate
+CUST-00401,480252,Tỉnh Hà Tĩnh,2024-09-04,Nữ,25-34,Facebook Ads
+CUST-00402,821016,Tỉnh Bình Dương,2023-06-04,Nữ,25-34,Giới thiệu bạn bè
+CUST-00403,960784,Tỉnh Bạc Liêu,2025-10-07,Nữ,18-24,TikTok Ads
+CUST-00404,790991,Tỉnh Bà Rịa - Vũng Tàu,2023-05-01,Nữ,18-24,Shopee Mall Search
+CUST-00405,821803,Tỉnh Bình Dương,2024-12-07,Nữ,45-54,Tự nhiên (Organic)
+CUST-00406,850539,Tỉnh Long An,2025-07-25,Nữ,25-34,Shopee Mall Search
+CUST-00407,701753,Thành phố Hồ Chí Minh,2026-02-07,Nữ,45-54,Google Search
+CUST-00408,100423,Thành phố Hà Nội,2025-01-25,Nữ,18-24,Google Search
+CUST-00409,560647,Tỉnh Quảng Nam,2026-07-19,Khác,35-44,Facebook Ads
+CUST-00410,270008,Tỉnh Cao Bằng,2024-04-03,Nam,18-24,Facebook Ads
+CUST-00411,521357,Tỉnh Quảng Trị,2024-07-03,Nam,45-54,Facebook Ads
+CUST-00412,181716,Thành phố Hải Phòng,2024-09-19,Nữ,18-24,TikTok Ads
+CUST-00413,631772,Tỉnh Đắk Lắk,2024-07-30,Nữ,35-44,Google Search
+CUST-00414,960334,Tỉnh Bắc Kạn,2023-02-03,Nam,18-24,Tự nhiên (Organic)
+CUST-00415,821533,Tỉnh Bình Dương,2024-11-11,Nữ,25-34,Shopee Mall Search
+CUST-00416,200282,Tỉnh Quảng Ninh,2025-02-20,Nam,45-54,Giới thiệu bạn bè
+CUST-00417,791256,Tỉnh Bà Rịa - Vũng Tàu,2024-04-19,Nam,45-54,Shopee Mall Search
+CUST-00418,321404,Tỉnh Yên Bái,2024-02-19,Nam,45-54,Facebook Ads
+CUST-00419,510305,Tỉnh Quảng Bình,2026-04-26,Nữ,35-44,KOL/KOC Affiliate
+CUST-00420,550221,Thành phố Đà Nẵng,2024-11-18,Nam,55+,TikTok Ads
+CUST-00421,180146,Thành phố Hải Phòng,2023-12-25,Nam,25-34,TikTok Ads
+CUST-00422,591416,Tỉnh Bình Định,2023-09-10,Nam,35-44,Shopee Mall Search
+CUST-00423,101229,Thành phố Hà Nội,2025-03-23,Nam,25-34,Facebook Ads
+CUST-00424,100238,Thành phố Hà Nội,2026-07-29,Nam,35-44,Google Search
+CUST-00425,101000,Thành phố Hà Nội,2024-01-26,Nữ,45-54,Tự nhiên (Organic)
+CUST-00426,101591,Thành phố Hà Nội,2023-03-14,Nữ,35-44,KOL/KOC Affiliate
+CUST-00427,460476,Tỉnh Nghệ An,2025-11-28,Nam,35-44,Tự nhiên (Organic)
+CUST-00428,701211,Thành phố Hồ Chí Minh,2026-09-15,Nữ,25-34,KOL/KOC Affiliate
+CUST-00429,630585,Tỉnh Đắk Lắk,2026-04-26,Nam,18-24,KOL/KOC Affiliate
+CUST-00430,330522,Tỉnh Lào Cai,2024-06-08,Nữ,35-44,Facebook Ads
+CUST-00431,960784,Tỉnh Bạc Liêu,2025-02-15,Nam,35-44,Facebook Ads
+CUST-00432,220704,Tỉnh Bắc Ninh,2024-01-14,Nam,25-34,Tự nhiên (Organic)
+CUST-00433,790991,Tỉnh Bà Rịa - Vũng Tàu,2023-11-21,Nữ,25-34,Giới thiệu bạn bè
+CUST-00434,830410,Tỉnh Bình Phước,2026-03-13,Nữ,18-24,TikTok Ads
+CUST-00435,290780,Tỉnh Phú Thọ,2024-11-27,Nam,25-34,Giới thiệu bạn bè
+CUST-00436,161244,Tỉnh Hưng Yên,2024-03-31,Nam,18-24,Facebook Ads
+CUST-00437,100774,Thành phố Hà Nội,2024-04-12,Nữ,35-44,Tự nhiên (Organic)
+CUST-00438,661312,Tỉnh Ninh Thuận,2026-04-09,Nữ,35-44,Shopee Mall Search
+CUST-00439,440231,Tỉnh Thanh Hóa,2025-10-26,Nam,45-54,Facebook Ads
+CUST-00440,430275,Tỉnh Ninh Bình,2026-01-16,Nữ,25-34,Facebook Ads
+CUST-00441,101731,Thành phố Hà Nội,2026-08-31,Nam,25-34,KOL/KOC Affiliate
+CUST-00442,570923,Tỉnh Quảng Ngãi,2026-08-01,Nam,35-44,Facebook Ads
+CUST-00443,821218,Tỉnh Bình Dương,2026-06-14,Nữ,35-44,TikTok Ads
+CUST-00444,561479,Thành phố Huế,2026-10-11,Nữ,18-24,Facebook Ads
+CUST-00445,920292,Tỉnh Kiên Giang,2026-02-08,Nữ,18-24,Tự nhiên (Organic)
+CUST-00446,701944,Thành phố Hồ Chí Minh,2024-01-18,Nữ,25-34,Google Search
+CUST-00447,820847,Tỉnh Bình Dương,2026-06-08,Nam,35-44,Tự nhiên (Organic)
+CUST-00448,521779,Tỉnh Quảng Trị,2023-01-20,Nữ,25-34,Facebook Ads
+CUST-00449,820833,Tỉnh Bình Dương,2026-05-02,Nam,25-34,KOL/KOC Affiliate
+CUST-00450,100811,Thành phố Hà Nội,2026-10-22,Nữ,25-34,Tự nhiên (Organic)
+CUST-00451,591201,Tỉnh Bình Định,2026-01-12,Nữ,45-54,KOL/KOC Affiliate
+CUST-00452,900381,Thành phố Cần Thơ,2023-11-09,Nam,18-24,Facebook Ads
+CUST-00453,621217,Tỉnh Phú Yên,2023-10-09,Nữ,45-54,KOL/KOC Affiliate
+CUST-00454,811966,Tỉnh Đồng Nai,2025-04-16,Nam,18-24,Shopee Mall Search
+CUST-00455,511290,Tỉnh Quảng Bình,2023-03-22,Nữ,35-44,Tự nhiên (Organic)
+CUST-00456,550140,Thành phố Đà Nẵng,2023-12-05,Nữ,25-34,KOL/KOC Affiliate
+CUST-00457,331395,Tỉnh Lào Cai,2025-04-14,Nữ,18-24,TikTok Ads
+CUST-00458,620066,Tỉnh Phú Yên,2024-10-04,Nam,18-24,Tự nhiên (Organic)
+CUST-00459,960206,Tỉnh Bắc Kạn,2025-10-09,Nữ,45-54,Giới thiệu bạn bè
+CUST-00460,570569,Tỉnh Quảng Ngãi,2026-09-19,Nữ,25-34,KOL/KOC Affiliate
+CUST-00461,460609,Tỉnh Nghệ An,2024-08-14,Nam,25-34,Facebook Ads
+CUST-00462,700007,Thành phố Hồ Chí Minh,2025-05-23,Nữ,18-24,Shopee Mall Search
+CUST-00463,520034,Tỉnh Quảng Trị,2025-09-16,Nam,35-44,Facebook Ads
+CUST-00464,971578,Tỉnh Cà Mau,2026-04-22,Nam,25-34,KOL/KOC Affiliate
+CUST-00465,170909,Tỉnh Hải Dương,2026-07-30,Nam,35-44,TikTok Ads
+CUST-00466,480399,Tỉnh Hà Tĩnh,2026-11-24,Nữ,25-34,Giới thiệu bạn bè
+CUST-00467,420858,Tỉnh Nam Định,2025-09-10,Nữ,25-34,KOL/KOC Affiliate
+CUST-00468,101385,Thành phố Hà Nội,2024-09-03,Nữ,18-24,KOL/KOC Affiliate
+CUST-00469,811468,Tỉnh Đồng Nai,2025-11-30,Nam,25-34,Tự nhiên (Organic)
+CUST-00470,880576,Tỉnh An Giang,2023-08-12,Nữ,18-24,Google Search
+CUST-00471,960334,Tỉnh Bắc Kạn,2024-04-29,Nữ,35-44,Google Search
+CUST-00472,581918,Tỉnh Kon Tum,2024-08-16,Nam,35-44,Shopee Mall Search
+CUST-00473,181262,Thành phố Hải Phòng,2024-08-31,Nam,18-24,Facebook Ads
+CUST-00474,101965,Thành phố Hà Nội,2024-06-05,Nữ,25-34,Google Search
+CUST-00475,960613,Tỉnh Bạc Liêu,2026-09-29,Nam,25-34,KOL/KOC Affiliate
+CUST-00476,830222,Tỉnh Bình Phước,2024-02-02,Nam,25-34,Giới thiệu bạn bè
+CUST-00477,960763,Tỉnh Bắc Kạn,2024-01-17,Khác,25-34,Tự nhiên (Organic)
+CUST-00478,180655,Thành phố Hải Phòng,2024-06-14,Nữ,18-24,Facebook Ads
+CUST-00479,901438,Thành phố Cần Thơ,2026-03-02,Nữ,45-54,Google Search
+CUST-00480,101432,Thành phố Hà Nội,2023-04-30,Nam,25-34,Tự nhiên (Organic)
+CUST-00481,650143,Tỉnh Khánh Hòa,2025-06-06,Nữ,25-34,Tự nhiên (Organic)
+CUST-00482,791175,Tỉnh Bà Rịa - Vũng Tàu,2025-09-12,Nam,25-34,Tự nhiên (Organic)
+CUST-00483,180685,Thành phố Hải Phòng,2024-10-18,Nam,25-34,Shopee Mall Search
+CUST-00484,101229,Thành phố Hà Nội,2023-09-13,Nam,18-24,Google Search
+CUST-00485,480782,Tỉnh Hà Tĩnh,2023-11-29,Nam,18-24,KOL/KOC Affiliate
+CUST-00486,861074,Tỉnh Tiền Giang,2023-02-18,Nữ,18-24,Shopee Mall Search
+CUST-00487,601431,Tỉnh Gia Lai,2024-09-05,Nam,25-34,Tự nhiên (Organic)
+CUST-00488,360586,Tỉnh Sơn La,2024-09-02,Nam,25-34,KOL/KOC Affiliate
+CUST-00489,510398,Tỉnh Quảng Bình,2024-09-10,Nữ,25-34,Tự nhiên (Organic)
+CUST-00490,951411,Tỉnh Sóc Trăng,2024-07-09,Nữ,35-44,Tự nhiên (Organic)
+CUST-00491,181894,Thành phố Hải Phòng,2026-10-28,Nam,18-24,TikTok Ads
+CUST-00492,380888,Tỉnh Điện Biên,2025-12-09,Nữ,18-24,TikTok Ads
+CUST-00493,791995,Tỉnh Bà Rịa - Vũng Tàu,2026-08-26,Nam,18-24,Google Search
+CUST-00494,870369,Tỉnh Đồng Tháp,2026-10-09,Nữ,25-34,KOL/KOC Affiliate
+CUST-00495,921637,Tỉnh Kiên Giang,2023-08-16,Nữ,45-54,Shopee Mall Search
+CUST-00496,521976,Tỉnh Quảng Trị,2025-03-28,Nữ,35-44,TikTok Ads
+CUST-00497,630599,Tỉnh Đắk Lắk,2026-06-04,Nam,45-54,KOL/KOC Affiliate
+CUST-00498,870295,Tỉnh Đồng Tháp,2026-07-18,Nam,25-34,Giới thiệu bạn bè
+CUST-00499,651327,Tỉnh Khánh Hòa,2026-08-15,Nữ,18-24,Google Search
+CUST-00500,571738,Tỉnh Quảng Ngãi,2024-09-11,Nữ,25-34,TikTok Ads
+CUST-00501,700166,Thành phố Hồ Chí Minh,2026-07-17,Nữ,25-34,Giới thiệu bạn bè
+CUST-00502,441281,Tỉnh Thanh Hóa,2024-08-27,Nam,18-24,Tự nhiên (Organic)
+CUST-00503,101742,Thành phố Hà Nội,2023-03-11,Nam,25-34,Shopee Mall Search
+CUST-00504,630064,Tỉnh Đắk Lắk,2024-08-05,Nữ,18-24,KOL/KOC Affiliate
+CUST-00505,811031,Tỉnh Đồng Nai,2025-08-30,Nữ,25-34,KOL/KOC Affiliate
+CUST-00506,590153,Tỉnh Bình Định,2026-06-30,Nam,18-24,KOL/KOC Affiliate
+CUST-00507,650352,Tỉnh Khánh Hòa,2025-07-28,Nữ,18-24,Shopee Mall Search
+CUST-00508,310972,Tỉnh Hà Giang,2025-10-17,Nữ,18-24,Giới thiệu bạn bè
+CUST-00509,860654,Tỉnh Tiền Giang,2026-07-07,Nam,45-54,Facebook Ads
+CUST-00510,170170,Tỉnh Hải Dương,2026-06-14,Nữ,25-34,KOL/KOC Affiliate
+CUST-00511,961601,Tỉnh Bắc Kạn,2024-06-25,Nam,25-34,TikTok Ads
+CUST-00512,940405,Tỉnh Trà Vinh,2023-01-02,Nữ,35-44,Tự nhiên (Organic)
+CUST-00513,221740,Tỉnh Bắc Giang,2023-05-01,Nam,35-44,Facebook Ads
+CUST-00514,650353,Tỉnh Khánh Hòa,2025-11-25,Nữ,18-24,Facebook Ads
+CUST-00515,271039,Tỉnh Cao Bằng,2026-08-11,Nữ,25-34,Facebook Ads
+CUST-00516,181454,Thành phố Hải Phòng,2026-09-08,Nữ,25-34,KOL/KOC Affiliate
+CUST-00517,570960,Tỉnh Quảng Ngãi,2023-06-05,Nữ,25-34,Facebook Ads
+CUST-00518,810834,Tỉnh Đồng Nai,2025-09-26,Nữ,25-34,Google Search
+CUST-00519,901501,Thành phố Cần Thơ,2026-02-24,Nam,18-24,Tự nhiên (Organic)
+CUST-00520,870023,Tỉnh Đồng Tháp,2026-01-10,Nữ,25-34,Tự nhiên (Organic)
+CUST-00521,291652,Tỉnh Phú Thọ,2024-06-15,Nam,18-24,Tự nhiên (Organic)
+CUST-00522,461379,Tỉnh Nghệ An,2025-07-10,Nữ,18-24,Facebook Ads
+CUST-00523,281529,Tỉnh Vĩnh Phúc,2025-05-28,Nữ,25-34,KOL/KOC Affiliate
+CUST-00524,700841,Thành phố Hồ Chí Minh,2025-09-06,Nam,35-44,Giới thiệu bạn bè
+CUST-00525,310768,Tỉnh Hà Giang,2026-02-08,Nam,18-24,Google Search
+CUST-00526,701143,Thành phố Hồ Chí Minh,2025-03-27,Nam,18-24,KOL/KOC Affiliate
+CUST-00527,631283,Tỉnh Đắk Lắk,2024-01-12,Nữ,25-34,Shopee Mall Search
+CUST-00528,201850,Tỉnh Quảng Ninh,2024-06-07,Nam,25-34,Tự nhiên (Organic)
+CUST-00529,181714,Thành phố Hải Phòng,2025-07-28,Nữ,35-44,Tự nhiên (Organic)
+CUST-00530,280107,Tỉnh Vĩnh Phúc,2025-08-06,Nữ,18-24,KOL/KOC Affiliate
+CUST-00531,560303,Tỉnh Quảng Nam,2024-03-06,Nam,25-34,Tự nhiên (Organic)
+CUST-00532,101893,Thành phố Hà Nội,2023-01-29,Nữ,18-24,TikTok Ads
+CUST-00533,600776,Tỉnh Gia Lai,2024-07-29,Nam,25-34,Google Search
+CUST-00534,101160,Thành phố Hà Nội,2026-04-13,Nữ,25-34,Giới thiệu bạn bè
+CUST-00535,660113,Tỉnh Ninh Thuận,2026-01-29,Nam,35-44,KOL/KOC Affiliate
+CUST-00536,550209,Thành phố Đà Nẵng,2024-01-27,Nữ,25-34,Shopee Mall Search
+CUST-00537,570817,Tỉnh Quảng Ngãi,2023-08-29,Nam,25-34,Giới thiệu bạn bè
+CUST-00538,351434,Tỉnh Hoà Bình,2023-05-14,Nam,25-34,Google Search
+CUST-00539,521544,Tỉnh Quảng Trị,2026-06-16,Nam,18-24,Google Search
+CUST-00540,101789,Thành phố Hà Nội,2025-07-05,Khác,18-24,Google Search
+CUST-00541,100394,Thành phố Hà Nội,2024-11-06,Nam,18-24,Google Search
+CUST-00542,310403,Tỉnh Hà Giang,2026-08-19,Nữ,35-44,Facebook Ads
+CUST-00543,851083,Tỉnh Long An,2025-06-06,Nam,35-44,Google Search
+CUST-00544,291093,Tỉnh Phú Thọ,2023-04-06,Nam,45-54,Shopee Mall Search
+CUST-00545,200073,Tỉnh Quảng Ninh,2026-09-28,Nam,25-34,KOL/KOC Affiliate
+CUST-00546,790894,Tỉnh Bà Rịa - Vũng Tàu,2025-06-23,Nữ,25-34,Shopee Mall Search
+CUST-00547,171795,Tỉnh Hải Dương,2025-05-24,Nữ,18-24,Shopee Mall Search
+CUST-00548,570327,Tỉnh Quảng Ngãi,2025-06-04,Nữ,25-34,KOL/KOC Affiliate
+CUST-00549,791640,Tỉnh Bà Rịa - Vũng Tàu,2023-10-04,Nam,45-54,Google Search
+CUST-00550,790894,Tỉnh Bà Rịa - Vũng Tàu,2025-06-16,Nam,35-44,Shopee Mall Search
+CUST-00551,861048,Tỉnh Tiền Giang,2023-11-08,Nữ,18-24,Facebook Ads
+CUST-00552,631283,Tỉnh Đắk Lắk,2023-05-18,Nam,18-24,Tự nhiên (Organic)
+CUST-00553,951411,Tỉnh Sóc Trăng,2026-07-28,Nam,25-34,KOL/KOC Affiliate
+CUST-00554,271274,Tỉnh Cao Bằng,2026-11-08,Nam,35-44,Giới thiệu bạn bè
+CUST-00555,820207,Tỉnh Bình Dương,2026-02-05,Nam,25-34,KOL/KOC Affiliate
+CUST-00556,920590,Tỉnh Kiên Giang,2026-06-11,Nữ,25-34,Giới thiệu bạn bè
+CUST-00557,701690,Thành phố Hồ Chí Minh,2024-12-19,Nữ,18-24,Google Search
+CUST-00558,830080,Tỉnh Bình Phước,2023-02-01,Nữ,18-24,TikTok Ads
+CUST-00559,901430,Thành phố Cần Thơ,2024-08-27,Nam,25-34,KOL/KOC Affiliate
+CUST-00560,101040,Thành phố Hà Nội,2025-08-20,Nữ,35-44,Google Search
+CUST-00561,100239,Thành phố Hà Nội,2023-07-28,Nữ,25-34,KOL/KOC Affiliate
+CUST-00562,930245,Tỉnh Bến Tre,2026-08-21,Khác,35-44,Shopee Mall Search
+CUST-00563,441961,Tỉnh Thanh Hóa,2025-11-08,Nữ,25-34,Facebook Ads
+CUST-00564,650062,Tỉnh Khánh Hòa,2023-07-26,Nữ,55+,TikTok Ads
+CUST-00565,700045,Thành phố Hồ Chí Minh,2026-10-31,Nữ,18-24,Facebook Ads
+CUST-00566,410033,Tỉnh Thái Bình,2023-11-24,Nữ,18-24,Shopee Mall Search
+CUST-00567,701257,Thành phố Hồ Chí Minh,2025-07-15,Nữ,18-24,Tự nhiên (Organic)
+CUST-00568,551852,Thành phố Đà Nẵng,2024-01-31,Nam,25-34,Shopee Mall Search
+CUST-00569,580343,Tỉnh Kon Tum,2024-11-03,Nam,35-44,Google Search
+CUST-00570,101591,Thành phố Hà Nội,2024-03-14,Nam,18-24,Shopee Mall Search
+CUST-00571,901438,Thành phố Cần Thơ,2025-07-09,Nữ,45-54,Google Search
+CUST-00572,640459,Tỉnh Đắk Nông,2026-11-04,Nam,45-54,Facebook Ads
+CUST-00573,550140,Thành phố Đà Nẵng,2023-07-15,Nam,18-24,Tự nhiên (Organic)
+CUST-00574,600975,Tỉnh Gia Lai,2024-01-31,Nữ,35-44,Tự nhiên (Organic)
+CUST-00575,200162,Tỉnh Quảng Ninh,2025-10-28,Nam,25-34,Facebook Ads
+CUST-00576,620227,Tỉnh Phú Yên,2026-08-16,Nam,35-44,Giới thiệu bạn bè
+CUST-00577,440932,Tỉnh Thanh Hóa,2023-11-24,Nữ,35-44,Giới thiệu bạn bè
+CUST-00578,861631,Tỉnh Tiền Giang,2026-10-26,Nữ,25-34,KOL/KOC Affiliate
+CUST-00579,961988,Tỉnh Bạc Liêu,2024-05-04,Nữ,35-44,Shopee Mall Search
+CUST-00580,861255,Tỉnh Tiền Giang,2023-03-06,Nữ,25-34,Google Search
+CUST-00581,880553,Tỉnh An Giang,2024-08-04,Nữ,25-34,Tự nhiên (Organic)
+CUST-00582,860656,Tỉnh Tiền Giang,2025-01-16,Khác,35-44,Tự nhiên (Organic)
+CUST-00583,891225,Tỉnh Vĩnh Long,2026-11-10,Nữ,35-44,Giới thiệu bạn bè
+CUST-00584,900346,Thành phố Cần Thơ,2025-02-27,Nam,25-34,KOL/KOC Affiliate
+CUST-00585,441037,Tỉnh Thanh Hóa,2023-10-31,Nữ,35-44,KOL/KOC Affiliate
+CUST-00586,811537,Tỉnh Đồng Nai,2026-03-10,Nữ,25-34,Tự nhiên (Organic)
+CUST-00587,311684,Tỉnh Hà Giang,2025-11-20,Nữ,25-34,Google Search
+CUST-00588,460118,Tỉnh Nghệ An,2026-06-12,Nam,35-44,Google Search
+CUST-00589,800577,Tỉnh Bình Thuận,2025-07-20,Nam,18-24,Facebook Ads
+CUST-00590,310509,Tỉnh Hà Giang,2026-08-11,Nữ,35-44,Shopee Mall Search
+CUST-00591,321109,Tỉnh Yên Bái,2026-06-30,Nam,25-34,KOL/KOC Affiliate
+CUST-00592,700370,Thành phố Hồ Chí Minh,2023-06-05,Nữ,25-34,Tự nhiên (Organic)
+CUST-00593,101901,Thành phố Hà Nội,2023-04-27,Nữ,55+,Tự nhiên (Organic)
+CUST-00594,251834,Tỉnh Thái Nguyên,2024-04-19,Nữ,18-24,Google Search
+CUST-00595,810665,Tỉnh Đồng Nai,2025-07-12,Nữ,35-44,Facebook Ads
+CUST-00596,270814,Tỉnh Cao Bằng,2025-01-02,Nữ,25-34,Facebook Ads
+CUST-00597,600878,Tỉnh Gia Lai,2023-03-20,Nam,18-24,TikTok Ads
+CUST-00598,100085,Thành phố Hà Nội,2023-11-07,Nữ,18-24,Shopee Mall Search
+CUST-00599,481777,Tỉnh Hà Tĩnh,2025-02-09,Nữ,45-54,Shopee Mall Search
+CUST-00600,641558,Tỉnh Đắk Nông,2023-05-07,Nữ,35-44,Tự nhiên (Organic)
+CUST-00601,180664,Thành phố Hải Phòng,2023-07-02,Nam,35-44,Shopee Mall Search
+CUST-00602,801094,Tỉnh Bình Thuận,2026-01-30,Nam,35-44,Google Search
+CUST-00603,330761,Tỉnh Lào Cai,2024-07-17,Nam,18-24,Tự nhiên (Organic)
+CUST-00604,950456,Tỉnh Sóc Trăng,2025-04-14,Nam,35-44,Google Search
+CUST-00605,810608,Tỉnh Đồng Nai,2026-08-02,Nữ,35-44,Shopee Mall Search
+CUST-00606,810214,Tỉnh Đồng Nai,2023-10-19,Nam,25-34,Facebook Ads
+CUST-00607,101619,Thành phố Hà Nội,2023-09-17,Nam,25-34,Facebook Ads
+CUST-00608,901309,Thành phố Cần Thơ,2025-02-16,Nam,25-34,Google Search
+CUST-00609,801860,Tỉnh Bình Thuận,2025-04-21,Nữ,18-24,KOL/KOC Affiliate
+CUST-00610,700013,Thành phố Hồ Chí Minh,2023-02-07,Nữ,25-34,Shopee Mall Search
+CUST-00611,181262,Thành phố Hải Phòng,2025-01-27,Nam,18-24,Tự nhiên (Organic)
+CUST-00612,831120,Tỉnh Bình Phước,2025-05-09,Nam,18-24,Facebook Ads
+CUST-00613,351247,Tỉnh Hoà Bình,2025-07-30,Nữ,25-34,Tự nhiên (Organic)
+CUST-00614,251979,Tỉnh Thái Nguyên,2025-11-25,Nữ,25-34,Google Search
+CUST-00615,290780,Tỉnh Phú Thọ,2026-06-08,Nữ,35-44,Tự nhiên (Organic)
+CUST-00616,200282,Tỉnh Quảng Ninh,2025-05-24,Nữ,35-44,Tự nhiên (Organic)
+CUST-00617,700024,Thành phố Hồ Chí Minh,2025-01-30,Nữ,45-54,TikTok Ads
+CUST-00618,330984,Tỉnh Lào Cai,2024-12-04,Nam,18-24,Tự nhiên (Organic)
+CUST-00619,290347,Tỉnh Phú Thọ,2023-07-16,Nam,25-34,Facebook Ads
+CUST-00620,200282,Tỉnh Quảng Ninh,2024-01-27,Nam,25-34,Giới thiệu bạn bè
+CUST-00621,850294,Tỉnh Long An,2024-05-13,Nam,25-34,Facebook Ads
+CUST-00622,880553,Tỉnh An Giang,2024-12-25,Nam,25-34,KOL/KOC Affiliate
+CUST-00623,440231,Tỉnh Thanh Hóa,2026-09-03,Nam,25-34,Shopee Mall Search
+CUST-00624,100971,Thành phố Hà Nội,2024-10-26,Nam,35-44,KOL/KOC Affiliate
+CUST-00625,101308,Thành phố Hà Nội,2023-10-01,Nữ,25-34,KOL/KOC Affiliate
+CUST-00626,850578,Tỉnh Long An,2026-06-11,Nam,35-44,TikTok Ads
+CUST-00627,100272,Thành phố Hà Nội,2024-01-29,Nam,18-24,TikTok Ads
+CUST-00628,441144,Tỉnh Thanh Hóa,2024-08-27,Nữ,25-34,TikTok Ads
+CUST-00629,560171,Tỉnh Quảng Nam,2025-03-12,Nữ,18-24,Tự nhiên (Organic)
+CUST-00630,551475,Thành phố Đà Nẵng,2026-02-22,Nữ,25-34,Giới thiệu bạn bè
+CUST-00631,100765,Thành phố Hà Nội,2023-10-01,Nữ,18-24,Tự nhiên (Organic)
+CUST-00632,280819,Tỉnh Vĩnh Phúc,2025-10-09,Nữ,18-24,Giới thiệu bạn bè
+CUST-00633,160498,Tỉnh Hưng Yên,2026-04-03,Nữ,35-44,Shopee Mall Search
+CUST-00634,840565,Tỉnh Tây Ninh,2023-12-21,Nam,18-24,Giới thiệu bạn bè
+CUST-00635,100291,Thành phố Hà Nội,2025-03-06,Nam,25-34,Giới thiệu bạn bè
+CUST-00636,961116,Tỉnh Bắc Kạn,2026-03-10,Nữ,25-34,Google Search
+CUST-00637,920292,Tỉnh Kiên Giang,2026-05-19,Nam,25-34,Shopee Mall Search
+CUST-00638,401361,Tỉnh Hà Nam,2025-03-08,Nam,35-44,Google Search
+CUST-00639,100512,Thành phố Hà Nội,2026-06-23,Nam,25-34,KOL/KOC Affiliate
+CUST-00640,971130,Tỉnh Cà Mau,2025-07-17,Nữ,18-24,Facebook Ads
+CUST-00641,901073,Thành phố Cần Thơ,2026-03-20,Nam,18-24,TikTok Ads
+CUST-00642,391266,Tỉnh Lai Châu,2025-08-25,Nữ,18-24,KOL/KOC Affiliate
+CUST-00643,311516,Tỉnh Hà Giang,2025-05-16,Nam,25-34,Facebook Ads
+CUST-00644,311121,Tỉnh Hà Giang,2023-01-09,Nữ,18-24,Giới thiệu bạn bè
+CUST-00645,961705,Tỉnh Bạc Liêu,2026-08-16,Nữ,35-44,KOL/KOC Affiliate
+CUST-00646,100518,Thành phố Hà Nội,2023-01-18,Nữ,25-34,Google Search
+CUST-00647,401502,Tỉnh Hà Nam,2025-12-20,Nam,25-34,Facebook Ads
+CUST-00648,180685,Thành phố Hải Phòng,2024-05-22,Nữ,25-34,Google Search
+CUST-00649,791256,Tỉnh Bà Rịa - Vũng Tàu,2024-06-27,Nam,25-34,Shopee Mall Search
+CUST-00650,520983,Tỉnh Quảng Trị,2025-12-29,Nam,18-24,Shopee Mall Search
+CUST-00651,591815,Tỉnh Bình Định,2024-09-21,Nam,25-34,Giới thiệu bạn bè
+CUST-00652,850542,Tỉnh Long An,2025-03-18,Nam,18-24,Shopee Mall Search
+CUST-00653,271039,Tỉnh Cao Bằng,2026-07-02,Nữ,25-34,Facebook Ads
+CUST-00654,630328,Tỉnh Đắk Lắk,2024-04-13,Nữ,18-24,Shopee Mall Search
+CUST-00655,391266,Tỉnh Lai Châu,2023-04-04,Nữ,25-34,Facebook Ads
+CUST-00656,200073,Tỉnh Quảng Ninh,2025-05-29,Nữ,18-24,Giới thiệu bạn bè
+CUST-00657,830823,Tỉnh Bình Phước,2023-10-27,Nữ,18-24,Shopee Mall Search
+CUST-00658,630019,Tỉnh Đắk Lắk,2023-07-16,Nam,35-44,Tự nhiên (Organic)
+CUST-00659,860654,Tỉnh Tiền Giang,2025-09-06,Nữ,35-44,KOL/KOC Affiliate
+CUST-00660,590968,Tỉnh Bình Định,2025-05-24,Nam,18-24,Giới thiệu bạn bè
+CUST-00661,100663,Thành phố Hà Nội,2023-12-13,Nữ,18-24,Shopee Mall Search
+CUST-00662,650771,Tỉnh Khánh Hòa,2025-09-10,Nữ,18-24,KOL/KOC Affiliate
+CUST-00663,950296,Tỉnh Sóc Trăng,2023-08-05,Nữ,25-34,KOL/KOC Affiliate
+CUST-00664,481429,Tỉnh Hà Tĩnh,2023-01-05,Nữ,18-24,KOL/KOC Affiliate
+CUST-00665,441593,Tỉnh Thanh Hóa,2025-02-28,Nam,35-44,Tự nhiên (Organic)
+CUST-00666,170909,Tỉnh Hải Dương,2025-04-03,Nữ,25-34,Facebook Ads
+CUST-00667,510110,Tỉnh Quảng Bình,2026-08-12,Nữ,18-24,KOL/KOC Affiliate
+CUST-00668,100124,Thành phố Hà Nội,2025-12-30,Nữ,35-44,KOL/KOC Affiliate
+CUST-00669,311349,Tỉnh Hà Giang,2023-05-02,Nữ,35-44,Shopee Mall Search
+CUST-00670,171857,Tỉnh Hải Dương,2025-09-12,Nữ,35-44,Google Search
+CUST-00671,101728,Thành phố Hà Nội,2026-05-01,Nữ,55+,Google Search
+CUST-00672,100810,Thành phố Hà Nội,2024-05-25,Nữ,35-44,Tự nhiên (Organic)
+CUST-00673,920994,Tỉnh Kiên Giang,2024-08-16,Nam,18-24,TikTok Ads
+CUST-00674,700326,Thành phố Hồ Chí Minh,2023-06-08,Nữ,25-34,KOL/KOC Affiliate
+CUST-00675,550140,Thành phố Đà Nẵng,2026-04-03,Nữ,18-24,Tự nhiên (Organic)
+CUST-00676,271531,Tỉnh Cao Bằng,2024-06-17,Nữ,25-34,KOL/KOC Affiliate
+CUST-00677,810856,Tỉnh Đồng Nai,2025-07-20,Nữ,25-34,Tự nhiên (Organic)
+CUST-00678,250993,Tỉnh Thái Nguyên,2025-07-07,Nữ,25-34,TikTok Ads
+CUST-00679,440686,Tỉnh Thanh Hóa,2025-05-26,Nữ,18-24,Tự nhiên (Organic)
+CUST-00680,700626,Thành phố Hồ Chí Minh,2023-11-15,Nam,18-24,Shopee Mall Search
+CUST-00681,911971,Tỉnh Hậu Giang,2026-03-14,Nữ,25-34,Tự nhiên (Organic)
+CUST-00682,641632,Tỉnh Đắk Nông,2026-01-06,Nữ,18-24,TikTok Ads
+CUST-00683,571382,Tỉnh Quảng Ngãi,2023-05-31,Nam,25-34,Giới thiệu bạn bè
+CUST-00684,700778,Thành phố Hồ Chí Minh,2026-03-02,Nữ,25-34,Google Search
+CUST-00685,331442,Tỉnh Lào Cai,2024-03-03,Nữ,35-44,Shopee Mall Search
+CUST-00686,960678,Tỉnh Bắc Kạn,2023-05-17,Nam,18-24,TikTok Ads
+CUST-00687,811031,Tỉnh Đồng Nai,2025-01-16,Nữ,35-44,TikTok Ads
+CUST-00688,700290,Thành phố Hồ Chí Minh,2023-10-30,Nữ,45-54,TikTok Ads
+CUST-00689,871418,Tỉnh Đồng Tháp,2025-07-16,Nữ,35-44,TikTok Ads
+CUST-00690,800120,Tỉnh Bình Thuận,2024-09-22,Nữ,25-34,Shopee Mall Search
+CUST-00691,651445,Tỉnh Khánh Hòa,2026-03-07,Nữ,35-44,Google Search
+CUST-00692,551207,Thành phố Đà Nẵng,2025-10-05,Nữ,25-34,Tự nhiên (Organic)
+CUST-00693,660132,Tỉnh Ninh Thuận,2025-11-04,Nữ,18-24,Giới thiệu bạn bè
+CUST-00694,521012,Tỉnh Quảng Trị,2024-04-03,Nam,18-24,TikTok Ads
+CUST-00695,810445,Tỉnh Đồng Nai,2023-12-02,Nữ,18-24,Google Search
+CUST-00696,220952,Tỉnh Bắc Giang,2026-10-27,Nữ,35-44,Tự nhiên (Organic)
+CUST-00697,320025,Tỉnh Yên Bái,2026-01-09,Nữ,35-44,Shopee Mall Search
+CUST-00698,101443,Thành phố Hà Nội,2026-10-05,Nam,25-34,KOL/KOC Affiliate
+CUST-00699,481019,Tỉnh Hà Tĩnh,2024-09-09,Nam,18-24,Shopee Mall Search
+CUST-00700,100724,Thành phố Hà Nội,2025-12-07,Nữ,25-34,Facebook Ads
+CUST-00701,351751,Tỉnh Hoà Bình,2026-06-30,Nam,18-24,Google Search
+CUST-00702,651289,Tỉnh Khánh Hòa,2025-10-29,Nam,25-34,Giới thiệu bạn bè
+CUST-00703,101219,Thành phố Hà Nội,2026-05-15,Nam,35-44,TikTok Ads
+CUST-00704,850294,Tỉnh Long An,2024-05-06,Nữ,35-44,KOL/KOC Affiliate
+CUST-00705,101000,Thành phố Hà Nội,2026-07-24,Nữ,18-24,Google Search
+CUST-00706,101401,Thành phố Hà Nội,2024-05-10,Nam,35-44,Facebook Ads
+CUST-00707,881851,Tỉnh An Giang,2025-04-09,Nữ,25-34,Giới thiệu bạn bè
+CUST-00708,291208,Tỉnh Phú Thọ,2026-05-09,Nữ,18-24,TikTok Ads
+CUST-00709,700344,Thành phố Hồ Chí Minh,2024-03-07,Nam,25-34,Tự nhiên (Organic)
+CUST-00710,101355,Thành phố Hà Nội,2023-09-03,Nữ,45-54,KOL/KOC Affiliate
+CUST-00711,100149,Thành phố Hà Nội,2024-09-09,Nữ,18-24,Facebook Ads
+CUST-00712,440625,Tỉnh Thanh Hóa,2024-03-11,Nam,35-44,Tự nhiên (Organic)
+CUST-00713,251834,Tỉnh Thái Nguyên,2024-09-14,Nam,25-34,Shopee Mall Search
+CUST-00714,701603,Thành phố Hồ Chí Minh,2026-05-20,Nữ,25-34,Tự nhiên (Organic)
+CUST-00715,821805,Tỉnh Bình Dương,2026-05-06,Nam,35-44,Facebook Ads
+CUST-00716,220704,Tỉnh Bắc Ninh,2025-08-15,Nam,25-34,Shopee Mall Search
+CUST-00717,561365,Tỉnh Quảng Nam,2023-12-30,Nữ,25-34,Shopee Mall Search
+CUST-00718,481400,Tỉnh Hà Tĩnh,2025-04-19,Nam,25-34,KOL/KOC Affiliate
+CUST-00719,670491,Tỉnh Lâm Đồng,2023-09-12,Nữ,35-44,Facebook Ads
+CUST-00720,181885,Thành phố Hải Phòng,2023-01-13,Nam,18-24,KOL/KOC Affiliate
+CUST-00721,101939,Thành phố Hà Nội,2024-07-13,Nam,25-34,Shopee Mall Search
+CUST-00722,180220,Thành phố Hải Phòng,2026-03-21,Nữ,25-34,TikTok Ads
+CUST-00723,181530,Thành phố Hải Phòng,2025-04-12,Nam,18-24,KOL/KOC Affiliate
+CUST-00724,940895,Tỉnh Trà Vinh,2024-04-28,Nam,55+,Google Search
+CUST-00725,411347,Tỉnh Thái Bình,2026-04-27,Nam,25-34,Google Search
+CUST-00726,971108,Tỉnh Cà Mau,2025-03-17,Nam,35-44,TikTok Ads
+CUST-00727,810445,Tỉnh Đồng Nai,2026-02-20,Nam,35-44,Tự nhiên (Organic)
+CUST-00728,200191,Tỉnh Quảng Ninh,2023-06-12,Nữ,55+,KOL/KOC Affiliate
+CUST-00729,901026,Thành phố Cần Thơ,2025-02-17,Nữ,25-34,Facebook Ads
+CUST-00730,701674,Thành phố Hồ Chí Minh,2025-07-11,Nam,35-44,Google Search
+CUST-00731,521645,Tỉnh Quảng Trị,2023-03-12,Nữ,18-24,Tự nhiên (Organic)
+CUST-00732,460549,Tỉnh Nghệ An,2026-06-23,Nữ,25-34,Facebook Ads
+CUST-00733,101720,Thành phố Hà Nội,2025-03-26,Nam,25-34,KOL/KOC Affiliate
+CUST-00734,840711,Tỉnh Tây Ninh,2025-10-19,Nam,18-24,Giới thiệu bạn bè
+CUST-00735,701122,Thành phố Hồ Chí Minh,2024-06-08,Nữ,25-34,Shopee Mall Search
+CUST-00736,820648,Tỉnh Bình Dương,2025-12-22,Nữ,35-44,Giới thiệu bạn bè
+CUST-00737,181045,Thành phố Hải Phòng,2023-07-29,Nam,18-24,Facebook Ads
+CUST-00738,571058,Tỉnh Quảng Ngãi,2025-01-24,Nữ,25-34,Giới thiệu bạn bè
+CUST-00739,331395,Tỉnh Lào Cai,2023-11-01,Nam,25-34,Facebook Ads
+CUST-00740,440943,Tỉnh Thanh Hóa,2026-09-29,Nam,25-34,KOL/KOC Affiliate
+CUST-00741,881056,Tỉnh An Giang,2026-03-30,Nữ,25-34,Facebook Ads
+CUST-00742,791302,Tỉnh Bà Rịa - Vũng Tàu,2024-07-11,Nam,18-24,KOL/KOC Affiliate
+CUST-00743,650835,Tỉnh Khánh Hòa,2024-09-03,Nam,25-34,Tự nhiên (Organic)
+CUST-00744,861048,Tỉnh Tiền Giang,2023-12-07,Nữ,35-44,Giới thiệu bạn bè
+CUST-00745,170170,Tỉnh Hải Dương,2023-10-23,Nữ,55+,KOL/KOC Affiliate
+CUST-00746,701739,Thành phố Hồ Chí Minh,2026-07-28,Nữ,25-34,TikTok Ads
+CUST-00747,480252,Tỉnh Hà Tĩnh,2023-04-04,Nam,25-34,Shopee Mall Search
+CUST-00748,641745,Tỉnh Đắk Nông,2024-08-20,Nữ,25-34,Facebook Ads
+CUST-00749,171520,Tỉnh Hải Dương,2023-07-27,Nam,25-34,KOL/KOC Affiliate
+CUST-00750,361895,Tỉnh Sơn La,2025-03-20,Nam,18-24,Giới thiệu bạn bè
+CUST-00751,960049,Tỉnh Bắc Kạn,2023-09-08,Nữ,35-44,KOL/KOC Affiliate
+CUST-00752,100434,Thành phố Hà Nội,2023-03-25,Nam,25-34,KOL/KOC Affiliate
+CUST-00753,700104,Thành phố Hồ Chí Minh,2025-03-13,Nữ,18-24,KOL/KOC Affiliate
+CUST-00754,650835,Tỉnh Khánh Hòa,2023-12-23,Nam,25-34,KOL/KOC Affiliate
+CUST-00755,101809,Thành phố Hà Nội,2025-03-11,Nam,18-24,Facebook Ads
+CUST-00756,591532,Tỉnh Bình Định,2024-10-04,Nữ,18-24,Facebook Ads
+CUST-00757,101407,Thành phố Hà Nội,2026-09-20,Nam,25-34,Google Search
+CUST-00758,321696,Tỉnh Yên Bái,2026-09-14,Nữ,55+,Facebook Ads
+CUST-00759,270008,Tỉnh Cao Bằng,2026-04-09,Nữ,25-34,Giới thiệu bạn bè
+CUST-00760,241575,Tỉnh Lạng Sơn,2026-02-14,Nữ,25-34,Facebook Ads
+CUST-00761,950624,Tỉnh Sóc Trăng,2025-06-17,Nữ,18-24,Tự nhiên (Organic)
+CUST-00762,101381,Thành phố Hà Nội,2023-12-23,Nam,25-34,Shopee Mall Search
+CUST-00763,161526,Tỉnh Hưng Yên,2024-12-26,Nữ,18-24,TikTok Ads
+CUST-00764,901371,Thành phố Cần Thơ,2025-07-18,Nữ,25-34,Facebook Ads
+CUST-00765,650835,Tỉnh Khánh Hòa,2024-07-26,Nam,25-34,Google Search
+CUST-00766,671223,Tỉnh Lâm Đồng,2026-04-24,Nữ,35-44,Tự nhiên (Organic)
+CUST-00767,310937,Tỉnh Hà Giang,2024-01-19,Nữ,25-34,Facebook Ads
+CUST-00768,791256,Tỉnh Bà Rịa - Vũng Tàu,2023-11-17,Nữ,35-44,KOL/KOC Affiliate
+CUST-00769,960917,Tỉnh Bắc Kạn,2026-02-05,Nam,55+,Google Search
+CUST-00770,700788,Thành phố Hồ Chí Minh,2024-10-24,Nữ,35-44,KOL/KOC Affiliate
+CUST-00771,970404,Tỉnh Cà Mau,2023-11-13,Nữ,18-24,Shopee Mall Search
+CUST-00772,100774,Thành phố Hà Nội,2024-04-13,Nữ,25-34,Google Search
+CUST-00773,331442,Tỉnh Lào Cai,2025-04-27,Nam,45-54,TikTok Ads
+CUST-00774,221740,Tỉnh Bắc Giang,2023-05-15,Nữ,25-34,Facebook Ads
+CUST-00775,960206,Tỉnh Bắc Kạn,2023-05-21,Nữ,25-34,KOL/KOC Affiliate
+CUST-00776,440365,Tỉnh Thanh Hóa,2026-01-20,Nữ,25-34,Shopee Mall Search
+CUST-00777,181014,Thành phố Hải Phòng,2025-07-11,Nam,25-34,KOL/KOC Affiliate
+CUST-00778,171405,Tỉnh Hải Dương,2025-12-07,Nam,18-24,Giới thiệu bạn bè
+CUST-00779,900339,Thành phố Cần Thơ,2025-06-06,Nam,18-24,Shopee Mall Search
+CUST-00780,100649,Thành phố Hà Nội,2024-10-07,Nữ,35-44,Google Search
+CUST-00781,420093,Tỉnh Nam Định,2023-01-01,Nữ,18-24,Google Search
+CUST-00782,810105,Tỉnh Đồng Nai,2025-07-13,Nam,25-34,Google Search
+CUST-00783,100286,Thành phố Hà Nội,2025-02-13,Nữ,25-34,Giới thiệu bạn bè
+CUST-00784,901458,Thành phố Cần Thơ,2025-11-30,Nữ,35-44,Google Search
+CUST-00785,571738,Tỉnh Quảng Ngãi,2025-07-25,Nam,18-24,Google Search
+CUST-00786,100997,Thành phố Hà Nội,2024-12-24,Nữ,45-54,KOL/KOC Affiliate
+CUST-00787,650352,Tỉnh Khánh Hòa,2025-08-23,Nam,35-44,TikTok Ads
+CUST-00788,331842,Tỉnh Lào Cai,2024-02-11,Nam,35-44,TikTok Ads
+CUST-00789,170556,Tỉnh Hải Dương,2023-05-10,Nam,35-44,TikTok Ads
+CUST-00790,960309,Tỉnh Bắc Kạn,2026-10-08,Nam,18-24,Shopee Mall Search
+CUST-00791,180276,Thành phố Hải Phòng,2025-04-11,Nữ,35-44,Giới thiệu bạn bè
+CUST-00792,700706,Thành phố Hồ Chí Minh,2023-08-08,Nam,18-24,KOL/KOC Affiliate
+CUST-00793,361471,Tỉnh Sơn La,2023-08-18,Nữ,25-34,Facebook Ads
+CUST-00794,100794,Thành phố Hà Nội,2023-09-24,Nữ,18-24,Facebook Ads
+CUST-00795,180890,Thành phố Hải Phòng,2024-03-12,Nam,25-34,Google Search
+CUST-00796,100680,Thành phố Hà Nội,2024-01-08,Nữ,18-24,Google Search
+CUST-00797,321887,Tỉnh Yên Bái,2024-06-05,Nữ,18-24,Facebook Ads
+CUST-00798,961367,Tỉnh Bắc Kạn,2023-05-28,Nữ,35-44,TikTok Ads
+CUST-00799,281328,Tỉnh Vĩnh Phúc,2023-04-06,Nam,25-34,Tự nhiên (Organic)
+CUST-00800,890875,Tỉnh Vĩnh Long,2026-06-14,Nữ,35-44,KOL/KOC Affiliate
+CUST-00801,291062,Tỉnh Phú Thọ,2026-05-20,Nam,35-44,Giới thiệu bạn bè
+CUST-00802,701769,Thành phố Hồ Chí Minh,2023-06-26,Nam,35-44,Shopee Mall Search
+CUST-00803,101313,Thành phố Hà Nội,2023-10-31,Nữ,45-54,Facebook Ads
+CUST-00804,321627,Tỉnh Yên Bái,2023-08-11,Nam,25-34,Tự nhiên (Organic)
+CUST-00805,830080,Tỉnh Bình Phước,2025-10-31,Nữ,35-44,TikTok Ads
+CUST-00806,701719,Thành phố Hồ Chí Minh,2025-01-01,Nam,18-24,Google Search
+CUST-00807,101901,Thành phố Hà Nội,2023-06-06,Nữ,18-24,Facebook Ads
+CUST-00808,361336,Tỉnh Sơn La,2026-11-01,Nữ,18-24,KOL/KOC Affiliate
+CUST-00809,881912,Tỉnh An Giang,2026-03-03,Nữ,18-24,KOL/KOC Affiliate
+CUST-00810,181135,Thành phố Hải Phòng,2025-08-18,Nữ,35-44,KOL/KOC Affiliate
+CUST-00811,360552,Tỉnh Sơn La,2025-07-01,Nữ,25-34,Giới thiệu bạn bè
+CUST-00812,621212,Tỉnh Phú Yên,2026-05-23,Nữ,35-44,Shopee Mall Search
+CUST-00813,791256,Tỉnh Bà Rịa - Vũng Tàu,2024-08-17,Nữ,35-44,Shopee Mall Search
+CUST-00814,100289,Thành phố Hà Nội,2023-03-28,Nữ,18-24,Tự nhiên (Organic)
+CUST-00815,310403,Tỉnh Hà Giang,2025-11-02,Nam,25-34,Shopee Mall Search
+CUST-00816,100582,Thành phố Hà Nội,2023-04-20,Nam,25-34,Tự nhiên (Organic)
+CUST-00817,801094,Tỉnh Bình Thuận,2024-01-29,Nữ,25-34,Tự nhiên (Organic)
+CUST-00818,870295,Tỉnh Đồng Tháp,2024-01-15,Nam,25-34,Shopee Mall Search
+CUST-00819,201541,Tỉnh Quảng Ninh,2023-01-06,Nữ,18-24,Tự nhiên (Organic)
+CUST-00820,920218,Tỉnh Kiên Giang,2023-01-22,Nam,18-24,TikTok Ads
+CUST-00821,621879,Tỉnh Phú Yên,2026-07-09,Nữ,18-24,TikTok Ads
+CUST-00822,851351,Tỉnh Long An,2026-10-31,Nữ,18-24,Tự nhiên (Organic)
+CUST-00823,960678,Tỉnh Bắc Kạn,2025-01-09,Nam,25-34,TikTok Ads
+CUST-00824,550745,Thành phố Đà Nẵng,2024-08-30,Nữ,18-24,TikTok Ads
+CUST-00825,181387,Thành phố Hải Phòng,2023-08-20,Nữ,35-44,Facebook Ads
+CUST-00826,970177,Tỉnh Cà Mau,2025-11-17,Nữ,25-34,Tự nhiên (Organic)
+CUST-00827,101432,Thành phố Hà Nội,2023-01-08,Nữ,25-34,Giới thiệu bạn bè
+CUST-00828,961104,Tỉnh Bắc Kạn,2024-02-19,Nam,25-34,Tự nhiên (Organic)
+CUST-00829,810442,Tỉnh Đồng Nai,2025-08-14,Nam,25-34,Facebook Ads
+CUST-00830,881794,Tỉnh An Giang,2026-07-06,Nam,25-34,Tự nhiên (Organic)
+CUST-00831,561258,Tỉnh Quảng Nam,2024-02-29,Nữ,35-44,Google Search
+CUST-00832,570327,Tỉnh Quảng Ngãi,2023-03-19,Nam,25-34,Tự nhiên (Organic)
+CUST-00833,431310,Tỉnh Ninh Bình,2025-11-21,Nữ,45-54,KOL/KOC Affiliate
+CUST-00834,170822,Tỉnh Hải Dương,2023-02-22,Nữ,35-44,Giới thiệu bạn bè
+CUST-00835,301528,Tỉnh Tuyên Quang,2024-01-27,Nữ,35-44,TikTok Ads
+CUST-00836,330984,Tỉnh Lào Cai,2026-04-01,Nữ,25-34,TikTok Ads
+CUST-00837,561999,Tỉnh Quảng Nam,2023-11-16,Nữ,25-34,Facebook Ads
+CUST-00838,851854,Tỉnh Long An,2023-06-27,Nữ,18-24,TikTok Ads
+CUST-00839,830080,Tỉnh Bình Phước,2026-05-05,Nữ,18-24,Shopee Mall Search
+CUST-00840,580821,Tỉnh Kon Tum,2026-08-16,Nam,18-24,Giới thiệu bạn bè
+CUST-00841,970404,Tỉnh Cà Mau,2026-10-05,Nữ,18-24,Facebook Ads
+CUST-00842,520900,Tỉnh Quảng Trị,2024-07-05,Nữ,25-34,Facebook Ads
+CUST-00843,700290,Thành phố Hồ Chí Minh,2025-03-07,Nam,18-24,KOL/KOC Affiliate
+CUST-00844,601071,Tỉnh Gia Lai,2023-09-01,Nữ,18-24,TikTok Ads
+CUST-00845,290308,Tỉnh Phú Thọ,2026-09-14,Nam,35-44,Shopee Mall Search
+CUST-00846,601246,Tỉnh Gia Lai,2025-12-04,Nữ,18-24,Giới thiệu bạn bè
+CUST-00847,220908,Tỉnh Bắc Giang,2024-09-05,Nam,25-34,TikTok Ads
+CUST-00848,291986,Tỉnh Phú Thọ,2023-01-14,Nam,18-24,KOL/KOC Affiliate
+CUST-00849,951757,Tỉnh Sóc Trăng,2025-02-14,Nữ,25-34,Giới thiệu bạn bè
+CUST-00850,651200,Tỉnh Khánh Hòa,2024-07-16,Nam,35-44,TikTok Ads
+CUST-00851,350897,Tỉnh Hoà Bình,2023-02-21,Nam,35-44,Tự nhiên (Organic)
+CUST-00852,601431,Tỉnh Gia Lai,2025-08-06,Nam,35-44,KOL/KOC Affiliate
+CUST-00853,361336,Tỉnh Sơn La,2023-11-09,Nữ,25-34,TikTok Ads
+CUST-00854,940278,Tỉnh Trà Vinh,2024-12-22,Nam,25-34,Giới thiệu bạn bè
+CUST-00855,200752,Tỉnh Quảng Ninh,2024-03-23,Nam,25-34,Google Search
+CUST-00856,601984,Tỉnh Gia Lai,2024-01-16,Nam,25-34,Google Search
+CUST-00857,930639,Tỉnh Bến Tre,2025-01-07,Nữ,45-54,Shopee Mall Search
+CUST-00858,520026,Tỉnh Quảng Trị,2024-01-15,Nữ,25-34,TikTok Ads
+CUST-00859,101668,Thành phố Hà Nội,2026-06-20,Nữ,18-24,Giới thiệu bạn bè
+CUST-00860,861865,Tỉnh Tiền Giang,2026-09-16,Nam,25-34,KOL/KOC Affiliate
+CUST-00861,921311,Tỉnh Kiên Giang,2024-05-26,Nữ,25-34,Facebook Ads
+CUST-00862,551269,Thành phố Đà Nẵng,2025-03-12,Nam,18-24,Facebook Ads
+CUST-00863,180701,Thành phố Hải Phòng,2026-03-16,Nữ,35-44,Facebook Ads
+CUST-00864,670718,Tỉnh Lâm Đồng,2023-03-03,Nữ,18-24,KOL/KOC Affiliate
+CUST-00865,921828,Tỉnh Kiên Giang,2023-11-15,Nữ,25-34,KOL/KOC Affiliate
+CUST-00866,181716,Thành phố Hải Phòng,2026-06-29,Nữ,25-34,TikTok Ads
+CUST-00867,100997,Thành phố Hà Nội,2024-04-01,Nam,18-24,KOL/KOC Affiliate
+CUST-00868,700626,Thành phố Hồ Chí Minh,2024-03-06,Nữ,18-24,TikTok Ads
+CUST-00869,900376,Thành phố Cần Thơ,2025-04-18,Nữ,18-24,Google Search
+CUST-00870,160021,Tỉnh Hưng Yên,2026-03-26,Nữ,25-34,Shopee Mall Search
+CUST-00871,900966,Thành phố Cần Thơ,2024-05-18,Nam,25-34,Giới thiệu bạn bè
+CUST-00872,431107,Tỉnh Ninh Bình,2023-03-26,Nam,25-34,Facebook Ads
+CUST-00873,311349,Tỉnh Hà Giang,2024-03-02,Nam,25-34,Facebook Ads
+CUST-00874,221610,Tỉnh Bắc Giang,2024-03-09,Nữ,18-24,Tự nhiên (Organic)
+CUST-00875,100734,Thành phố Hà Nội,2025-04-28,Nam,25-34,TikTok Ads
+CUST-00876,860333,Tỉnh Tiền Giang,2026-11-24,Nữ,35-44,Shopee Mall Search
+CUST-00877,551687,Thành phố Đà Nẵng,2026-08-19,Nam,18-24,Google Search
+CUST-00878,821524,Tỉnh Bình Dương,2024-04-11,Nữ,25-34,Tự nhiên (Organic)
+CUST-00879,441066,Tỉnh Thanh Hóa,2026-11-27,Nữ,18-24,Google Search
+CUST-00880,620078,Tỉnh Phú Yên,2024-01-19,Nữ,25-34,Shopee Mall Search
+CUST-00881,350935,Tỉnh Hoà Bình,2023-11-25,Nam,18-24,Google Search
+CUST-00882,361238,Tỉnh Sơn La,2025-06-09,Nữ,18-24,Shopee Mall Search
+CUST-00883,601717,Tỉnh Gia Lai,2025-06-25,Nam,25-34,TikTok Ads
+CUST-00884,821016,Tỉnh Bình Dương,2026-02-14,Nữ,18-24,Facebook Ads
+CUST-00885,290925,Tỉnh Phú Thọ,2026-09-24,Nam,18-24,Tự nhiên (Organic)
+CUST-00886,510759,Tỉnh Quảng Bình,2026-09-13,Nam,18-24,KOL/KOC Affiliate
+CUST-00887,940828,Tỉnh Trà Vinh,2025-01-12,Nữ,25-34,Giới thiệu bạn bè
+CUST-00888,180032,Thành phố Hải Phòng,2026-08-26,Nữ,25-34,KOL/KOC Affiliate
+CUST-00889,820207,Tỉnh Bình Dương,2023-11-22,Nữ,35-44,Giới thiệu bạn bè
+CUST-00890,631512,Tỉnh Đắk Lắk,2023-11-04,Nữ,25-34,Tự nhiên (Organic)
+CUST-00891,100724,Thành phố Hà Nội,2025-12-04,Nam,25-34,KOL/KOC Affiliate
+CUST-00892,961701,Tỉnh Bạc Liêu,2024-06-23,Nam,25-34,Tự nhiên (Organic)
+CUST-00893,100794,Thành phố Hà Nội,2025-08-30,Nữ,35-44,Facebook Ads
+CUST-00894,101993,Thành phố Hà Nội,2023-12-22,Nữ,45-54,KOL/KOC Affiliate
+CUST-00895,310361,Tỉnh Hà Giang,2023-03-28,Nam,25-34,Google Search
+CUST-00896,900376,Thành phố Cần Thơ,2026-08-05,Nữ,35-44,Google Search
+CUST-00897,791175,Tỉnh Bà Rịa - Vũng Tàu,2025-10-27,Nữ,25-34,Shopee Mall Search
+CUST-00898,221605,Tỉnh Bắc Ninh,2023-01-05,Nữ,45-54,Tự nhiên (Organic)
+CUST-00899,400287,Tỉnh Hà Nam,2024-01-29,Nam,25-34,Google Search
+CUST-00900,431005,Tỉnh Ninh Bình,2024-03-16,Khác,18-24,TikTok Ads
+CUST-00901,600447,Tỉnh Gia Lai,2025-04-11,Nữ,18-24,Facebook Ads
+CUST-00902,561474,Tỉnh Quảng Nam,2023-11-02,Nam,18-24,TikTok Ads
+CUST-00903,701122,Thành phố Hồ Chí Minh,2026-02-18,Nam,18-24,Google Search
+CUST-00904,101308,Thành phố Hà Nội,2024-02-14,Nữ,35-44,TikTok Ads
+CUST-00905,380537,Tỉnh Điện Biên,2025-01-31,Nữ,25-34,Shopee Mall Search
+CUST-00906,800577,Tỉnh Bình Thuận,2024-11-20,Nam,18-24,Giới thiệu bạn bè
+CUST-00907,801279,Tỉnh Bình Thuận,2023-02-20,Nữ,25-34,Google Search
+CUST-00908,620705,Tỉnh Phú Yên,2025-08-10,Nữ,18-24,Giới thiệu bạn bè
+CUST-00909,101381,Thành phố Hà Nội,2025-09-03,Nữ,25-34,Tự nhiên (Organic)
+CUST-00910,640307,Tỉnh Đắk Nông,2024-08-29,Nữ,25-34,Tự nhiên (Organic)
+CUST-00911,880602,Tỉnh An Giang,2023-11-07,Nữ,18-24,KOL/KOC Affiliate
+CUST-00912,300203,Tỉnh Tuyên Quang,2024-08-02,Nữ,18-24,Tự nhiên (Organic)
+CUST-00913,380174,Tỉnh Điện Biên,2025-05-22,Nam,45-54,Giới thiệu bạn bè
+CUST-00914,310524,Tỉnh Hà Giang,2023-10-18,Nữ,25-34,Shopee Mall Search
+CUST-00915,570978,Tỉnh Quảng Ngãi,2026-06-26,Nữ,25-34,KOL/KOC Affiliate
+CUST-00916,560288,Tỉnh Quảng Nam,2025-11-25,Nữ,25-34,KOL/KOC Affiliate
+CUST-00917,830185,Tỉnh Bình Phước,2024-10-05,Nam,35-44,Google Search
+CUST-00918,181754,Thành phố Hải Phòng,2024-04-09,Nam,25-34,Shopee Mall Search
+CUST-00919,621030,Tỉnh Phú Yên,2023-07-11,Nam,35-44,Giới thiệu bạn bè
+CUST-00920,601431,Tỉnh Gia Lai,2026-08-10,Nam,18-24,TikTok Ads
+CUST-00921,931452,Tỉnh Bến Tre,2024-09-07,Nữ,18-24,Google Search
+CUST-00922,300203,Tỉnh Tuyên Quang,2024-08-09,Nữ,18-24,Google Search
+CUST-00923,861240,Tỉnh Tiền Giang,2026-04-25,Nữ,25-34,Facebook Ads
+CUST-00924,241721,Tỉnh Lạng Sơn,2026-01-26,Nam,18-24,Giới thiệu bạn bè
+CUST-00925,220896,Tỉnh Bắc Ninh,2025-06-02,Nam,35-44,Giới thiệu bạn bè
+CUST-00926,551724,Thành phố Đà Nẵng,2024-03-31,Nữ,25-34,Google Search
+CUST-00927,701891,Thành phố Hồ Chí Minh,2023-11-19,Nam,25-34,Google Search
+CUST-00928,171092,Tỉnh Hải Dương,2026-01-09,Nam,25-34,Shopee Mall Search
+CUST-00929,300203,Tỉnh Tuyên Quang,2026-07-16,Nam,18-24,Shopee Mall Search
+CUST-00930,251234,Tỉnh Thái Nguyên,2026-02-16,Nam,55+,Shopee Mall Search
+CUST-00931,181760,Thành phố Hải Phòng,2023-12-14,Nữ,35-44,Giới thiệu bạn bè
+CUST-00932,461158,Tỉnh Nghệ An,2023-03-31,Nam,25-34,Facebook Ads
+CUST-00933,881600,Tỉnh An Giang,2023-08-30,Nữ,35-44,Google Search
+CUST-00934,941070,Tỉnh Trà Vinh,2023-01-23,Nam,35-44,Shopee Mall Search
+CUST-00935,560839,Tỉnh Quảng Nam,2025-07-17,Nữ,18-24,TikTok Ads
+CUST-00936,701891,Thành phố Hồ Chí Minh,2026-02-19,Nữ,18-24,Tự nhiên (Organic)
+CUST-00937,510305,Tỉnh Quảng Bình,2026-09-14,Nữ,18-24,Facebook Ads
+CUST-00938,940895,Tỉnh Trà Vinh,2026-10-22,Nữ,18-24,KOL/KOC Affiliate
+CUST-00939,440311,Tỉnh Thanh Hóa,2024-09-18,Nam,35-44,KOL/KOC Affiliate
+CUST-00940,901309,Thành phố Cần Thơ,2025-12-15,Nam,18-24,Shopee Mall Search
+CUST-00941,901843,Thành phố Cần Thơ,2025-06-04,Nữ,45-54,Shopee Mall Search
+CUST-00942,791995,Tỉnh Bà Rịa - Vũng Tàu,2026-08-29,Nữ,35-44,Giới thiệu bạn bè
+CUST-00943,900467,Thành phố Cần Thơ,2025-06-19,Nữ,25-34,TikTok Ads
+CUST-00944,101455,Thành phố Hà Nội,2026-10-26,Nữ,18-24,KOL/KOC Affiliate
+CUST-00945,561748,Thành phố Huế,2026-10-27,Nữ,25-34,KOL/KOC Affiliate
+CUST-00946,241667,Tỉnh Lạng Sơn,2025-10-15,Nam,25-34,Facebook Ads
+CUST-00947,921006,Tỉnh Kiên Giang,2023-05-23,Nam,25-34,KOL/KOC Affiliate
+CUST-00948,800348,Tỉnh Bình Thuận,2025-08-18,Nam,18-24,TikTok Ads
+CUST-00949,570923,Tỉnh Quảng Ngãi,2026-05-13,Nam,45-54,Facebook Ads
+CUST-00950,181552,Thành phố Hải Phòng,2023-11-30,Nữ,25-34,Facebook Ads
+CUST-00951,961239,Tỉnh Bắc Kạn,2026-08-15,Khác,25-34,Facebook Ads
+CUST-00952,600776,Tỉnh Gia Lai,2025-02-09,Nữ,25-34,Tự nhiên (Organic)
+CUST-00953,920430,Tỉnh Kiên Giang,2026-04-11,Nam,25-34,Tự nhiên (Organic)
+CUST-00954,291303,Tỉnh Phú Thọ,2026-10-08,Nữ,25-34,KOL/KOC Affiliate
+CUST-00955,810856,Tỉnh Đồng Nai,2025-03-03,Nữ,35-44,Tự nhiên (Organic)
+CUST-00956,480944,Tỉnh Hà Tĩnh,2025-05-21,Nữ,18-24,Shopee Mall Search
+CUST-00957,281876,Tỉnh Vĩnh Phúc,2025-01-30,Nam,25-34,Shopee Mall Search
+CUST-00958,700018,Thành phố Hồ Chí Minh,2024-05-23,Nữ,35-44,TikTok Ads
+CUST-00959,460476,Tỉnh Nghệ An,2024-12-11,Nữ,25-34,Giới thiệu bạn bè
+CUST-00960,811839,Tỉnh Đồng Nai,2024-01-15,Nữ,18-24,Facebook Ads
+CUST-00961,901843,Thành phố Cần Thơ,2025-10-08,Nữ,18-24,Facebook Ads
+CUST-00962,700605,Thành phố Hồ Chí Minh,2026-11-20,Nữ,25-34,Google Search
+CUST-00963,961988,Tỉnh Bạc Liêu,2024-07-06,Nữ,18-24,Google Search
+CUST-00964,100423,Thành phố Hà Nội,2026-05-06,Nữ,25-34,KOL/KOC Affiliate
+CUST-00965,910103,Tỉnh Hậu Giang,2026-10-01,Nữ,25-34,Giới thiệu bạn bè
+CUST-00966,170614,Tỉnh Hải Dương,2023-06-19,Nữ,35-44,Facebook Ads
+CUST-00967,291062,Tỉnh Phú Thọ,2023-04-13,Khác,25-34,Facebook Ads
+CUST-00968,670012,Tỉnh Lâm Đồng,2024-07-18,Nữ,25-34,TikTok Ads
+CUST-00969,580343,Tỉnh Kon Tum,2024-12-08,Nữ,25-34,Giới thiệu bạn bè
+CUST-00970,181581,Thành phố Hải Phòng,2023-01-19,Khác,25-34,Giới thiệu bạn bè
+CUST-00971,101243,Thành phố Hà Nội,2024-11-17,Nam,25-34,Shopee Mall Search
+CUST-00972,701210,Thành phố Hồ Chí Minh,2026-06-23,Nam,18-24,Tự nhiên (Organic)
+CUST-00973,251979,Tỉnh Thái Nguyên,2024-07-11,Nam,18-24,TikTok Ads
+CUST-00974,950456,Tỉnh Sóc Trăng,2025-10-21,Nữ,45-54,KOL/KOC Affiliate
+CUST-00975,821793,Tỉnh Bình Dương,2025-10-23,Nữ,25-34,Google Search
+CUST-00976,970710,Tỉnh Cà Mau,2026-11-12,Nam,35-44,KOL/KOC Affiliate
+CUST-00977,701849,Thành phố Hồ Chí Minh,2026-03-25,Nữ,18-24,Shopee Mall Search
+CUST-00978,101566,Thành phố Hà Nội,2023-10-11,Nam,25-34,Giới thiệu bạn bè
+CUST-00979,200426,Tỉnh Quảng Ninh,2024-04-09,Nam,18-24,Google Search
+CUST-00980,350418,Tỉnh Hoà Bình,2026-01-14,Nữ,25-34,KOL/KOC Affiliate
+CUST-00981,951084,Tỉnh Sóc Trăng,2023-02-06,Nam,35-44,Google Search
+CUST-00982,431005,Tỉnh Ninh Bình,2024-03-31,Nữ,25-34,KOL/KOC Affiliate
+CUST-00983,550469,Thành phố Đà Nẵng,2024-06-09,Nam,25-34,Tự nhiên (Organic)
+CUST-00984,860520,Tỉnh Tiền Giang,2026-06-08,Nam,18-24,KOL/KOC Affiliate
+CUST-00985,591798,Tỉnh Bình Định,2026-02-16,Nữ,45-54,Tự nhiên (Organic)
+CUST-00986,511507,Tỉnh Quảng Bình,2025-05-12,Nữ,35-44,Facebook Ads
+CUST-00987,700382,Thành phố Hồ Chí Minh,2023-07-06,Nam,45-54,TikTok Ads
+CUST-00988,701450,Thành phố Hồ Chí Minh,2025-09-20,Nữ,25-34,TikTok Ads
+CUST-00989,640307,Tỉnh Đắk Nông,2024-09-04,Nữ,45-54,TikTok Ads
+CUST-00990,180890,Thành phố Hải Phòng,2024-04-15,Nữ,18-24,TikTok Ads
+CUST-00991,700024,Thành phố Hồ Chí Minh,2026-11-19,Nam,25-34,Tự nhiên (Organic)
+CUST-00992,811298,Tỉnh Đồng Nai,2024-01-07,Nam,25-34,KOL/KOC Affiliate
+CUST-00993,100363,Thành phố Hà Nội,2026-10-14,Nam,35-44,Facebook Ads
+CUST-00994,310472,Tỉnh Hà Giang,2023-05-09,Nam,55+,TikTok Ads
+CUST-00995,810379,Tỉnh Đồng Nai,2024-06-17,Nam,25-34,Tự nhiên (Organic)
+CUST-00996,700366,Thành phố Hồ Chí Minh,2026-10-20,Nam,18-24,Shopee Mall Search
+CUST-00997,100154,Thành phố Hà Nội,2024-11-15,Nữ,25-34,TikTok Ads
+CUST-00998,971108,Tỉnh Cà Mau,2026-08-01,Nữ,45-54,Giới thiệu bạn bè
+CUST-00999,811735,Tỉnh Đồng Nai,2023-05-23,Nam,45-54,Giới thiệu bạn bè
+CUST-01000,810603,Tỉnh Đồng Nai,2025-07-23,Nam,55+,Tự nhiên (Organic)
+CUST-01001,931559,Tỉnh Bến Tre,2025-07-06,Nam,18-24,Tự nhiên (Organic)
+CUST-01002,701087,Thành phố Hồ Chí Minh,2024-09-02,Nữ,35-44,Google Search
+CUST-01003,550508,Thành phố Đà Nẵng,2025-08-26,Nam,45-54,Google Search
+CUST-01004,440123,Tỉnh Thanh Hóa,2023-05-07,Nam,18-24,Tự nhiên (Organic)
+CUST-01005,101566,Thành phố Hà Nội,2024-05-10,Nam,25-34,KOL/KOC Affiliate
+CUST-01006,700045,Thành phố Hồ Chí Minh,2025-09-02,Nam,35-44,TikTok Ads
+CUST-01007,100844,Thành phố Hà Nội,2023-09-14,Nữ,18-24,Shopee Mall Search
+CUST-01008,100068,Thành phố Hà Nội,2024-12-02,Nữ,25-34,Giới thiệu bạn bè
+CUST-01009,461551,Tỉnh Nghệ An,2026-04-15,Nam,35-44,Google Search
+CUST-01010,251979,Tỉnh Thái Nguyên,2023-01-01,Nữ,18-24,Facebook Ads
+CUST-01011,100646,Thành phố Hà Nội,2024-06-20,Nữ,45-54,KOL/KOC Affiliate
+CUST-01012,100627,Thành phố Hà Nội,2025-06-24,Nữ,25-34,Facebook Ads
+CUST-01013,971129,Tỉnh Cà Mau,2026-09-22,Nữ,35-44,Shopee Mall Search
+CUST-01014,331003,Tỉnh Lào Cai,2023-11-06,Nữ,35-44,Shopee Mall Search
+CUST-01015,960763,Tỉnh Bắc Kạn,2023-01-03,Nam,18-24,Facebook Ads
+CUST-01016,100731,Thành phố Hà Nội,2025-06-02,Nam,35-44,TikTok Ads
+CUST-01017,330375,Tỉnh Lào Cai,2026-03-21,Nam,25-34,Google Search
+CUST-01018,890501,Tỉnh Vĩnh Long,2023-08-26,Nam,25-34,Google Search
+CUST-01019,811171,Tỉnh Đồng Nai,2023-04-22,Nam,25-34,KOL/KOC Affiliate
+CUST-01020,811468,Tỉnh Đồng Nai,2023-01-04,Nam,25-34,Tự nhiên (Organic)
+CUST-01021,901501,Thành phố Cần Thơ,2025-11-13,Nữ,25-34,Tự nhiên (Organic)
+CUST-01022,551032,Thành phố Đà Nẵng,2025-07-10,Nữ,25-34,Giới thiệu bạn bè
+CUST-01023,811506,Tỉnh Đồng Nai,2023-11-30,Nữ,18-24,Giới thiệu bạn bè
+CUST-01024,391184,Tỉnh Lai Châu,2024-02-07,Nữ,35-44,Facebook Ads
+CUST-01025,700712,Thành phố Hồ Chí Minh,2025-03-25,Nữ,25-34,KOL/KOC Affiliate
+CUST-01026,700706,Thành phố Hồ Chí Minh,2023-11-19,Nữ,35-44,Facebook Ads
+CUST-01027,441037,Tỉnh Thanh Hóa,2025-10-24,Nam,18-24,Shopee Mall Search
+CUST-01028,810615,Tỉnh Đồng Nai,2023-06-28,Nam,25-34,KOL/KOC Affiliate
+CUST-01029,561527,Thành phố Huế,2025-06-08,Nam,25-34,Facebook Ads
+CUST-01030,700370,Thành phố Hồ Chí Minh,2026-02-18,Nữ,18-24,Facebook Ads
+CUST-01031,100108,Thành phố Hà Nội,2023-03-17,Nam,18-24,Facebook Ads
+CUST-01032,810982,Tỉnh Đồng Nai,2025-09-20,Nam,25-34,Google Search
+CUST-01033,650143,Tỉnh Khánh Hòa,2025-02-05,Nam,25-34,TikTok Ads
+CUST-01034,560383,Thành phố Huế,2026-06-07,Nữ,55+,Google Search
+CUST-01035,200752,Tỉnh Quảng Ninh,2023-02-17,Nữ,25-34,Shopee Mall Search
+CUST-01036,270008,Tỉnh Cao Bằng,2023-05-02,Nữ,18-24,Tự nhiên (Organic)
+CUST-01037,950446,Tỉnh Sóc Trăng,2025-10-30,Nữ,18-24,Giới thiệu bạn bè
+CUST-01038,511089,Tỉnh Quảng Bình,2024-10-19,Nữ,45-54,Shopee Mall Search
+CUST-01039,850749,Tỉnh Long An,2023-06-04,Nam,25-34,Tự nhiên (Organic)
+CUST-01040,251792,Tỉnh Thái Nguyên,2025-04-06,Nam,25-34,Shopee Mall Search
+CUST-01041,100187,Thành phố Hà Nội,2025-12-05,Nữ,25-34,Tự nhiên (Organic)
+CUST-01042,951439,Tỉnh Sóc Trăng,2024-06-06,Nữ,18-24,Giới thiệu bạn bè
+CUST-01043,391184,Tỉnh Lai Châu,2023-05-26,Nam,35-44,Google Search
+CUST-01044,481288,Tỉnh Hà Tĩnh,2023-12-17,Nữ,25-34,KOL/KOC Affiliate
+CUST-01045,651343,Tỉnh Khánh Hòa,2024-05-18,Nữ,25-34,Facebook Ads
+CUST-01046,700104,Thành phố Hồ Chí Minh,2023-11-22,Nữ,18-24,KOL/KOC Affiliate
+CUST-01047,281583,Tỉnh Vĩnh Phúc,2023-01-05,Nam,25-34,Shopee Mall Search
+CUST-01048,360662,Tỉnh Sơn La,2026-11-23,Nữ,35-44,Shopee Mall Search
+CUST-01049,621301,Tỉnh Phú Yên,2026-09-16,Nam,45-54,Google Search
+CUST-01050,180587,Thành phố Hải Phòng,2026-11-22,Nam,55+,Giới thiệu bạn bè
+CUST-01051,180792,Thành phố Hải Phòng,2025-06-13,Nữ,45-54,Shopee Mall Search
+CUST-01052,481400,Tỉnh Hà Tĩnh,2026-04-02,Nữ,25-34,TikTok Ads
+CUST-01053,701869,Thành phố Hồ Chí Minh,2024-01-08,Nam,18-24,Shopee Mall Search
+CUST-01054,661755,Tỉnh Ninh Thuận,2024-03-10,Nữ,18-24,TikTok Ads
+CUST-01055,931452,Tỉnh Bến Tre,2026-10-05,Nữ,18-24,TikTok Ads
+CUST-01056,551077,Thành phố Đà Nẵng,2024-01-23,Nam,25-34,Tự nhiên (Organic)
+CUST-01057,841055,Tỉnh Tây Ninh,2024-10-25,Nữ,45-54,KOL/KOC Affiliate
+CUST-01058,601931,Tỉnh Gia Lai,2026-01-08,Nam,25-34,KOL/KOC Affiliate
+CUST-01059,870413,Tỉnh Đồng Tháp,2026-11-03,Nam,25-34,Tự nhiên (Organic)
+CUST-01060,701908,Thành phố Hồ Chí Minh,2026-10-04,Nam,35-44,Google Search
+CUST-01061,381297,Tỉnh Điện Biên,2026-01-01,Nữ,25-34,Giới thiệu bạn bè
+CUST-01062,321232,Tỉnh Yên Bái,2023-10-01,Nam,25-34,KOL/KOC Affiliate
+CUST-01063,361183,Tỉnh Sơn La,2024-05-11,Nam,18-24,Facebook Ads
+CUST-01064,441624,Tỉnh Thanh Hóa,2026-04-01,Nữ,18-24,Google Search
+CUST-01065,251366,Tỉnh Thái Nguyên,2023-02-27,Nữ,25-34,Facebook Ads
+CUST-01066,290189,Tỉnh Phú Thọ,2024-04-02,Nam,25-34,TikTok Ads
+CUST-01067,891562,Tỉnh Vĩnh Long,2023-04-16,Nữ,18-24,KOL/KOC Affiliate
+CUST-01068,461457,Tỉnh Nghệ An,2023-03-31,Nữ,25-34,Shopee Mall Search
+CUST-01069,521830,Tỉnh Quảng Trị,2025-09-21,Nam,35-44,Tự nhiên (Organic)
+CUST-01070,961872,Tỉnh Bạc Liêu,2025-02-04,Nữ,18-24,Facebook Ads
+CUST-01071,101898,Thành phố Hà Nội,2025-07-13,Nữ,18-24,Tự nhiên (Organic)
+CUST-01072,100085,Thành phố Hà Nội,2026-10-25,Nữ,18-24,Google Search
+CUST-01073,101260,Thành phố Hà Nội,2026-09-18,Nữ,25-34,Google Search
+CUST-01074,561868,Tỉnh Quảng Nam,2023-04-26,Nữ,55+,Tự nhiên (Organic)
+CUST-01075,601931,Tỉnh Gia Lai,2025-09-18,Nữ,25-34,TikTok Ads
+CUST-01076,861098,Tỉnh Tiền Giang,2024-06-07,Nam,18-24,KOL/KOC Affiliate
+CUST-01077,561822,Tỉnh Quảng Nam,2023-08-06,Nam,35-44,Giới thiệu bạn bè
+CUST-01078,181760,Thành phố Hải Phòng,2026-07-12,Nam,25-34,Tự nhiên (Organic)
+CUST-01079,950005,Tỉnh Sóc Trăng,2026-02-01,Nam,18-24,Giới thiệu bạn bè
+CUST-01080,701769,Thành phố Hồ Chí Minh,2024-08-11,Nữ,55+,Giới thiệu bạn bè
+CUST-01081,181275,Thành phố Hải Phòng,2026-08-21,Nam,18-24,KOL/KOC Affiliate
+CUST-01082,701147,Thành phố Hồ Chí Minh,2026-09-22,Nữ,18-24,Facebook Ads
+CUST-01083,700356,Thành phố Hồ Chí Minh,2025-05-31,Nam,35-44,TikTok Ads
+CUST-01084,461837,Tỉnh Nghệ An,2024-03-05,Nữ,25-34,Google Search
+CUST-01085,920590,Tỉnh Kiên Giang,2023-02-08,Nam,25-34,KOL/KOC Affiliate
+CUST-01086,650835,Tỉnh Khánh Hòa,2023-10-12,Nữ,25-34,TikTok Ads
+CUST-01087,220595,Tỉnh Bắc Ninh,2026-05-29,Nữ,18-24,Shopee Mall Search
+CUST-01088,101939,Thành phố Hà Nội,2026-09-10,Nữ,25-34,Tự nhiên (Organic)
+CUST-01089,900966,Thành phố Cần Thơ,2023-10-12,Khác,25-34,Tự nhiên (Organic)
+CUST-01090,630228,Tỉnh Đắk Lắk,2023-11-08,Nữ,18-24,KOL/KOC Affiliate
+CUST-01091,160021,Tỉnh Hưng Yên,2023-12-21,Nữ,18-24,Google Search
+CUST-01092,601960,Tỉnh Gia Lai,2023-06-16,Nữ,25-34,KOL/KOC Affiliate
+CUST-01093,560471,Thành phố Huế,2024-10-12,Nam,18-24,TikTok Ads
+CUST-01094,201541,Tỉnh Quảng Ninh,2026-06-21,Nam,45-54,KOL/KOC Affiliate
+CUST-01095,960058,Tỉnh Bắc Kạn,2023-09-16,Nữ,25-34,Tự nhiên (Organic)
+CUST-01096,821793,Tỉnh Bình Dương,2023-07-21,Nữ,18-24,Shopee Mall Search
+CUST-01097,621301,Tỉnh Phú Yên,2025-05-16,Nam,18-24,Tự nhiên (Organic)
+CUST-01098,600449,Tỉnh Gia Lai,2026-08-27,Nam,18-24,KOL/KOC Affiliate
+CUST-01099,181778,Thành phố Hải Phòng,2024-08-05,Nữ,45-54,Tự nhiên (Organic)
+CUST-01100,220595,Tỉnh Bắc Ninh,2025-11-27,Nam,25-34,TikTok Ads
+CUST-01101,791995,Tỉnh Bà Rịa - Vũng Tàu,2024-02-12,Nam,45-54,TikTok Ads
+CUST-01102,811199,Tỉnh Đồng Nai,2025-11-22,Nữ,18-24,Tự nhiên (Organic)
+CUST-01103,350897,Tỉnh Hoà Bình,2023-02-10,Nữ,25-34,KOL/KOC Affiliate
+CUST-01104,810117,Tỉnh Đồng Nai,2026-02-14,Nam,18-24,Facebook Ads
+CUST-01105,860520,Tỉnh Tiền Giang,2024-01-29,Nữ,55+,Facebook Ads
+CUST-01106,700116,Thành phố Hồ Chí Minh,2026-01-20,Nữ,25-34,Shopee Mall Search
+CUST-01107,101706,Thành phố Hà Nội,2025-03-14,Nữ,18-24,KOL/KOC Affiliate
+CUST-01108,700200,Thành phố Hồ Chí Minh,2024-02-29,Nữ,25-34,KOL/KOC Affiliate
+CUST-01109,100226,Thành phố Hà Nội,2024-03-16,Nam,25-34,Shopee Mall Search
+CUST-01110,400248,Tỉnh Hà Nam,2025-01-30,Nam,25-34,Giới thiệu bạn bè
+CUST-01111,101948,Thành phố Hà Nội,2025-06-26,Nữ,35-44,Tự nhiên (Organic)
+CUST-01112,511941,Tỉnh Quảng Bình,2024-12-19,Nữ,18-24,Google Search
+CUST-01113,481429,Tỉnh Hà Tĩnh,2025-10-07,Nam,25-34,Giới thiệu bạn bè
+CUST-01114,560147,Tỉnh Quảng Nam,2024-09-17,Nam,25-34,Giới thiệu bạn bè
+CUST-01115,181007,Thành phố Hải Phòng,2023-12-08,Nữ,25-34,Facebook Ads
+CUST-01116,831896,Tỉnh Bình Phước,2026-03-22,Nữ,25-34,Facebook Ads
+CUST-01117,700193,Thành phố Hồ Chí Minh,2026-11-07,Nam,18-24,Shopee Mall Search
+CUST-01118,621587,Tỉnh Phú Yên,2026-07-24,Nữ,35-44,KOL/KOC Affiliate
+CUST-01119,270036,Tỉnh Cao Bằng,2023-09-19,Nữ,55+,KOL/KOC Affiliate
+CUST-01120,291607,Tỉnh Phú Thọ,2023-05-19,Nam,25-34,TikTok Ads
+CUST-01121,511089,Tỉnh Quảng Bình,2023-06-08,Nam,25-34,KOL/KOC Affiliate
+CUST-01122,561775,Tỉnh Quảng Nam,2026-06-12,Nam,18-24,Google Search
+CUST-01123,200827,Tỉnh Quảng Ninh,2024-01-14,Nữ,25-34,Tự nhiên (Organic)
+CUST-01124,441570,Tỉnh Thanh Hóa,2023-04-13,Nữ,35-44,Tự nhiên (Organic)
+CUST-01125,201685,Tỉnh Quảng Ninh,2023-09-05,Nam,25-34,Shopee Mall Search
+CUST-01126,100649,Thành phố Hà Nội,2023-04-12,Nữ,18-24,KOL/KOC Affiliate
+CUST-01127,921284,Tỉnh Kiên Giang,2025-06-04,Nữ,35-44,Shopee Mall Search
+CUST-01128,850921,Tỉnh Long An,2026-02-26,Nữ,35-44,Tự nhiên (Organic)
+CUST-01129,650863,Tỉnh Khánh Hòa,2026-10-02,Nữ,45-54,Tự nhiên (Organic)
+CUST-01130,291599,Tỉnh Phú Thọ,2024-02-04,Nam,18-24,Tự nhiên (Organic)
+CUST-01131,810452,Tỉnh Đồng Nai,2026-03-14,Nam,55+,Facebook Ads
+CUST-01132,100239,Thành phố Hà Nội,2026-11-19,Nữ,25-34,Facebook Ads
+CUST-01133,570960,Tỉnh Quảng Ngãi,2024-01-26,Nữ,18-24,Tự nhiên (Organic)
+CUST-01134,351643,Tỉnh Hoà Bình,2026-08-31,Nam,18-24,Shopee Mall Search
+CUST-01135,670325,Tỉnh Lâm Đồng,2026-11-07,Nam,25-34,Giới thiệu bạn bè
+CUST-01136,100680,Thành phố Hà Nội,2024-11-03,Nam,25-34,Giới thiệu bạn bè
+CUST-01137,911334,Tỉnh Hậu Giang,2024-10-23,Nữ,18-24,Shopee Mall Search
+CUST-01138,380953,Tỉnh Điện Biên,2024-12-16,Nữ,18-24,KOL/KOC Affiliate
+CUST-01139,701211,Thành phố Hồ Chí Minh,2024-01-21,Nam,25-34,Giới thiệu bạn bè
+CUST-01140,881056,Tỉnh An Giang,2024-08-31,Nữ,45-54,Facebook Ads
+CUST-01141,351620,Tỉnh Hoà Bình,2023-11-16,Nữ,18-24,Shopee Mall Search
+CUST-01142,641750,Tỉnh Đắk Nông,2025-10-01,Nữ,25-34,KOL/KOC Affiliate
+CUST-01143,560899,Tỉnh Quảng Nam,2026-06-04,Nam,25-34,KOL/KOC Affiliate
+CUST-01144,650863,Tỉnh Khánh Hòa,2024-10-31,Nam,45-54,Giới thiệu bạn bè
+CUST-01145,550557,Thành phố Đà Nẵng,2025-10-04,Nam,35-44,KOL/KOC Affiliate
+CUST-01146,270887,Tỉnh Cao Bằng,2026-10-09,Nữ,55+,KOL/KOC Affiliate
+CUST-01147,701672,Thành phố Hồ Chí Minh,2025-10-01,Nam,25-34,TikTok Ads
+CUST-01148,331003,Tỉnh Lào Cai,2024-04-25,Nam,25-34,Facebook Ads
+CUST-01149,101381,Thành phố Hà Nội,2023-10-14,Nam,18-24,TikTok Ads
+CUST-01150,700836,Thành phố Hồ Chí Minh,2024-12-11,Nam,25-34,Facebook Ads
+CUST-01151,901413,Thành phố Cần Thơ,2023-07-27,Nữ,18-24,Giới thiệu bạn bè
+CUST-01152,161424,Tỉnh Hưng Yên,2025-05-17,Nam,35-44,Tự nhiên (Organic)
+CUST-01153,881056,Tỉnh An Giang,2025-12-01,Nữ,18-24,Shopee Mall Search
+CUST-01154,561868,Tỉnh Quảng Nam,2026-06-28,Nữ,18-24,Facebook Ads
+CUST-01155,351751,Tỉnh Hoà Bình,2025-02-03,Nam,25-34,TikTok Ads
+CUST-01156,420316,Tỉnh Nam Định,2023-01-14,Nam,18-24,Facebook Ads
+CUST-01157,360455,Tỉnh Sơn La,2024-09-10,Nam,55+,Facebook Ads
+CUST-01158,871909,Tỉnh Đồng Tháp,2024-06-13,Nữ,25-34,KOL/KOC Affiliate
+CUST-01159,580803,Tỉnh Kon Tum,2024-01-30,Nam,25-34,Google Search
+CUST-01160,700620,Thành phố Hồ Chí Minh,2024-07-31,Nam,25-34,Shopee Mall Search
+CUST-01161,901592,Thành phố Cần Thơ,2025-01-15,Nam,18-24,Tự nhiên (Organic)
+CUST-01162,101204,Thành phố Hà Nội,2024-03-23,Nam,25-34,Tự nhiên (Organic)
+CUST-01163,380265,Tỉnh Điện Biên,2024-03-30,Nữ,25-34,KOL/KOC Affiliate
+CUST-01164,180183,Thành phố Hải Phòng,2024-12-16,Nữ,18-24,Shopee Mall Search
+CUST-01165,101616,Thành phố Hà Nội,2024-06-11,Nam,35-44,Tự nhiên (Organic)
+CUST-01166,281529,Tỉnh Vĩnh Phúc,2025-07-17,Nam,35-44,Google Search
+CUST-01167,620705,Tỉnh Phú Yên,2023-08-24,Nữ,18-24,TikTok Ads
+CUST-01168,551724,Thành phố Đà Nẵng,2024-05-14,Khác,25-34,Tự nhiên (Organic)
+CUST-01169,930251,Tỉnh Bến Tre,2026-05-13,Nữ,25-34,KOL/KOC Affiliate
+CUST-01170,571738,Tỉnh Quảng Ngãi,2024-05-17,Nữ,25-34,TikTok Ads
+CUST-01171,810158,Tỉnh Đồng Nai,2025-07-19,Nữ,35-44,TikTok Ads
+CUST-01172,441272,Tỉnh Thanh Hóa,2026-07-17,Nữ,55+,TikTok Ads
+CUST-01173,551686,Thành phố Đà Nẵng,2023-04-13,Nữ,25-34,Shopee Mall Search
+CUST-01174,361238,Tỉnh Sơn La,2025-04-12,Nữ,25-34,KOL/KOC Affiliate
+CUST-01175,551557,Thành phố Đà Nẵng,2026-07-04,Nữ,35-44,TikTok Ads
+CUST-01176,900687,Thành phố Cần Thơ,2025-03-08,Nữ,18-24,KOL/KOC Affiliate
+CUST-01177,880576,Tỉnh An Giang,2024-03-10,Nữ,35-44,TikTok Ads
+CUST-01178,820531,Tỉnh Bình Dương,2024-11-12,Nữ,35-44,Tự nhiên (Organic)
+CUST-01179,910232,Tỉnh Hậu Giang,2025-08-05,Nam,25-34,KOL/KOC Affiliate
+CUST-01180,100554,Thành phố Hà Nội,2025-07-24,Nữ,25-34,KOL/KOC Affiliate
+CUST-01181,700494,Thành phố Hồ Chí Minh,2024-09-15,Nữ,55+,Giới thiệu bạn bè
+CUST-01182,811513,Tỉnh Đồng Nai,2025-10-26,Nam,25-34,Giới thiệu bạn bè
+CUST-01183,700425,Thành phố Hồ Chí Minh,2025-10-13,Nữ,25-34,Shopee Mall Search
+CUST-01184,350331,Tỉnh Hoà Bình,2023-06-28,Nữ,18-24,Shopee Mall Search
+CUST-01185,461466,Tỉnh Nghệ An,2025-12-16,Nữ,35-44,KOL/KOC Affiliate
+CUST-01186,181075,Thành phố Hải Phòng,2026-07-16,Nữ,25-34,TikTok Ads
+CUST-01187,700431,Thành phố Hồ Chí Minh,2024-10-19,Nam,25-34,KOL/KOC Affiliate
+CUST-01188,951411,Tỉnh Sóc Trăng,2024-06-25,Nữ,45-54,Facebook Ads
+CUST-01189,820432,Tỉnh Bình Dương,2023-11-20,Nam,18-24,Shopee Mall Search
+CUST-01190,651571,Tỉnh Khánh Hòa,2025-07-08,Nữ,18-24,TikTok Ads
+CUST-01191,630064,Tỉnh Đắk Lắk,2023-06-29,Nữ,35-44,Google Search
+CUST-01192,791180,Tỉnh Bà Rịa - Vũng Tàu,2025-11-07,Nữ,25-34,Giới thiệu bạn bè
+CUST-01193,951193,Tỉnh Sóc Trăng,2023-05-19,Nam,35-44,Giới thiệu bạn bè
+CUST-01194,550745,Thành phố Đà Nẵng,2026-06-30,Nam,25-34,Shopee Mall Search
+CUST-01195,931377,Tỉnh Bến Tre,2023-12-30,Nam,18-24,TikTok Ads
+CUST-01196,510759,Tỉnh Quảng Bình,2023-03-26,Nữ,35-44,Facebook Ads
+CUST-01197,581306,Tỉnh Kon Tum,2025-09-19,Khác,25-34,Tự nhiên (Organic)
+CUST-01198,600447,Tỉnh Gia Lai,2024-01-30,Nữ,35-44,KOL/KOC Affiliate
+CUST-01199,461137,Tỉnh Nghệ An,2023-11-03,Nam,25-34,Tự nhiên (Organic)
+CUST-01200,631512,Tỉnh Đắk Lắk,2026-01-24,Nam,25-34,TikTok Ads
+CUST-01201,701932,Thành phố Hồ Chí Minh,2025-11-25,Nữ,35-44,TikTok Ads
+CUST-01202,560720,Tỉnh Quảng Nam,2026-03-23,Nữ,18-24,Facebook Ads
+CUST-01203,220945,Tỉnh Bắc Giang,2026-10-18,Nam,25-34,Google Search
+CUST-01204,220952,Tỉnh Bắc Giang,2026-11-06,Nữ,25-34,Google Search
+CUST-01205,101720,Thành phố Hà Nội,2024-10-20,Nữ,25-34,Giới thiệu bạn bè
+CUST-01206,101925,Thành phố Hà Nội,2025-08-10,Nữ,18-24,Facebook Ads
+CUST-01207,591292,Tỉnh Bình Định,2025-10-27,Nam,55+,Google Search
+CUST-01208,361644,Tỉnh Sơn La,2023-12-28,Nam,18-24,Tự nhiên (Organic)
+CUST-01209,180168,Thành phố Hải Phòng,2023-07-07,Nam,25-34,Tự nhiên (Organic)
+CUST-01210,331518,Tỉnh Lào Cai,2026-02-08,Nữ,18-24,Giới thiệu bạn bè
+CUST-01211,351620,Tỉnh Hoà Bình,2025-02-23,Nữ,18-24,KOL/KOC Affiliate
+CUST-01212,481429,Tỉnh Hà Tĩnh,2023-08-26,Nữ,35-44,Google Search
+CUST-01213,701168,Thành phố Hồ Chí Minh,2023-06-22,Nam,25-34,Facebook Ads
+CUST-01214,631799,Tỉnh Đắk Lắk,2025-02-07,Nữ,25-34,Google Search
+CUST-01215,841307,Tỉnh Tây Ninh,2026-05-02,Nữ,35-44,Tự nhiên (Organic)
+CUST-01216,221692,Tỉnh Bắc Giang,2023-03-29,Nữ,25-34,Tự nhiên (Organic)
+CUST-01217,900360,Thành phố Cần Thơ,2023-10-10,Nữ,18-24,TikTok Ads
+CUST-01218,701330,Thành phố Hồ Chí Minh,2023-02-23,Nữ,18-24,Tự nhiên (Organic)
+CUST-01219,810874,Tỉnh Đồng Nai,2026-03-01,Nam,18-24,TikTok Ads
+CUST-01220,891736,Tỉnh Vĩnh Long,2023-08-24,Nữ,35-44,Giới thiệu bạn bè
+CUST-01221,391761,Tỉnh Lai Châu,2024-07-25,Nữ,55+,Google Search
+CUST-01222,551687,Thành phố Đà Nẵng,2024-12-15,Nữ,35-44,Shopee Mall Search
+CUST-01223,920430,Tỉnh Kiên Giang,2026-08-18,Nữ,25-34,Tự nhiên (Organic)
+CUST-01224,330984,Tỉnh Lào Cai,2024-11-20,Nữ,25-34,Google Search
+CUST-01225,700000,Thành phố Hồ Chí Minh,2023-11-24,Nam,35-44,Google Search
+CUST-01226,601959,Tỉnh Gia Lai,2026-10-17,Nam,18-24,KOL/KOC Affiliate
+CUST-01227,390515,Tỉnh Lai Châu,2023-10-30,Nữ,18-24,KOL/KOC Affiliate
+CUST-01228,891248,Tỉnh Vĩnh Long,2023-01-21,Nam,25-34,Google Search
+CUST-01229,600975,Tỉnh Gia Lai,2023-04-05,Nữ,55+,Google Search
+CUST-01230,101809,Thành phố Hà Nội,2025-08-27,Nữ,25-34,Giới thiệu bạn bè
+CUST-01231,521642,Tỉnh Quảng Trị,2026-07-12,Nữ,25-34,KOL/KOC Affiliate
+CUST-01232,411553,Tỉnh Thái Bình,2025-10-27,Nam,18-24,TikTok Ads
+CUST-01233,431286,Tỉnh Ninh Bình,2026-07-20,Nữ,18-24,Tự nhiên (Organic)
+CUST-01234,100238,Thành phố Hà Nội,2023-04-29,Nữ,18-24,Shopee Mall Search
+CUST-01235,701838,Thành phố Hồ Chí Minh,2026-01-18,Nam,18-24,TikTok Ads
+CUST-01236,550125,Thành phố Đà Nẵng,2026-03-03,Khác,18-24,Shopee Mall Search
+CUST-01237,940911,Tỉnh Trà Vinh,2025-11-01,Khác,35-44,Giới thiệu bạn bè
+CUST-01238,100758,Thành phố Hà Nội,2024-12-23,Nam,25-34,Shopee Mall Search
+CUST-01239,920781,Tỉnh Kiên Giang,2024-02-22,Nữ,25-34,Shopee Mall Search
+CUST-01240,881954,Tỉnh An Giang,2024-06-17,Nữ,18-24,Shopee Mall Search
+CUST-01241,900462,Thành phố Cần Thơ,2026-04-22,Nam,25-34,Giới thiệu bạn bè
+CUST-01242,701159,Thành phố Hồ Chí Minh,2023-12-06,Nữ,18-24,Tự nhiên (Organic)
+CUST-01243,270436,Tỉnh Cao Bằng,2025-06-12,Nữ,45-54,KOL/KOC Affiliate
+CUST-01244,601823,Tỉnh Gia Lai,2024-02-03,Nữ,35-44,KOL/KOC Affiliate
+CUST-01245,101472,Thành phố Hà Nội,2024-06-09,Nữ,18-24,KOL/KOC Affiliate
+CUST-01246,290829,Tỉnh Phú Thọ,2025-08-01,Nữ,35-44,Shopee Mall Search
+CUST-01247,100160,Thành phố Hà Nội,2025-06-20,Nam,25-34,TikTok Ads
+CUST-01248,510305,Tỉnh Quảng Bình,2026-01-18,Nam,25-34,TikTok Ads
+CUST-01249,440485,Tỉnh Thanh Hóa,2025-09-11,Nam,18-24,KOL/KOC Affiliate
+CUST-01250,970812,Tỉnh Cà Mau,2025-09-25,Nữ,25-34,Facebook Ads
+CUST-01251,701771,Thành phố Hồ Chí Minh,2023-06-09,Nữ,18-24,TikTok Ads
+CUST-01252,100239,Thành phố Hà Nội,2023-08-15,Nữ,18-24,Giới thiệu bạn bè
+CUST-01253,331153,Tỉnh Lào Cai,2025-03-10,Nữ,55+,KOL/KOC Affiliate
+CUST-01254,880694,Tỉnh An Giang,2026-03-01,Nữ,25-34,Giới thiệu bạn bè
+CUST-01255,420093,Tỉnh Nam Định,2024-09-07,Nữ,25-34,TikTok Ads
+CUST-01256,361238,Tỉnh Sơn La,2025-08-15,Nam,25-34,KOL/KOC Affiliate
+CUST-01257,931408,Tỉnh Bến Tre,2025-10-04,Nữ,35-44,Tự nhiên (Organic)
+CUST-01258,581918,Tỉnh Kon Tum,2026-10-10,Nữ,35-44,Shopee Mall Search
+CUST-01259,901013,Thành phố Cần Thơ,2026-03-08,Nữ,18-24,KOL/KOC Affiliate
+CUST-01260,440650,Tỉnh Thanh Hóa,2026-01-28,Nữ,18-24,Tự nhiên (Organic)
+CUST-01261,221709,Tỉnh Bắc Ninh,2025-06-14,Nữ,18-24,Giới thiệu bạn bè
+CUST-01262,700494,Thành phố Hồ Chí Minh,2026-11-06,Nữ,25-34,TikTok Ads
+CUST-01263,511364,Tỉnh Quảng Bình,2025-08-11,Nữ,35-44,Google Search
+CUST-01264,271886,Tỉnh Cao Bằng,2025-07-15,Nữ,25-34,Facebook Ads
+CUST-01265,270008,Tỉnh Cao Bằng,2026-09-26,Nam,18-24,Facebook Ads
+CUST-01266,201850,Tỉnh Quảng Ninh,2024-06-10,Nữ,45-54,TikTok Ads
+CUST-01267,670411,Tỉnh Lâm Đồng,2026-03-12,Nữ,35-44,Tự nhiên (Organic)
+CUST-01268,270963,Tỉnh Cao Bằng,2024-06-24,Nữ,25-34,Google Search
+CUST-01269,390515,Tỉnh Lai Châu,2024-05-23,Nam,25-34,Tự nhiên (Organic)
+CUST-01270,100289,Thành phố Hà Nội,2026-02-11,Nam,18-24,Google Search
+CUST-01271,321404,Tỉnh Yên Bái,2024-12-29,Nam,18-24,KOL/KOC Affiliate
+CUST-01272,900964,Thành phố Cần Thơ,2026-02-11,Nam,18-24,Giới thiệu bạn bè
+CUST-01273,101018,Thành phố Hà Nội,2026-05-25,Nữ,18-24,KOL/KOC Affiliate
+CUST-01274,380967,Tỉnh Điện Biên,2023-10-07,Nam,45-54,Giới thiệu bạn bè
+CUST-01275,461494,Tỉnh Nghệ An,2024-06-24,Nữ,18-24,Tự nhiên (Organic)
+CUST-01276,701932,Thành phố Hồ Chí Minh,2025-07-24,Nữ,25-34,Shopee Mall Search
+CUST-01277,181025,Thành phố Hải Phòng,2024-04-26,Nữ,25-34,Google Search
+CUST-01278,440311,Tỉnh Thanh Hóa,2025-02-12,Nữ,25-34,Tự nhiên (Organic)
+CUST-01279,860654,Tỉnh Tiền Giang,2024-10-20,Nữ,18-24,Google Search
+CUST-01280,700992,Thành phố Hồ Chí Minh,2023-08-08,Nữ,18-24,Facebook Ads
+CUST-01281,820207,Tỉnh Bình Dương,2025-06-17,Nữ,18-24,TikTok Ads
+CUST-01282,700458,Thành phố Hồ Chí Minh,2025-07-26,Nữ,18-24,KOL/KOC Affiliate
+CUST-01283,940405,Tỉnh Trà Vinh,2026-03-01,Nữ,45-54,Tự nhiên (Organic)
+CUST-01284,921945,Tỉnh Kiên Giang,2023-10-04,Nam,35-44,Tự nhiên (Organic)
+CUST-01285,180801,Thành phố Hải Phòng,2023-05-29,Nữ,25-34,TikTok Ads
+CUST-01286,871758,Tỉnh Đồng Tháp,2024-12-09,Nữ,45-54,Tự nhiên (Organic)
+CUST-01287,701102,Thành phố Hồ Chí Minh,2025-09-28,Nam,35-44,Tự nhiên (Organic)
+CUST-01288,521012,Tỉnh Quảng Trị,2026-03-13,Nam,25-34,Shopee Mall Search
+CUST-01289,181877,Thành phố Hải Phòng,2026-06-21,Nam,18-24,Tự nhiên (Organic)
+CUST-01290,971383,Tỉnh Cà Mau,2025-04-12,Nữ,45-54,KOL/KOC Affiliate
+CUST-01291,440479,Tỉnh Thanh Hóa,2025-07-13,Nữ,18-24,Google Search
+CUST-01292,640563,Tỉnh Đắk Nông,2025-01-07,Nữ,25-34,Google Search
+CUST-01293,571332,Tỉnh Quảng Ngãi,2025-05-13,Nữ,18-24,Facebook Ads
+CUST-01294,100004,Thành phố Hà Nội,2025-01-21,Nữ,35-44,Giới thiệu bạn bè
+CUST-01295,510305,Tỉnh Quảng Bình,2026-07-02,Nam,25-34,Google Search
+CUST-01296,460148,Tỉnh Nghệ An,2023-02-24,Nam,55+,TikTok Ads
+CUST-01297,101427,Thành phố Hà Nội,2023-07-01,Nam,25-34,KOL/KOC Affiliate
+CUST-01298,900882,Thành phố Cần Thơ,2023-08-01,Khác,45-54,Shopee Mall Search
+CUST-01299,910022,Tỉnh Hậu Giang,2026-11-05,Nữ,25-34,TikTok Ads
+CUST-01300,241483,Tỉnh Lạng Sơn,2026-07-04,Nam,25-34,KOL/KOC Affiliate
+CUST-01301,921311,Tỉnh Kiên Giang,2025-01-08,Nữ,25-34,TikTok Ads
+CUST-01302,561437,Tỉnh Quảng Nam,2026-05-13,Nữ,18-24,KOL/KOC Affiliate
+CUST-01303,700326,Thành phố Hồ Chí Minh,2025-01-10,Nữ,25-34,TikTok Ads
+CUST-01304,481749,Tỉnh Hà Tĩnh,2023-02-09,Nam,18-24,Shopee Mall Search
+CUST-01305,900360,Thành phố Cần Thơ,2025-07-10,Nữ,25-34,Giới thiệu bạn bè
+CUST-01306,701141,Thành phố Hồ Chí Minh,2025-04-23,Nam,25-34,Google Search
+CUST-01307,701117,Thành phố Hồ Chí Minh,2025-03-07,Nữ,25-34,Facebook Ads
+CUST-01308,550437,Thành phố Đà Nẵng,2024-12-02,Nữ,25-34,Tự nhiên (Organic)
+CUST-01309,290750,Tỉnh Phú Thọ,2023-10-28,Nam,18-24,Tự nhiên (Organic)
+CUST-01310,700104,Thành phố Hồ Chí Minh,2026-07-22,Nam,18-24,Google Search
+CUST-01311,360942,Tỉnh Sơn La,2025-07-30,Nữ,45-54,TikTok Ads
+CUST-01312,941354,Tỉnh Trà Vinh,2026-08-30,Nam,25-34,Shopee Mall Search
+CUST-01313,180617,Thành phố Hải Phòng,2026-08-06,Nam,35-44,Google Search
+CUST-01314,181075,Thành phố Hải Phòng,2023-08-17,Nam,25-34,KOL/KOC Affiliate
+CUST-01315,481906,Tỉnh Hà Tĩnh,2024-03-09,Khác,25-34,Shopee Mall Search
+CUST-01316,550469,Thành phố Đà Nẵng,2026-07-22,Nữ,25-34,KOL/KOC Affiliate
+CUST-01317,570581,Tỉnh Quảng Ngãi,2025-10-15,Nữ,35-44,KOL/KOC Affiliate
+CUST-01318,100239,Thành phố Hà Nội,2025-07-19,Nữ,25-34,Google Search
+CUST-01319,951084,Tỉnh Sóc Trăng,2023-07-07,Nam,35-44,Google Search
+CUST-01320,850407,Tỉnh Long An,2024-11-24,Nữ,25-34,KOL/KOC Affiliate
+CUST-01321,941708,Tỉnh Trà Vinh,2024-05-08,Nam,25-34,TikTok Ads
+CUST-01322,570581,Tỉnh Quảng Ngãi,2024-07-29,Nữ,25-34,Tự nhiên (Organic)
+CUST-01323,281328,Tỉnh Vĩnh Phúc,2026-03-09,Nữ,18-24,Shopee Mall Search
+CUST-01324,420378,Tỉnh Nam Định,2023-05-29,Nữ,25-34,TikTok Ads
+CUST-01325,860645,Tỉnh Tiền Giang,2026-01-13,Nữ,18-24,TikTok Ads
+CUST-01326,700342,Thành phố Hồ Chí Minh,2025-06-12,Nam,25-34,TikTok Ads
+CUST-01327,961104,Tỉnh Bắc Kạn,2023-12-17,Nam,18-24,Giới thiệu bạn bè
+CUST-01328,700055,Thành phố Hồ Chí Minh,2026-03-11,Nam,35-44,KOL/KOC Affiliate
+CUST-01329,400165,Tỉnh Hà Nam,2023-05-08,Nữ,35-44,Tự nhiên (Organic)
+CUST-01330,271002,Tỉnh Cao Bằng,2024-11-10,Nữ,25-34,Shopee Mall Search
+CUST-01331,671091,Tỉnh Lâm Đồng,2023-03-25,Nam,45-54,KOL/KOC Affiliate
+CUST-01332,440659,Tỉnh Thanh Hóa,2025-08-23,Nữ,45-54,Google Search
+CUST-01333,700862,Thành phố Hồ Chí Minh,2025-09-10,Nữ,25-34,Facebook Ads
+CUST-01334,440832,Tỉnh Thanh Hóa,2023-03-27,Nữ,25-34,TikTok Ads
+CUST-01335,281515,Tỉnh Vĩnh Phúc,2023-11-05,Nữ,25-34,Shopee Mall Search
+CUST-01336,220892,Tỉnh Bắc Giang,2024-02-13,Nữ,18-24,KOL/KOC Affiliate
+CUST-01337,561695,Tỉnh Quảng Nam,2025-09-07,Nam,18-24,Facebook Ads
+CUST-01338,100434,Thành phố Hà Nội,2026-01-28,Nữ,25-34,Shopee Mall Search
+CUST-01339,480399,Tỉnh Hà Tĩnh,2024-05-25,Nữ,18-24,Facebook Ads
+CUST-01340,390807,Tỉnh Lai Châu,2026-01-03,Nam,55+,TikTok Ads
+CUST-01341,100163,Thành phố Hà Nội,2026-08-28,Nữ,18-24,Google Search
+CUST-01342,561342,Thành phố Huế,2023-01-16,Nữ,35-44,Tự nhiên (Organic)
+CUST-01343,920781,Tỉnh Kiên Giang,2024-01-18,Nữ,25-34,Tự nhiên (Organic)
+CUST-01344,310732,Tỉnh Hà Giang,2026-06-30,Nữ,35-44,Facebook Ads
+CUST-01345,101068,Thành phố Hà Nội,2024-10-22,Nữ,25-34,TikTok Ads
+CUST-01346,590164,Tỉnh Bình Định,2026-01-03,Nam,25-34,TikTok Ads
+CUST-01347,560753,Thành phố Huế,2024-01-18,Nữ,18-24,Shopee Mall Search
+CUST-01348,701944,Thành phố Hồ Chí Minh,2023-06-11,Nữ,25-34,Shopee Mall Search
+CUST-01349,701257,Thành phố Hồ Chí Minh,2026-03-14,Nam,35-44,Tự nhiên (Organic)
+CUST-01350,701147,Thành phố Hồ Chí Minh,2026-11-21,Nam,18-24,Tự nhiên (Organic)
+CUST-01351,581011,Tỉnh Kon Tum,2023-07-27,Nữ,35-44,Giới thiệu bạn bè
+CUST-01352,310937,Tỉnh Hà Giang,2023-05-27,Nữ,25-34,TikTok Ads
+CUST-01353,961873,Tỉnh Bạc Liêu,2025-05-26,Nam,35-44,Facebook Ads
+CUST-01354,801860,Tỉnh Bình Thuận,2025-03-27,Nam,18-24,Google Search
+CUST-01355,630818,Tỉnh Đắk Lắk,2026-05-12,Nam,18-24,Shopee Mall Search
+CUST-01356,701849,Thành phố Hồ Chí Minh,2026-10-29,Nam,35-44,KOL/KOC Affiliate
+CUST-01357,590164,Tỉnh Bình Định,2026-07-26,Nữ,18-24,TikTok Ads
+CUST-01358,930639,Tỉnh Bến Tre,2023-09-19,Nam,35-44,Giới thiệu bạn bè
+CUST-01359,810603,Tỉnh Đồng Nai,2026-11-02,Nam,25-34,Giới thiệu bạn bè
+CUST-01360,701394,Thành phố Hồ Chí Minh,2023-07-23,Nữ,25-34,Facebook Ads
+CUST-01361,701211,Thành phố Hồ Chí Minh,2026-01-02,Nữ,45-54,Giới thiệu bạn bè
+CUST-01362,220945,Tỉnh Bắc Giang,2025-09-04,Nữ,35-44,Giới thiệu bạn bè
+CUST-01363,100512,Thành phố Hà Nội,2025-05-05,Nam,25-34,KOL/KOC Affiliate
+CUST-01364,901013,Thành phố Cần Thơ,2024-07-16,Nữ,25-34,Tự nhiên (Organic)
+CUST-01365,380537,Tỉnh Điện Biên,2025-12-23,Nam,35-44,Shopee Mall Search
+CUST-01366,920994,Tỉnh Kiên Giang,2023-05-05,Khác,18-24,Tự nhiên (Organic)
+CUST-01367,410679,Tỉnh Thái Bình,2023-02-28,Nam,45-54,KOL/KOC Affiliate
+CUST-01368,481777,Tỉnh Hà Tĩnh,2026-09-19,Nam,18-24,Facebook Ads
+CUST-01369,671492,Tỉnh Lâm Đồng,2023-08-09,Nữ,25-34,Google Search
+CUST-01370,600350,Tỉnh Gia Lai,2024-11-27,Nữ,25-34,KOL/KOC Affiliate
+CUST-01371,551880,Thành phố Đà Nẵng,2025-03-21,Nam,25-34,Giới thiệu bạn bè
+CUST-01372,101317,Thành phố Hà Nội,2024-03-30,Nam,25-34,Giới thiệu bạn bè
+CUST-01373,200700,Tỉnh Quảng Ninh,2024-01-22,Nữ,45-54,Giới thiệu bạn bè
+CUST-01374,901060,Thành phố Cần Thơ,2025-12-15,Nữ,25-34,TikTok Ads
+CUST-01375,640390,Tỉnh Đắk Nông,2025-04-30,Nữ,18-24,TikTok Ads
+CUST-01376,420093,Tỉnh Nam Định,2026-09-29,Nữ,18-24,Tự nhiên (Organic)
+CUST-01377,700841,Thành phố Hồ Chí Minh,2026-02-13,Nữ,25-34,Google Search
+CUST-01378,701564,Thành phố Hồ Chí Minh,2024-03-01,Nữ,18-24,Giới thiệu bạn bè
+CUST-01379,940703,Tỉnh Trà Vinh,2026-10-22,Nam,35-44,Google Search
+CUST-01380,310768,Tỉnh Hà Giang,2023-01-31,Nam,25-34,Tự nhiên (Organic)
+CUST-01381,861980,Tỉnh Tiền Giang,2025-08-08,Nữ,25-34,Giới thiệu bạn bè
+CUST-01382,391974,Tỉnh Lai Châu,2023-02-20,Nữ,35-44,KOL/KOC Affiliate
+CUST-01383,850927,Tỉnh Long An,2023-06-27,Nữ,45-54,TikTok Ads
+CUST-01384,380088,Tỉnh Điện Biên,2024-01-15,Nam,35-44,Tự nhiên (Organic)
+CUST-01385,821358,Tỉnh Bình Dương,2025-12-01,Nữ,25-34,Facebook Ads
+CUST-01386,481429,Tỉnh Hà Tĩnh,2025-02-13,Nữ,35-44,Facebook Ads
+CUST-01387,561827,Thành phố Huế,2026-10-09,Nữ,18-24,Giới thiệu bạn bè
+CUST-01388,831896,Tỉnh Bình Phước,2025-11-15,Nữ,35-44,KOL/KOC Affiliate
+CUST-01389,561258,Tỉnh Quảng Nam,2023-07-21,Nữ,25-34,Shopee Mall Search
+CUST-01390,810214,Tỉnh Đồng Nai,2026-11-22,Nữ,35-44,TikTok Ads
+CUST-01391,160498,Tỉnh Hưng Yên,2024-07-04,Nữ,25-34,Tự nhiên (Organic)
+CUST-01392,381433,Tỉnh Điện Biên,2024-02-03,Nam,18-24,KOL/KOC Affiliate
+CUST-01393,281214,Tỉnh Vĩnh Phúc,2024-11-19,Nữ,35-44,Shopee Mall Search
+CUST-01394,100871,Thành phố Hà Nội,2026-08-15,Nữ,25-34,Giới thiệu bạn bè
+CUST-01395,580803,Tỉnh Kon Tum,2026-11-05,Nữ,35-44,Giới thiệu bạn bè
+CUST-01396,951419,Tỉnh Sóc Trăng,2025-03-21,Nam,18-24,Shopee Mall Search
+CUST-01397,100844,Thành phố Hà Nội,2024-02-28,Nữ,18-24,Shopee Mall Search
+CUST-01398,960309,Tỉnh Bắc Kạn,2023-08-31,Khác,18-24,Google Search
+CUST-01399,851958,Tỉnh Long An,2023-01-29,Nữ,25-34,KOL/KOC Affiliate
+CUST-01400,670698,Tỉnh Lâm Đồng,2025-02-21,Nữ,35-44,KOL/KOC Affiliate
+CUST-01401,550557,Thành phố Đà Nẵng,2026-03-25,Nữ,35-44,Shopee Mall Search
+CUST-01402,700138,Thành phố Hồ Chí Minh,2024-05-31,Nữ,45-54,Shopee Mall Search
+CUST-01403,310937,Tỉnh Hà Giang,2026-06-28,Nữ,25-34,TikTok Ads
+CUST-01404,811972,Tỉnh Đồng Nai,2024-02-14,Nữ,25-34,Facebook Ads
+CUST-01405,900319,Thành phố Cần Thơ,2023-05-13,Nam,25-34,Tự nhiên (Organic)
+CUST-01406,650489,Tỉnh Khánh Hòa,2023-05-19,Nam,35-44,Giới thiệu bạn bè
+CUST-01407,700357,Thành phố Hồ Chí Minh,2024-03-23,Nữ,35-44,KOL/KOC Affiliate
+CUST-01408,810188,Tỉnh Đồng Nai,2026-10-15,Nữ,25-34,TikTok Ads
+CUST-01409,581206,Tỉnh Kon Tum,2026-05-14,Khác,18-24,Giới thiệu bạn bè
+CUST-01410,820596,Tỉnh Bình Dương,2024-12-20,Nam,18-24,Tự nhiên (Organic)
+CUST-01411,401502,Tỉnh Hà Nam,2024-09-16,Nam,25-34,Facebook Ads
+CUST-01412,180801,Thành phố Hải Phòng,2025-11-13,Nữ,35-44,Tự nhiên (Organic)
+CUST-01413,441272,Tỉnh Thanh Hóa,2024-02-09,Nam,25-34,Facebook Ads
+CUST-01414,870178,Tỉnh Đồng Tháp,2023-03-03,Nam,35-44,KOL/KOC Affiliate
+CUST-01415,800658,Tỉnh Bình Thuận,2024-05-12,Nữ,25-34,KOL/KOC Affiliate
+CUST-01416,940828,Tỉnh Trà Vinh,2026-11-11,Nữ,45-54,Giới thiệu bạn bè
+CUST-01417,630119,Tỉnh Đắk Lắk,2024-04-17,Nam,25-34,Google Search
+CUST-01418,440838,Tỉnh Thanh Hóa,2023-05-02,Nam,18-24,Tự nhiên (Organic)
+CUST-01419,290940,Tỉnh Phú Thọ,2026-09-11,Nữ,18-24,TikTok Ads
+CUST-01420,390807,Tỉnh Lai Châu,2026-08-08,Nam,18-24,Tự nhiên (Organic)
+CUST-01421,811008,Tỉnh Đồng Nai,2025-04-26,Nữ,35-44,Tự nhiên (Organic)
+CUST-01422,701594,Thành phố Hồ Chí Minh,2023-03-13,Nữ,18-24,Giới thiệu bạn bè
+CUST-01423,201541,Tỉnh Quảng Ninh,2025-09-20,Nam,35-44,TikTok Ads
+CUST-01424,330028,Tỉnh Lào Cai,2024-06-15,Nữ,18-24,Giới thiệu bạn bè
+CUST-01425,161280,Tỉnh Hưng Yên,2026-06-02,Nữ,25-34,Shopee Mall Search
+CUST-01426,441808,Tỉnh Thanh Hóa,2024-06-08,Khác,25-34,Shopee Mall Search
+CUST-01427,101742,Thành phố Hà Nội,2025-02-23,Nam,45-54,Facebook Ads
+CUST-01428,100646,Thành phố Hà Nội,2025-04-14,Nam,25-34,Facebook Ads
+CUST-01429,511565,Tỉnh Quảng Bình,2024-09-02,Nữ,25-34,Tự nhiên (Organic)
+CUST-01430,961601,Tỉnh Bắc Kạn,2025-09-27,Nữ,18-24,TikTok Ads
+CUST-01431,100731,Thành phố Hà Nội,2025-11-12,Nữ,25-34,Google Search
+CUST-01432,571738,Tỉnh Quảng Ngãi,2025-10-22,Nữ,18-24,Giới thiệu bạn bè
+CUST-01433,661264,Tỉnh Ninh Thuận,2024-06-17,Nữ,25-34,Google Search
+CUST-01434,401502,Tỉnh Hà Nam,2025-11-28,Nam,18-24,Giới thiệu bạn bè
+CUST-01435,461494,Tỉnh Nghệ An,2025-11-04,Nữ,35-44,Giới thiệu bạn bè
+CUST-01436,891562,Tỉnh Vĩnh Long,2023-04-19,Nữ,25-34,Giới thiệu bạn bè
+CUST-01437,591913,Tỉnh Bình Định,2024-04-11,Nam,18-24,Shopee Mall Search
+CUST-01438,181714,Thành phố Hải Phòng,2023-07-14,Nam,25-34,Tự nhiên (Organic)
+CUST-01439,100844,Thành phố Hà Nội,2024-01-13,Nữ,18-24,Facebook Ads
+CUST-01440,461124,Tỉnh Nghệ An,2026-05-25,Nữ,18-24,Tự nhiên (Organic)
+CUST-01441,101296,Thành phố Hà Nội,2024-07-16,Nam,35-44,Facebook Ads
+CUST-01442,891713,Tỉnh Vĩnh Long,2023-04-09,Nam,18-24,Shopee Mall Search
+CUST-01443,160785,Tỉnh Hưng Yên,2023-10-29,Nam,35-44,Shopee Mall Search
+CUST-01444,440625,Tỉnh Thanh Hóa,2023-04-29,Nam,35-44,Shopee Mall Search
+CUST-01445,551475,Thành phố Đà Nẵng,2026-01-13,Nam,25-34,Tự nhiên (Organic)
+CUST-01446,701908,Thành phố Hồ Chí Minh,2026-09-15,Nữ,25-34,KOL/KOC Affiliate
+CUST-01447,601823,Tỉnh Gia Lai,2024-03-31,Nam,18-24,Shopee Mall Search
+CUST-01448,870295,Tỉnh Đồng Tháp,2024-09-11,Nam,25-34,Shopee Mall Search
+CUST-01449,701838,Thành phố Hồ Chí Minh,2023-12-10,Nữ,25-34,Giới thiệu bạn bè
+CUST-01450,971578,Tỉnh Cà Mau,2024-02-14,Nữ,25-34,Google Search
+CUST-01451,410314,Tỉnh Thái Bình,2026-09-06,Nam,18-24,Shopee Mall Search
+CUST-01452,700013,Thành phố Hồ Chí Minh,2026-06-15,Nam,35-44,Giới thiệu bạn bè
+CUST-01453,100408,Thành phố Hà Nội,2025-01-08,Nữ,25-34,TikTok Ads
+CUST-01454,221858,Tỉnh Bắc Giang,2025-01-10,Nữ,18-24,Facebook Ads
+CUST-01455,811509,Tỉnh Đồng Nai,2023-11-27,Nam,18-24,TikTok Ads
+CUST-01456,301150,Tỉnh Tuyên Quang,2025-07-25,Nam,25-34,KOL/KOC Affiliate
+CUST-01457,181262,Thành phố Hải Phòng,2023-04-28,Nữ,25-34,TikTok Ads
+CUST-01458,580826,Tỉnh Kon Tum,2026-03-08,Nam,35-44,TikTok Ads
+CUST-01459,241810,Tỉnh Lạng Sơn,2026-11-22,Nữ,25-34,Giới thiệu bạn bè
+CUST-01460,200312,Tỉnh Quảng Ninh,2024-10-28,Nữ,25-34,Tự nhiên (Organic)
+CUST-01461,100627,Thành phố Hà Nội,2024-05-04,Nam,25-34,Google Search
+CUST-01462,920401,Tỉnh Kiên Giang,2024-03-31,Nữ,25-34,Shopee Mall Search
+CUST-01463,321696,Tỉnh Yên Bái,2025-11-22,Nữ,18-24,Facebook Ads
+CUST-01464,221080,Tỉnh Bắc Giang,2024-02-08,Nam,35-44,Facebook Ads
+CUST-01465,961367,Tỉnh Bắc Kạn,2023-01-15,Nữ,25-34,Tự nhiên (Organic)
+CUST-01466,701838,Thành phố Hồ Chí Minh,2025-07-21,Nữ,25-34,KOL/KOC Affiliate
+CUST-01467,640390,Tỉnh Đắk Nông,2026-09-15,Nữ,25-34,Google Search
+CUST-01468,101928,Thành phố Hà Nội,2023-02-10,Nữ,45-54,TikTok Ads
+CUST-01469,480252,Tỉnh Hà Tĩnh,2026-10-25,Nữ,45-54,KOL/KOC Affiliate
+CUST-01470,251508,Tỉnh Thái Nguyên,2023-09-06,Nữ,25-34,Facebook Ads
+CUST-01471,171405,Tỉnh Hải Dương,2024-05-28,Nữ,25-34,KOL/KOC Affiliate
+CUST-01472,291650,Tỉnh Phú Thọ,2023-10-05,Khác,18-24,Giới thiệu bạn bè
+CUST-01473,420316,Tỉnh Nam Định,2023-01-15,Nam,25-34,Shopee Mall Search
+CUST-01474,901919,Thành phố Cần Thơ,2024-07-23,Nữ,18-24,TikTok Ads
+CUST-01475,171588,Tỉnh Hải Dương,2024-01-14,Nữ,25-34,KOL/KOC Affiliate
+CUST-01476,550221,Thành phố Đà Nẵng,2024-10-15,Nam,45-54,Tự nhiên (Organic)
+CUST-01477,951114,Tỉnh Sóc Trăng,2024-03-29,Nam,35-44,KOL/KOC Affiliate
+CUST-01478,951634,Tỉnh Sóc Trăng,2026-08-18,Nam,18-24,Giới thiệu bạn bè
+CUST-01479,380953,Tỉnh Điện Biên,2023-10-06,Nam,25-34,Shopee Mall Search
+CUST-01480,330761,Tỉnh Lào Cai,2026-06-26,Nam,18-24,Tự nhiên (Organic)
+CUST-01481,330551,Tỉnh Lào Cai,2024-07-03,Nam,18-24,Facebook Ads
+CUST-01482,811031,Tỉnh Đồng Nai,2025-10-18,Nam,18-24,Giới thiệu bạn bè
+CUST-01483,851967,Tỉnh Long An,2024-01-24,Nữ,35-44,Tự nhiên (Organic)
+CUST-01484,561215,Tỉnh Quảng Nam,2024-12-24,Nữ,18-24,Facebook Ads
+CUST-01485,321444,Tỉnh Yên Bái,2024-06-21,Nữ,18-24,Shopee Mall Search
+CUST-01486,931559,Tỉnh Bến Tre,2026-04-15,Nữ,35-44,Facebook Ads
+CUST-01487,921556,Tỉnh Kiên Giang,2026-08-10,Nam,25-34,Giới thiệu bạn bè
+CUST-01488,810800,Tỉnh Đồng Nai,2023-08-01,Nữ,25-34,Tự nhiên (Organic)
+CUST-01489,811537,Tỉnh Đồng Nai,2023-11-24,Nam,18-24,Tự nhiên (Organic)
+CUST-01490,860656,Tỉnh Tiền Giang,2024-01-30,Nam,25-34,Google Search
+CUST-01491,701168,Thành phố Hồ Chí Minh,2023-07-28,Nữ,18-24,KOL/KOC Affiliate
+CUST-01492,900604,Thành phố Cần Thơ,2025-02-23,Nữ,18-24,Tự nhiên (Organic)
+CUST-01493,621879,Tỉnh Phú Yên,2025-05-26,Khác,25-34,Giới thiệu bạn bè
+CUST-01494,701460,Thành phố Hồ Chí Minh,2025-01-23,Nam,35-44,Google Search
+CUST-01495,571167,Tỉnh Quảng Ngãi,2026-09-13,Nữ,18-24,Tự nhiên (Organic)
+CUST-01496,560903,Thành phố Huế,2023-06-15,Nam,18-24,Google Search
+CUST-01497,101040,Thành phố Hà Nội,2026-07-13,Nữ,25-34,KOL/KOC Affiliate
+CUST-01498,931559,Tỉnh Bến Tre,2024-01-29,Nữ,25-34,Tự nhiên (Organic)
+CUST-01499,100547,Thành phố Hà Nội,2025-12-06,Nữ,25-34,KOL/KOC Affiliate
+CUST-01500,241656,Tỉnh Lạng Sơn,2025-11-09,Nam,35-44,KOL/KOC Affiliate
+CUST-01501,640563,Tỉnh Đắk Nông,2025-11-18,Nữ,45-54,Facebook Ads
+CUST-01502,220283,Tỉnh Bắc Giang,2024-11-25,Nam,35-44,Giới thiệu bạn bè
+CUST-01503,551473,Thành phố Đà Nẵng,2023-08-03,Nữ,35-44,Shopee Mall Search
+CUST-01504,591416,Tỉnh Bình Định,2025-09-07,Nam,55+,Shopee Mall Search
+CUST-01505,440669,Tỉnh Thanh Hóa,2025-02-18,Nữ,25-34,Giới thiệu bạn bè
+CUST-01506,381297,Tỉnh Điện Biên,2023-02-10,Nữ,45-54,KOL/KOC Affiliate
+CUST-01507,461457,Tỉnh Nghệ An,2023-01-07,Nam,35-44,Google Search
+CUST-01508,241575,Tỉnh Lạng Sơn,2023-06-01,Nam,35-44,TikTok Ads
+CUST-01509,481905,Tỉnh Hà Tĩnh,2024-12-02,Nữ,18-24,TikTok Ads
+CUST-01510,941708,Tỉnh Trà Vinh,2025-05-24,Nữ,25-34,KOL/KOC Affiliate
+CUST-01511,600878,Tỉnh Gia Lai,2026-08-23,Nam,35-44,TikTok Ads
+CUST-01512,650460,Tỉnh Khánh Hòa,2026-09-28,Nữ,18-24,Google Search
+CUST-01513,330194,Tỉnh Lào Cai,2025-07-29,Nữ,18-24,Facebook Ads
+CUST-01514,701147,Thành phố Hồ Chí Minh,2026-01-21,Nữ,25-34,TikTok Ads
+CUST-01515,911333,Tỉnh Hậu Giang,2025-03-14,Nam,25-34,Giới thiệu bạn bè
+CUST-01516,101381,Thành phố Hà Nội,2023-02-03,Nam,45-54,TikTok Ads
+CUST-01517,630019,Tỉnh Đắk Lắk,2024-11-19,Nữ,25-34,Giới thiệu bạn bè
+CUST-01518,911402,Tỉnh Hậu Giang,2024-03-27,Nữ,18-24,Tự nhiên (Organic)
+CUST-01519,101574,Thành phố Hà Nội,2023-09-14,Nữ,18-24,Tự nhiên (Organic)
+CUST-01520,101443,Thành phố Hà Nội,2026-04-10,Nữ,25-34,Google Search
+CUST-01521,271051,Tỉnh Cao Bằng,2023-07-28,Nam,18-24,Giới thiệu bạn bè
+CUST-01522,810030,Tỉnh Đồng Nai,2023-12-09,Nam,25-34,Giới thiệu bạn bè
+CUST-01523,360979,Tỉnh Sơn La,2026-02-18,Nữ,25-34,Shopee Mall Search
+CUST-01524,651289,Tỉnh Khánh Hòa,2024-02-17,Nữ,25-34,KOL/KOC Affiliate
+CUST-01525,101138,Thành phố Hà Nội,2024-04-13,Nữ,45-54,KOL/KOC Affiliate
+CUST-01526,871149,Tỉnh Đồng Tháp,2023-03-28,Nữ,45-54,Giới thiệu bạn bè
+CUST-01527,551032,Thành phố Đà Nẵng,2025-11-16,Nữ,25-34,KOL/KOC Affiliate
+CUST-01528,961104,Tỉnh Bắc Kạn,2023-05-19,Nam,18-24,Tự nhiên (Organic)
+CUST-01529,560647,Tỉnh Quảng Nam,2026-09-28,Nữ,25-34,Tự nhiên (Organic)
+CUST-01530,441209,Tỉnh Thanh Hóa,2025-02-18,Nữ,25-34,Facebook Ads
+CUST-01531,640563,Tỉnh Đắk Nông,2026-01-21,Nữ,45-54,Google Search
+CUST-01532,810982,Tỉnh Đồng Nai,2024-02-27,Nam,25-34,Giới thiệu bạn bè
+CUST-01533,600830,Tỉnh Gia Lai,2024-11-03,Nam,35-44,TikTok Ads
+CUST-01534,701428,Thành phố Hồ Chí Minh,2025-06-03,Nữ,25-34,Google Search
+CUST-01535,101789,Thành phố Hà Nội,2024-07-28,Nữ,18-24,Facebook Ads
+CUST-01536,391266,Tỉnh Lai Châu,2025-05-16,Nam,18-24,Facebook Ads
+CUST-01537,100270,Thành phố Hà Nội,2025-02-16,Nữ,25-34,KOL/KOC Affiliate
+CUST-01538,861335,Tỉnh Tiền Giang,2025-12-07,Nam,35-44,Shopee Mall Search
+CUST-01539,100649,Thành phố Hà Nội,2026-01-18,Nữ,25-34,Google Search
+CUST-01540,310098,Tỉnh Hà Giang,2024-01-10,Nam,35-44,Facebook Ads
+CUST-01541,400384,Tỉnh Hà Nam,2023-06-03,Nữ,25-34,KOL/KOC Affiliate
+CUST-01542,851998,Tỉnh Long An,2026-10-07,Nữ,25-34,KOL/KOC Affiliate
+CUST-01543,250854,Tỉnh Thái Nguyên,2024-05-02,Nam,25-34,TikTok Ads
+CUST-01544,310403,Tỉnh Hà Giang,2023-12-10,Nam,18-24,Tự nhiên (Organic)
+CUST-01545,170266,Tỉnh Hải Dương,2026-03-15,Nữ,25-34,KOL/KOC Affiliate
+CUST-01546,251300,Tỉnh Thái Nguyên,2024-05-11,Nam,18-24,KOL/KOC Affiliate
+CUST-01547,561521,Tỉnh Quảng Nam,2025-03-24,Nữ,25-34,Giới thiệu bạn bè
+CUST-01548,700706,Thành phố Hồ Chí Minh,2026-03-26,Nữ,25-34,Giới thiệu bạn bè
+CUST-01549,960206,Tỉnh Bắc Kạn,2025-06-07,Nữ,35-44,KOL/KOC Affiliate
+CUST-01550,560709,Thành phố Huế,2024-07-30,Nam,35-44,Facebook Ads
+CUST-01551,701330,Thành phố Hồ Chí Minh,2024-08-24,Nữ,25-34,TikTok Ads
+CUST-01552,620227,Tỉnh Phú Yên,2025-12-15,Nữ,18-24,Tự nhiên (Organic)
+CUST-01553,250535,Tỉnh Thái Nguyên,2023-07-28,Nam,25-34,KOL/KOC Affiliate
+CUST-01554,100004,Thành phố Hà Nội,2023-09-28,Nữ,35-44,Tự nhiên (Organic)
+CUST-01555,480944,Tỉnh Hà Tĩnh,2026-09-15,Nữ,25-34,KOL/KOC Affiliate
+CUST-01556,900341,Thành phố Cần Thơ,2024-05-12,Nam,18-24,Google Search
+CUST-01557,480399,Tỉnh Hà Tĩnh,2023-10-04,Nam,25-34,Facebook Ads
+CUST-01558,100226,Thành phố Hà Nội,2023-08-18,Nữ,18-24,Tự nhiên (Organic)
+CUST-01559,701460,Thành phố Hồ Chí Minh,2024-06-02,Nữ,18-24,KOL/KOC Affiliate
+CUST-01560,360979,Tỉnh Sơn La,2023-03-27,Nam,35-44,KOL/KOC Affiliate
+CUST-01561,831896,Tỉnh Bình Phước,2023-01-04,Nam,18-24,KOL/KOC Affiliate
+CUST-01562,250790,Tỉnh Thái Nguyên,2026-03-03,Nam,25-34,TikTok Ads
+CUST-01563,320443,Tỉnh Yên Bái,2025-05-26,Nữ,18-24,TikTok Ads
+CUST-01564,100408,Thành phố Hà Nội,2024-12-14,Nữ,25-34,Tự nhiên (Organic)
+CUST-01565,481906,Tỉnh Hà Tĩnh,2024-11-02,Nữ,25-34,Giới thiệu bạn bè
+CUST-01566,251179,Tỉnh Thái Nguyên,2026-02-10,Nam,25-34,Giới thiệu bạn bè
+CUST-01567,440650,Tỉnh Thanh Hóa,2026-04-26,Nữ,25-34,Facebook Ads
+CUST-01568,101308,Thành phố Hà Nội,2024-08-08,Nữ,55+,Tự nhiên (Organic)
+CUST-01569,101115,Thành phố Hà Nội,2024-07-31,Nữ,18-24,KOL/KOC Affiliate
+CUST-01570,100229,Thành phố Hà Nội,2026-11-26,Nam,18-24,Google Search
+CUST-01571,181403,Thành phố Hải Phòng,2025-03-19,Nữ,25-34,Facebook Ads
+CUST-01572,100238,Thành phố Hà Nội,2024-11-22,Nữ,25-34,Giới thiệu bạn bè
+CUST-01573,510398,Tỉnh Quảng Bình,2026-07-25,Nữ,18-24,Giới thiệu bạn bè
+CUST-01574,101426,Thành phố Hà Nội,2026-09-12,Nữ,25-34,Tự nhiên (Organic)
+CUST-01575,820889,Tỉnh Bình Dương,2025-02-17,Nữ,18-24,Facebook Ads
+CUST-01576,280444,Tỉnh Vĩnh Phúc,2023-06-11,Nữ,25-34,TikTok Ads
+CUST-01577,100135,Thành phố Hà Nội,2026-04-18,Nữ,25-34,KOL/KOC Affiliate
+CUST-01578,961187,Tỉnh Bạc Liêu,2024-08-12,Nữ,25-34,Shopee Mall Search
+CUST-01579,701394,Thành phố Hồ Chí Minh,2023-12-27,Nam,25-34,Facebook Ads
+CUST-01580,220406,Tỉnh Bắc Ninh,2025-08-10,Nam,18-24,Giới thiệu bạn bè
+CUST-01581,820833,Tỉnh Bình Dương,2026-09-05,Nữ,18-24,Giới thiệu bạn bè
+CUST-01582,790688,Tỉnh Bà Rịa - Vũng Tàu,2023-10-03,Nam,25-34,TikTok Ads
+CUST-01583,331783,Tỉnh Lào Cai,2026-10-19,Nam,25-34,Giới thiệu bạn bè
+CUST-01584,181581,Thành phố Hải Phòng,2026-06-29,Nam,35-44,Giới thiệu bạn bè
+CUST-01585,100547,Thành phố Hà Nội,2025-03-06,Nam,18-24,Google Search
+CUST-01586,411027,Tỉnh Thái Bình,2026-07-10,Khác,25-34,KOL/KOC Affiliate
+CUST-01587,641847,Tỉnh Đắk Nông,2023-10-07,Nữ,45-54,TikTok Ads
+CUST-01588,870691,Tỉnh Đồng Tháp,2026-05-30,Nam,45-54,Facebook Ads
+CUST-01589,200282,Tỉnh Quảng Ninh,2024-12-20,Nam,18-24,KOL/KOC Affiliate
+CUST-01590,820596,Tỉnh Bình Dương,2023-09-19,Nữ,25-34,TikTok Ads
+CUST-01591,421213,Tỉnh Nam Định,2024-09-10,Nam,18-24,Giới thiệu bạn bè
+CUST-01592,601984,Tỉnh Gia Lai,2025-10-27,Nữ,35-44,TikTok Ads
+CUST-01593,810615,Tỉnh Đồng Nai,2023-10-16,Nam,25-34,Google Search
+CUST-01594,810117,Tỉnh Đồng Nai,2024-07-05,Nữ,18-24,Giới thiệu bạn bè
+CUST-01595,100363,Thành phố Hà Nội,2024-05-19,Nữ,18-24,KOL/KOC Affiliate
+CUST-01596,100825,Thành phố Hà Nội,2025-11-21,Nữ,18-24,Facebook Ads
+CUST-01597,100187,Thành phố Hà Nội,2024-05-01,Nữ,25-34,Shopee Mall Search
+CUST-01598,460069,Tỉnh Nghệ An,2025-08-07,Nam,25-34,Google Search
+CUST-01599,921311,Tỉnh Kiên Giang,2024-07-16,Nữ,25-34,Google Search
+CUST-01600,881648,Tỉnh An Giang,2024-03-29,Nam,25-34,Giới thiệu bạn bè
+CUST-01601,670466,Tỉnh Lâm Đồng,2025-06-24,Nữ,45-54,Shopee Mall Search
+CUST-01602,181045,Thành phố Hải Phòng,2024-08-25,Nữ,35-44,KOL/KOC Affiliate
+CUST-01603,181145,Thành phố Hải Phòng,2025-05-14,Nữ,18-24,Google Search
+CUST-01604,861335,Tỉnh Tiền Giang,2023-12-17,Nam,18-24,Facebook Ads
+CUST-01605,851958,Tỉnh Long An,2023-01-09,Nữ,55+,Giới thiệu bạn bè
+CUST-01606,661770,Tỉnh Ninh Thuận,2025-03-11,Nữ,45-54,TikTok Ads
+CUST-01607,700631,Thành phố Hồ Chí Minh,2024-05-17,Nam,35-44,KOL/KOC Affiliate
+CUST-01608,101951,Thành phố Hà Nội,2024-11-12,Nam,45-54,Shopee Mall Search
+CUST-01609,460069,Tỉnh Nghệ An,2023-10-14,Nữ,35-44,Tự nhiên (Organic)
+CUST-01610,161923,Tỉnh Hưng Yên,2024-07-30,Nữ,18-24,Shopee Mall Search
+CUST-01611,440285,Tỉnh Thanh Hóa,2026-04-17,Nam,45-54,Tự nhiên (Organic)
+CUST-01612,620227,Tỉnh Phú Yên,2024-11-10,Nam,25-34,Facebook Ads
+CUST-01613,100238,Thành phố Hà Nội,2025-06-07,Nam,25-34,TikTok Ads
+CUST-01614,600244,Tỉnh Gia Lai,2025-03-15,Nữ,25-34,KOL/KOC Affiliate
+CUST-01615,380926,Tỉnh Điện Biên,2025-09-30,Nữ,25-34,KOL/KOC Affiliate
+CUST-01616,161280,Tỉnh Hưng Yên,2024-03-10,Nữ,25-34,Shopee Mall Search
+CUST-01617,561489,Thành phố Huế,2023-11-04,Nam,55+,TikTok Ads
+CUST-01618,910031,Tỉnh Hậu Giang,2024-10-16,Nữ,18-24,TikTok Ads
+CUST-01619,180592,Thành phố Hải Phòng,2026-01-17,Nữ,45-54,Google Search
+CUST-01620,920264,Tỉnh Kiên Giang,2026-11-16,Nữ,25-34,Tự nhiên (Organic)
+CUST-01621,100291,Thành phố Hà Nội,2024-10-27,Nữ,18-24,TikTok Ads
+CUST-01622,671492,Tỉnh Lâm Đồng,2025-10-30,Nữ,35-44,Giới thiệu bạn bè
+CUST-01623,441281,Tỉnh Thanh Hóa,2024-10-10,Nam,45-54,Google Search
+CUST-01624,880419,Tỉnh An Giang,2025-11-20,Nữ,25-34,Shopee Mall Search
+CUST-01625,880602,Tỉnh An Giang,2024-10-22,Nữ,45-54,Facebook Ads
+CUST-01626,701849,Thành phố Hồ Chí Minh,2023-12-28,Nữ,35-44,Google Search
+CUST-01627,301150,Tỉnh Tuyên Quang,2024-06-04,Nam,18-24,TikTok Ads
+CUST-01628,600477,Tỉnh Gia Lai,2023-02-14,Nam,25-34,Shopee Mall Search
+CUST-01629,351867,Tỉnh Hoà Bình,2026-08-26,Nữ,18-24,Google Search
+CUST-01630,170397,Tỉnh Hải Dương,2024-04-16,Nữ,25-34,Tự nhiên (Organic)
+CUST-01631,100582,Thành phố Hà Nội,2024-01-28,Nữ,45-54,KOL/KOC Affiliate
+CUST-01632,101385,Thành phố Hà Nội,2024-08-28,Nam,18-24,Tự nhiên (Organic)
+CUST-01633,831024,Tỉnh Bình Phước,2026-02-19,Nữ,25-34,Facebook Ads
+CUST-01634,700138,Thành phố Hồ Chí Minh,2024-03-05,Nữ,25-34,Google Search
+CUST-01635,421613,Tỉnh Nam Định,2023-10-30,Nam,18-24,Facebook Ads
+CUST-01636,950456,Tỉnh Sóc Trăng,2026-10-24,Nữ,18-24,Shopee Mall Search
+CUST-01637,971383,Tỉnh Cà Mau,2024-07-13,Nữ,35-44,Facebook Ads
+CUST-01638,170668,Tỉnh Hải Dương,2023-06-21,Nam,18-24,Google Search
+CUST-01639,401502,Tỉnh Hà Nam,2024-03-04,Nữ,25-34,KOL/KOC Affiliate
+CUST-01640,651796,Tỉnh Khánh Hòa,2025-01-02,Nam,25-34,Tự nhiên (Organic)
+CUST-01641,431545,Tỉnh Ninh Bình,2023-02-28,Nam,25-34,KOL/KOC Affiliate
+CUST-01642,331842,Tỉnh Lào Cai,2026-03-28,Nữ,35-44,Shopee Mall Search
+CUST-01643,181079,Thành phố Hải Phòng,2023-09-02,Khác,18-24,Tự nhiên (Organic)
+CUST-01644,390130,Tỉnh Lai Châu,2026-03-31,Nữ,35-44,Giới thiệu bạn bè
+CUST-01645,481072,Tỉnh Hà Tĩnh,2026-05-15,Nam,25-34,KOL/KOC Affiliate
+CUST-01646,600922,Tỉnh Gia Lai,2024-09-04,Nam,25-34,TikTok Ads
+CUST-01647,561437,Tỉnh Quảng Nam,2025-06-06,Nữ,25-34,Giới thiệu bạn bè
+CUST-01648,630497,Tỉnh Đắk Lắk,2024-06-11,Nam,18-24,Google Search
+CUST-01649,331395,Tỉnh Lào Cai,2024-08-02,Nam,25-34,Shopee Mall Search
+CUST-01650,520883,Tỉnh Quảng Trị,2026-07-04,Nữ,25-34,TikTok Ads
+CUST-01651,101340,Thành phố Hà Nội,2024-12-16,Nữ,25-34,TikTok Ads
+CUST-01652,560839,Tỉnh Quảng Nam,2023-08-01,Nữ,18-24,TikTok Ads
+CUST-01653,920764,Tỉnh Kiên Giang,2025-06-18,Nam,18-24,KOL/KOC Affiliate
+CUST-01654,100428,Thành phố Hà Nội,2024-10-14,Nữ,35-44,Facebook Ads
+CUST-01655,851657,Tỉnh Long An,2023-04-17,Nữ,35-44,Google Search
+CUST-01656,560137,Thành phố Huế,2025-01-30,Nam,25-34,Facebook Ads
+CUST-01657,310472,Tỉnh Hà Giang,2026-08-07,Nữ,18-24,Tự nhiên (Organic)
+CUST-01658,880853,Tỉnh An Giang,2025-01-25,Nữ,25-34,KOL/KOC Affiliate
+CUST-01659,440311,Tỉnh Thanh Hóa,2023-11-24,Nữ,35-44,TikTok Ads
+CUST-01660,361833,Tỉnh Sơn La,2024-02-21,Nam,25-34,Shopee Mall Search
+CUST-01661,170690,Tỉnh Hải Dương,2023-04-30,Nam,35-44,KOL/KOC Affiliate
+CUST-01662,100484,Thành phố Hà Nội,2026-03-12,Nữ,25-34,Giới thiệu bạn bè
+CUST-01663,850507,Tỉnh Long An,2026-07-29,Nam,18-24,TikTok Ads
+CUST-01664,560383,Thành phố Huế,2023-10-06,Nam,35-44,Facebook Ads
+CUST-01665,401326,Tỉnh Hà Nam,2026-07-28,Nam,25-34,KOL/KOC Affiliate
+CUST-01666,270962,Tỉnh Cao Bằng,2025-05-12,Nữ,18-24,TikTok Ads
+CUST-01667,900462,Thành phố Cần Thơ,2023-04-13,Nam,18-24,Google Search
+CUST-01668,811746,Tỉnh Đồng Nai,2024-11-20,Nữ,25-34,Tự nhiên (Organic)
+CUST-01669,661312,Tỉnh Ninh Thuận,2025-02-07,Nữ,25-34,Facebook Ads
+CUST-01670,300805,Tỉnh Tuyên Quang,2024-11-15,Nam,25-34,KOL/KOC Affiliate
+CUST-01671,901026,Thành phố Cần Thơ,2026-04-29,Nữ,18-24,Google Search
+CUST-01672,661312,Tỉnh Ninh Thuận,2024-07-27,Nam,18-24,Giới thiệu bạn bè
+CUST-01673,860304,Tỉnh Tiền Giang,2023-09-07,Nam,45-54,TikTok Ads
+CUST-01674,101616,Thành phố Hà Nội,2023-08-02,Nam,25-34,Giới thiệu bạn bè
+CUST-01675,180516,Thành phố Hải Phòng,2024-12-04,Nữ,45-54,Google Search
+CUST-01676,310059,Tỉnh Hà Giang,2023-09-21,Nam,18-24,TikTok Ads
+CUST-01677,831043,Tỉnh Bình Phước,2025-06-17,Nam,35-44,KOL/KOC Affiliate
+CUST-01678,891752,Tỉnh Vĩnh Long,2026-08-16,Nam,35-44,Giới thiệu bạn bè
+CUST-01679,461466,Tỉnh Nghệ An,2023-12-29,Khác,25-34,TikTok Ads
+CUST-01680,790616,Tỉnh Bà Rịa - Vũng Tàu,2024-08-19,Nữ,25-34,TikTok Ads
+CUST-01681,100796,Thành phố Hà Nội,2025-04-28,Nữ,18-24,TikTok Ads
+CUST-01682,431191,Tỉnh Ninh Bình,2026-08-19,Nam,25-34,Facebook Ads
+CUST-01683,820465,Tỉnh Bình Dương,2026-10-06,Nữ,25-34,Shopee Mall Search
+CUST-01684,791640,Tỉnh Bà Rịa - Vũng Tàu,2026-08-03,Nam,35-44,Facebook Ads
+CUST-01685,920590,Tỉnh Kiên Giang,2024-08-12,Nữ,18-24,TikTok Ads
+CUST-01686,850433,Tỉnh Long An,2026-10-13,Nữ,25-34,Shopee Mall Search
+CUST-01687,900190,Thành phố Cần Thơ,2023-06-13,Nam,25-34,KOL/KOC Affiliate
+CUST-01688,821386,Tỉnh Bình Dương,2026-01-01,Nữ,18-24,Facebook Ads
+CUST-01689,350050,Tỉnh Hoà Bình,2023-01-16,Nữ,35-44,Shopee Mall Search
+CUST-01690,221610,Tỉnh Bắc Giang,2026-03-29,Nữ,25-34,TikTok Ads
+CUST-01691,351946,Tỉnh Hoà Bình,2023-12-09,Nam,45-54,Giới thiệu bạn bè
+CUST-01692,830222,Tỉnh Bình Phước,2025-12-11,Nữ,25-34,KOL/KOC Affiliate
+CUST-01693,270192,Tỉnh Cao Bằng,2026-11-16,Nữ,25-34,Tự nhiên (Organic)
+CUST-01694,701869,Thành phố Hồ Chí Minh,2026-09-03,Nam,25-34,Facebook Ads
+CUST-01695,460249,Tỉnh Nghệ An,2024-12-25,Nam,25-34,Shopee Mall Search
+CUST-01696,870815,Tỉnh Đồng Tháp,2026-07-11,Nữ,35-44,Giới thiệu bạn bè
+CUST-01697,201741,Tỉnh Quảng Ninh,2026-08-01,Nữ,25-34,Google Search
+CUST-01698,550277,Thành phố Đà Nẵng,2023-03-14,Nam,25-34,Giới thiệu bạn bè
+CUST-01699,651327,Tỉnh Khánh Hòa,2024-01-11,Nam,45-54,KOL/KOC Affiliate
+CUST-01700,100765,Thành phố Hà Nội,2026-06-21,Nam,55+,Shopee Mall Search
+CUST-01701,950872,Tỉnh Sóc Trăng,2026-06-04,Nữ,55+,Google Search
+CUST-01702,961862,Tỉnh Bạc Liêu,2025-02-23,Nam,35-44,KOL/KOC Affiliate
+CUST-01703,811298,Tỉnh Đồng Nai,2025-07-14,Nữ,18-24,Giới thiệu bạn bè
+CUST-01704,700638,Thành phố Hồ Chí Minh,2024-01-31,Nam,35-44,Tự nhiên (Organic)
+CUST-01705,701869,Thành phố Hồ Chí Minh,2023-01-04,Nữ,25-34,TikTok Ads
+CUST-01706,671161,Tỉnh Lâm Đồng,2024-02-10,Nữ,18-24,Facebook Ads
+CUST-01707,320198,Tỉnh Yên Bái,2025-06-30,Nam,35-44,Shopee Mall Search
+CUST-01708,160785,Tỉnh Hưng Yên,2024-03-25,Nữ,35-44,KOL/KOC Affiliate
+CUST-01709,240487,Tỉnh Lạng Sơn,2026-11-13,Nữ,35-44,KOL/KOC Affiliate
+CUST-01710,921284,Tỉnh Kiên Giang,2025-12-25,Nam,25-34,Facebook Ads
+CUST-01711,101720,Thành phố Hà Nội,2023-05-25,Nữ,35-44,Facebook Ads
+CUST-01712,620078,Tỉnh Phú Yên,2026-05-18,Nữ,18-24,Giới thiệu bạn bè
+CUST-01713,601561,Tỉnh Gia Lai,2023-04-06,Nam,45-54,Shopee Mall Search
+CUST-01714,481832,Tỉnh Hà Tĩnh,2024-07-25,Nam,25-34,Facebook Ads
+CUST-01715,961988,Tỉnh Bạc Liêu,2026-06-25,Nam,18-24,Tự nhiên (Organic)
+CUST-01716,101322,Thành phố Hà Nội,2025-08-26,Nam,45-54,KOL/KOC Affiliate
+CUST-01717,100627,Thành phố Hà Nội,2025-04-23,Nữ,25-34,TikTok Ads
+CUST-01718,700290,Thành phố Hồ Chí Minh,2025-08-09,Nữ,55+,Google Search
+CUST-01719,481889,Tỉnh Hà Tĩnh,2023-11-24,Nam,25-34,Giới thiệu bạn bè
+CUST-01720,100825,Thành phố Hà Nội,2023-01-01,Nữ,25-34,Shopee Mall Search
+CUST-01721,900687,Thành phố Cần Thơ,2026-05-27,Nữ,18-24,KOL/KOC Affiliate
+CUST-01722,241467,Tỉnh Lạng Sơn,2026-08-17,Nữ,18-24,Google Search
+CUST-01723,901430,Thành phố Cần Thơ,2026-07-08,Nữ,18-24,Tự nhiên (Organic)
+CUST-01724,971618,Tỉnh Cà Mau,2025-02-03,Nam,25-34,KOL/KOC Affiliate
+CUST-01725,101765,Thành phố Hà Nội,2026-08-20,Nữ,55+,KOL/KOC Affiliate
+CUST-01726,181754,Thành phố Hải Phòng,2023-01-28,Nữ,18-24,Facebook Ads
+CUST-01727,900341,Thành phố Cần Thơ,2023-04-24,Nữ,35-44,Giới thiệu bạn bè
+CUST-01728,900339,Thành phố Cần Thơ,2026-03-18,Nam,18-24,Tự nhiên (Organic)
+CUST-01729,670411,Tỉnh Lâm Đồng,2026-05-22,Nữ,35-44,KOL/KOC Affiliate
+CUST-01730,271254,Tỉnh Cao Bằng,2025-11-04,Nữ,25-34,Giới thiệu bạn bè
+CUST-01731,671161,Tỉnh Lâm Đồng,2026-08-16,Nữ,25-34,KOL/KOC Affiliate
+CUST-01732,181714,Thành phố Hải Phòng,2026-10-01,Nữ,25-34,Google Search
+CUST-01733,551687,Thành phố Đà Nẵng,2024-10-08,Nam,25-34,Tự nhiên (Organic)
+CUST-01734,401626,Tỉnh Hà Nam,2024-11-25,Nữ,55+,Giới thiệu bạn bè
+CUST-01735,830157,Tỉnh Bình Phước,2026-06-29,Nam,45-54,KOL/KOC Affiliate
+CUST-01736,851391,Tỉnh Long An,2025-09-08,Nam,18-24,Shopee Mall Search
+CUST-01737,961701,Tỉnh Bạc Liêu,2023-11-19,Nam,25-34,Giới thiệu bạn bè
+CUST-01738,811964,Tỉnh Đồng Nai,2024-06-14,Nam,25-34,Google Search
+CUST-01739,440686,Tỉnh Thanh Hóa,2024-05-06,Nữ,25-34,Google Search
+CUST-01740,411553,Tỉnh Thái Bình,2023-06-30,Nữ,25-34,Facebook Ads
+CUST-01741,970812,Tỉnh Cà Mau,2026-01-22,Nữ,25-34,Tự nhiên (Organic)
+CUST-01742,560321,Thành phố Huế,2025-07-18,Nữ,25-34,KOL/KOC Affiliate
+CUST-01743,410679,Tỉnh Thái Bình,2023-10-25,Nam,18-24,KOL/KOC Affiliate
+CUST-01744,920502,Tỉnh Kiên Giang,2024-10-01,Nam,35-44,Google Search
+CUST-01745,561822,Tỉnh Quảng Nam,2025-11-01,Nam,25-34,Tự nhiên (Organic)
+CUST-01746,390351,Tỉnh Lai Châu,2024-05-13,Nữ,18-24,Google Search
+CUST-01747,700261,Thành phố Hồ Chí Minh,2024-02-01,Nữ,25-34,Tự nhiên (Organic)
+CUST-01748,701159,Thành phố Hồ Chí Minh,2025-09-30,Nam,25-34,TikTok Ads
+CUST-01749,551148,Thành phố Đà Nẵng,2024-12-27,Nữ,25-34,KOL/KOC Affiliate
+CUST-01750,701122,Thành phố Hồ Chí Minh,2024-12-29,Nữ,18-24,Giới thiệu bạn bè
+CUST-01751,950296,Tỉnh Sóc Trăng,2026-10-31,Nữ,25-34,Facebook Ads
+CUST-01752,100997,Thành phố Hà Nội,2023-01-12,Nữ,25-34,KOL/KOC Affiliate
+CUST-01753,171857,Tỉnh Hải Dương,2026-10-12,Nữ,25-34,Facebook Ads
+CUST-01754,790179,Tỉnh Bà Rịa - Vũng Tàu,2026-11-15,Nữ,25-34,Shopee Mall Search
+CUST-01755,821595,Tỉnh Bình Dương,2025-06-25,Nữ,45-54,Shopee Mall Search
+CUST-01756,930251,Tỉnh Bến Tre,2023-04-29,Nam,18-24,Shopee Mall Search
+CUST-01757,900467,Thành phố Cần Thơ,2026-02-26,Nam,35-44,Shopee Mall Search
+CUST-01758,651796,Tỉnh Khánh Hòa,2026-05-23,Nam,18-24,KOL/KOC Affiliate
+CUST-01759,220595,Tỉnh Bắc Ninh,2023-03-16,Nữ,25-34,Giới thiệu bạn bè
+CUST-01760,101044,Thành phố Hà Nội,2024-03-08,Nam,35-44,Google Search
+CUST-01761,960763,Tỉnh Bắc Kạn,2026-10-20,Nữ,35-44,TikTok Ads
+CUST-01762,901228,Thành phố Cần Thơ,2025-11-25,Khác,35-44,Shopee Mall Search
+CUST-01763,100810,Thành phố Hà Nội,2024-02-10,Nữ,45-54,Tự nhiên (Organic)
+CUST-01764,270887,Tỉnh Cao Bằng,2025-10-20,Nam,35-44,Facebook Ads
+CUST-01765,951634,Tỉnh Sóc Trăng,2025-11-17,Nam,45-54,Giới thiệu bạn bè
+CUST-01766,971108,Tỉnh Cà Mau,2026-07-30,Nữ,18-24,TikTok Ads
+CUST-01767,971129,Tỉnh Cà Mau,2023-02-25,Nữ,35-44,TikTok Ads
+CUST-01768,701611,Thành phố Hồ Chí Minh,2026-04-26,Nữ,25-34,Tự nhiên (Organic)
+CUST-01769,520855,Tỉnh Quảng Trị,2024-12-24,Nam,25-34,Google Search
+CUST-01770,701647,Thành phố Hồ Chí Minh,2023-07-19,Nữ,25-34,TikTok Ads
+CUST-01771,901438,Thành phố Cần Thơ,2025-02-08,Nam,45-54,Tự nhiên (Organic)
+CUST-01772,101767,Thành phố Hà Nội,2023-05-24,Nữ,25-34,Google Search
+CUST-01773,900915,Thành phố Cần Thơ,2024-02-28,Nữ,18-24,Google Search
+CUST-01774,701117,Thành phố Hồ Chí Minh,2023-04-05,Nam,18-24,Google Search
+CUST-01775,700256,Thành phố Hồ Chí Minh,2026-03-23,Nữ,25-34,Tự nhiên (Organic)
+CUST-01776,830222,Tỉnh Bình Phước,2023-05-24,Nữ,25-34,TikTok Ads
+CUST-01777,810214,Tỉnh Đồng Nai,2026-04-08,Nam,18-24,Facebook Ads
+CUST-01778,391266,Tỉnh Lai Châu,2023-02-14,Nữ,35-44,KOL/KOC Affiliate
+CUST-01779,870651,Tỉnh Đồng Tháp,2023-10-20,Nữ,35-44,TikTok Ads
+CUST-01780,800577,Tỉnh Bình Thuận,2026-06-04,Nam,18-24,Google Search
+CUST-01781,101205,Thành phố Hà Nội,2024-06-28,Nữ,25-34,Giới thiệu bạn bè
+CUST-01782,100796,Thành phố Hà Nội,2026-01-19,Nữ,35-44,TikTok Ads
+CUST-01783,100269,Thành phố Hà Nội,2024-10-23,Nam,18-24,Giới thiệu bạn bè
+CUST-01784,951114,Tỉnh Sóc Trăng,2024-05-30,Nữ,25-34,Giới thiệu bạn bè
+CUST-01785,101100,Thành phố Hà Nội,2023-04-24,Nữ,35-44,KOL/KOC Affiliate
+CUST-01786,850279,Tỉnh Long An,2025-12-06,Nam,25-34,Google Search
+CUST-01787,850539,Tỉnh Long An,2025-07-19,Nam,25-34,Tự nhiên (Organic)
+CUST-01788,220474,Tỉnh Bắc Ninh,2023-02-10,Nữ,18-24,Facebook Ads
+CUST-01789,901390,Thành phố Cần Thơ,2024-11-01,Nữ,18-24,Tự nhiên (Organic)
+CUST-01790,160498,Tỉnh Hưng Yên,2026-01-25,Nam,25-34,KOL/KOC Affiliate
+CUST-01791,510056,Tỉnh Quảng Bình,2026-08-16,Nữ,18-24,KOL/KOC Affiliate
+CUST-01792,640533,Tỉnh Đắk Nông,2023-09-20,Nữ,18-24,Tự nhiên (Organic)
+CUST-01793,870938,Tỉnh Đồng Tháp,2026-05-26,Nữ,25-34,Facebook Ads
+CUST-01794,701538,Thành phố Hồ Chí Minh,2025-01-26,Nữ,35-44,Google Search
+CUST-01795,700104,Thành phố Hồ Chí Minh,2025-09-15,Nam,25-34,Google Search
+CUST-01796,251762,Tỉnh Thái Nguyên,2024-10-19,Nữ,25-34,Giới thiệu bạn bè
+CUST-01797,890661,Tỉnh Vĩnh Long,2024-06-22,Nữ,18-24,Facebook Ads
+CUST-01798,180685,Thành phố Hải Phòng,2025-08-29,Nữ,55+,Facebook Ads
+CUST-01799,910031,Tỉnh Hậu Giang,2023-07-25,Nữ,18-24,Shopee Mall Search
+CUST-01800,360552,Tỉnh Sơn La,2024-02-20,Nữ,25-34,Giới thiệu bạn bè
+CUST-01801,870938,Tỉnh Đồng Tháp,2023-09-10,Nữ,18-24,Shopee Mall Search
+CUST-01802,311252,Tỉnh Hà Giang,2024-04-18,Nam,25-34,Giới thiệu bạn bè
+CUST-01803,101534,Thành phố Hà Nội,2026-01-15,Nữ,25-34,Shopee Mall Search
+CUST-01804,181045,Thành phố Hải Phòng,2026-03-23,Nữ,35-44,Shopee Mall Search
+CUST-01805,700200,Thành phố Hồ Chí Minh,2024-11-24,Nữ,45-54,TikTok Ads
+CUST-01806,480782,Tỉnh Hà Tĩnh,2024-04-30,Nam,45-54,Shopee Mall Search
+CUST-01807,901470,Thành phố Cần Thơ,2024-01-18,Nữ,35-44,TikTok Ads
+CUST-01808,801279,Tỉnh Bình Thuận,2023-10-07,Nam,18-24,Facebook Ads
+CUST-01809,701168,Thành phố Hồ Chí Minh,2023-10-21,Nữ,35-44,Giới thiệu bạn bè
+CUST-01810,821016,Tỉnh Bình Dương,2025-11-22,Nam,18-24,Tự nhiên (Organic)
+CUST-01811,511009,Tỉnh Quảng Bình,2024-08-16,Nữ,18-24,Facebook Ads
+CUST-01812,291986,Tỉnh Phú Thọ,2024-04-06,Nam,18-24,KOL/KOC Affiliate
+CUST-01813,171198,Tỉnh Hải Dương,2023-03-02,Nam,18-24,Facebook Ads
+CUST-01814,931194,Tỉnh Bến Tre,2026-10-19,Nữ,18-24,TikTok Ads
+CUST-01815,660671,Tỉnh Ninh Thuận,2026-06-18,Nam,35-44,KOL/KOC Affiliate
+CUST-01816,960980,Tỉnh Bạc Liêu,2024-09-13,Nữ,25-34,Giới thiệu bạn bè
+CUST-01817,821420,Tỉnh Bình Dương,2024-08-03,Nữ,18-24,TikTok Ads
+CUST-01818,181716,Thành phố Hải Phòng,2024-04-20,Nữ,35-44,TikTok Ads
+CUST-01819,931559,Tỉnh Bến Tre,2024-05-13,Nam,18-24,KOL/KOC Affiliate
+CUST-01820,181324,Thành phố Hải Phòng,2024-11-09,Nữ,25-34,Tự nhiên (Organic)
+CUST-01821,921556,Tỉnh Kiên Giang,2026-03-01,Nữ,25-34,TikTok Ads
+CUST-01822,590065,Tỉnh Bình Định,2025-11-30,Nữ,25-34,Shopee Mall Search
+CUST-01823,380538,Tỉnh Điện Biên,2025-11-14,Nữ,25-34,Shopee Mall Search
+CUST-01824,560486,Thành phố Huế,2025-11-16,Nữ,25-34,TikTok Ads
+CUST-01825,841307,Tỉnh Tây Ninh,2024-08-03,Nam,25-34,KOL/KOC Affiliate
+CUST-01826,811506,Tỉnh Đồng Nai,2024-10-04,Nữ,18-24,Shopee Mall Search
+CUST-01827,950296,Tỉnh Sóc Trăng,2023-01-29,Nữ,18-24,Facebook Ads
+CUST-01828,960385,Tỉnh Bạc Liêu,2023-06-20,Nam,25-34,Giới thiệu bạn bè
+CUST-01829,630990,Tỉnh Đắk Lắk,2023-03-05,Nam,18-24,Facebook Ads
+CUST-01830,561936,Thành phố Huế,2024-06-23,Khác,25-34,Shopee Mall Search
+CUST-01831,950005,Tỉnh Sóc Trăng,2023-02-18,Nữ,25-34,Facebook Ads
+CUST-01832,871758,Tỉnh Đồng Tháp,2023-11-17,Nam,25-34,Giới thiệu bạn bè
+CUST-01833,900387,Thành phố Cần Thơ,2023-01-31,Nữ,25-34,KOL/KOC Affiliate
+CUST-01834,380537,Tỉnh Điện Biên,2024-10-13,Nam,45-54,KOL/KOC Affiliate
+CUST-01835,901263,Thành phố Cần Thơ,2023-07-18,Nữ,25-34,TikTok Ads
+CUST-01836,461457,Tỉnh Nghệ An,2025-05-19,Nam,18-24,KOL/KOC Affiliate
+CUST-01837,561748,Thành phố Huế,2026-09-21,Nữ,35-44,Google Search
+CUST-01838,410010,Tỉnh Thái Bình,2026-04-03,Nữ,18-24,TikTok Ads
+CUST-01839,310098,Tỉnh Hà Giang,2023-11-04,Nam,25-34,Tự nhiên (Organic)
+CUST-01840,700956,Thành phố Hồ Chí Minh,2026-04-10,Nữ,25-34,Shopee Mall Search
+CUST-01841,701117,Thành phố Hồ Chí Minh,2026-07-14,Nữ,35-44,Shopee Mall Search
+CUST-01842,400521,Tỉnh Hà Nam,2024-08-29,Nữ,18-24,Giới thiệu bạn bè
+CUST-01843,801273,Tỉnh Bình Thuận,2023-10-25,Nam,25-34,Tự nhiên (Organic)
+CUST-01844,820530,Tỉnh Bình Dương,2024-10-10,Nữ,25-34,KOL/KOC Affiliate
+CUST-01845,641864,Tỉnh Đắk Nông,2026-02-22,Nam,55+,TikTok Ads
+CUST-01846,520354,Tỉnh Quảng Trị,2023-01-24,Nữ,25-34,Facebook Ads
+CUST-01847,431310,Tỉnh Ninh Bình,2024-01-16,Nam,35-44,Facebook Ads
+CUST-01848,901060,Thành phố Cần Thơ,2023-05-27,Nam,18-24,Shopee Mall Search
+CUST-01849,960206,Tỉnh Bắc Kạn,2025-09-10,Nữ,25-34,Facebook Ads
+CUST-01850,441209,Tỉnh Thanh Hóa,2023-05-20,Nam,45-54,Shopee Mall Search
+CUST-01851,100293,Thành phố Hà Nội,2025-01-12,Nữ,25-34,TikTok Ads
+CUST-01852,181079,Thành phố Hải Phòng,2025-04-08,Nữ,25-34,Tự nhiên (Organic)
+CUST-01853,421271,Tỉnh Nam Định,2026-05-11,Nam,18-24,Giới thiệu bạn bè
+CUST-01854,560144,Thành phố Huế,2026-07-29,Nữ,18-24,TikTok Ads
+CUST-01855,700431,Thành phố Hồ Chí Minh,2026-11-25,Nữ,18-24,Giới thiệu bạn bè
+CUST-01856,480591,Tỉnh Hà Tĩnh,2025-03-14,Nam,18-24,Facebook Ads
+CUST-01857,241856,Tỉnh Lạng Sơn,2024-12-01,Nữ,25-34,Facebook Ads
+CUST-01858,810442,Tỉnh Đồng Nai,2024-05-06,Nữ,45-54,Shopee Mall Search
+CUST-01859,651841,Tỉnh Khánh Hòa,2025-06-26,Nam,45-54,Giới thiệu bạn bè
+CUST-01860,821067,Tỉnh Bình Dương,2026-08-22,Nam,25-34,Google Search
+CUST-01861,281897,Tỉnh Vĩnh Phúc,2026-03-30,Nữ,18-24,KOL/KOC Affiliate
+CUST-01862,701662,Thành phố Hồ Chí Minh,2024-07-05,Nữ,25-34,Google Search
+CUST-01863,630585,Tỉnh Đắk Lắk,2026-01-21,Nữ,18-24,Shopee Mall Search
+CUST-01864,891119,Tỉnh Vĩnh Long,2023-05-05,Nam,25-34,Giới thiệu bạn bè
+CUST-01865,381433,Tỉnh Điện Biên,2024-09-23,Nam,35-44,Facebook Ads
+CUST-01866,220156,Tỉnh Bắc Ninh,2024-12-31,Nam,18-24,Giới thiệu bạn bè
+CUST-01867,401326,Tỉnh Hà Nam,2026-08-29,Nữ,25-34,Facebook Ads
+CUST-01868,590919,Tỉnh Bình Định,2023-06-13,Nam,25-34,Google Search
+CUST-01869,440071,Tỉnh Thanh Hóa,2024-10-05,Nam,35-44,TikTok Ads
+CUST-01870,931734,Tỉnh Bến Tre,2024-05-14,Nam,18-24,Giới thiệu bạn bè
+CUST-01871,820531,Tỉnh Bình Dương,2025-03-15,Nữ,18-24,Google Search
+CUST-01872,561748,Thành phố Huế,2026-07-03,Nữ,45-54,KOL/KOC Affiliate
+CUST-01873,870413,Tỉnh Đồng Tháp,2024-04-14,Nam,18-24,KOL/KOC Affiliate
+CUST-01874,851083,Tỉnh Long An,2025-07-05,Nam,25-34,Shopee Mall Search
+CUST-01875,310741,Tỉnh Hà Giang,2024-06-01,Nam,25-34,TikTok Ads
+CUST-01876,851785,Tỉnh Long An,2023-06-18,Nam,25-34,Tự nhiên (Organic)
+CUST-01877,481906,Tỉnh Hà Tĩnh,2025-12-10,Nữ,25-34,Giới thiệu bạn bè
+CUST-01878,701540,Thành phố Hồ Chí Minh,2026-10-03,Nữ,25-34,TikTok Ads
+CUST-01879,881691,Tỉnh An Giang,2026-11-11,Nữ,25-34,Giới thiệu bạn bè
+CUST-01880,811537,Tỉnh Đồng Nai,2025-12-21,Nam,45-54,Google Search
+CUST-01881,360586,Tỉnh Sơn La,2025-07-23,Nữ,25-34,KOL/KOC Affiliate
+CUST-01882,101840,Thành phố Hà Nội,2023-05-09,Nam,18-24,Facebook Ads
+CUST-01883,901060,Thành phố Cần Thơ,2025-02-18,Nữ,18-24,Shopee Mall Search
+CUST-01884,440686,Tỉnh Thanh Hóa,2024-02-23,Nam,18-24,TikTok Ads
+CUST-01885,400384,Tỉnh Hà Nam,2026-10-12,Nam,18-24,Google Search
+CUST-01886,951419,Tỉnh Sóc Trăng,2026-05-25,Nữ,18-24,Facebook Ads
+CUST-01887,100554,Thành phố Hà Nội,2024-03-13,Nam,25-34,TikTok Ads
+CUST-01888,921305,Tỉnh Kiên Giang,2023-12-07,Nam,25-34,Giới thiệu bạn bè
+CUST-01889,390130,Tỉnh Lai Châu,2025-11-27,Nữ,35-44,TikTok Ads
+CUST-01890,551269,Thành phố Đà Nẵng,2025-07-05,Nữ,35-44,KOL/KOC Affiliate
+CUST-01891,901285,Thành phố Cần Thơ,2024-04-07,Nam,25-34,Facebook Ads
+CUST-01892,221049,Tỉnh Bắc Giang,2024-04-25,Nữ,25-34,TikTok Ads
+CUST-01893,101313,Thành phố Hà Nội,2026-04-28,Nam,25-34,Shopee Mall Search
+CUST-01894,821987,Tỉnh Bình Dương,2023-11-21,Nữ,35-44,Google Search
+CUST-01895,461677,Tỉnh Nghệ An,2024-08-10,Nam,25-34,Facebook Ads
+CUST-01896,660879,Tỉnh Ninh Thuận,2023-01-10,Nam,25-34,Tự nhiên (Organic)
+CUST-01897,901743,Thành phố Cần Thơ,2025-06-15,Nữ,35-44,KOL/KOC Affiliate
+CUST-01898,701908,Thành phố Hồ Chí Minh,2024-11-27,Nam,25-34,Shopee Mall Search
+CUST-01899,920320,Tỉnh Kiên Giang,2024-08-17,Nam,25-34,KOL/KOC Affiliate
+CUST-01900,100717,Thành phố Hà Nội,2024-12-30,Nam,18-24,KOL/KOC Affiliate
+CUST-01901,951486,Tỉnh Sóc Trăng,2026-07-24,Nữ,18-24,Shopee Mall Search
+CUST-01902,441029,Tỉnh Thanh Hóa,2026-01-07,Nữ,55+,Facebook Ads
+CUST-01903,100269,Thành phố Hà Nội,2024-08-23,Nữ,18-24,KOL/KOC Affiliate
+CUST-01904,220945,Tỉnh Bắc Giang,2023-03-01,Nữ,18-24,Shopee Mall Search
+CUST-01905,460747,Tỉnh Nghệ An,2024-04-12,Nữ,25-34,Giới thiệu bạn bè
+CUST-01906,971477,Tỉnh Cà Mau,2023-11-29,Nữ,18-24,TikTok Ads
+CUST-01907,811031,Tỉnh Đồng Nai,2023-09-18,Nữ,18-24,KOL/KOC Affiliate
+CUST-01908,850279,Tỉnh Long An,2024-06-05,Nam,18-24,Facebook Ads
+CUST-01909,310098,Tỉnh Hà Giang,2023-08-29,Nam,25-34,Google Search
+CUST-01910,860574,Tỉnh Tiền Giang,2023-03-09,Nam,25-34,TikTok Ads
+CUST-01911,410313,Tỉnh Thái Bình,2026-10-28,Nam,25-34,Shopee Mall Search
+CUST-01912,891752,Tỉnh Vĩnh Long,2025-09-07,Nữ,35-44,Facebook Ads
+CUST-01913,850542,Tỉnh Long An,2025-02-28,Nữ,18-24,Shopee Mall Search
+CUST-01914,551268,Thành phố Đà Nẵng,2025-04-18,Nữ,35-44,Facebook Ads
+CUST-01915,810255,Tỉnh Đồng Nai,2023-09-25,Nam,18-24,Giới thiệu bạn bè
+CUST-01916,520883,Tỉnh Quảng Trị,2025-04-19,Nữ,25-34,Google Search
+CUST-01917,561868,Tỉnh Quảng Nam,2024-09-11,Nữ,18-24,Google Search
+CUST-01918,431286,Tỉnh Ninh Bình,2026-02-24,Nữ,35-44,TikTok Ads
+CUST-01919,880576,Tỉnh An Giang,2025-10-13,Nữ,35-44,KOL/KOC Affiliate
+CUST-01920,641495,Tỉnh Đắk Nông,2026-02-01,Nam,35-44,TikTok Ads
+CUST-01921,271002,Tỉnh Cao Bằng,2025-04-12,Khác,18-24,Giới thiệu bạn bè
+CUST-01922,440470,Tỉnh Thanh Hóa,2023-04-14,Nam,18-24,TikTok Ads
+CUST-01923,101993,Thành phố Hà Nội,2025-05-19,Nữ,25-34,Giới thiệu bạn bè
+CUST-01924,701875,Thành phố Hồ Chí Minh,2026-06-30,Nữ,18-24,TikTok Ads
+CUST-01925,811133,Tỉnh Đồng Nai,2025-08-12,Nam,35-44,Facebook Ads
+CUST-01926,620066,Tỉnh Phú Yên,2023-11-27,Nam,25-34,KOL/KOC Affiliate
+CUST-01927,170822,Tỉnh Hải Dương,2026-03-22,Nữ,25-34,Facebook Ads
+CUST-01928,411027,Tỉnh Thái Bình,2025-01-20,Nữ,18-24,Shopee Mall Search
+CUST-01929,291859,Tỉnh Phú Thọ,2025-02-08,Nam,25-34,TikTok Ads
+CUST-01930,841465,Tỉnh Tây Ninh,2024-12-16,Nữ,35-44,Facebook Ads
+CUST-01931,280444,Tỉnh Vĩnh Phúc,2025-05-06,Nữ,45-54,Facebook Ads
+CUST-01932,871020,Tỉnh Đồng Tháp,2025-08-08,Nữ,25-34,Shopee Mall Search
+CUST-01933,580359,Tỉnh Kon Tum,2026-10-06,Nữ,25-34,Tự nhiên (Organic)
+CUST-01934,850947,Tỉnh Long An,2023-08-13,Nam,25-34,Tự nhiên (Organic)
+CUST-01935,941070,Tỉnh Trà Vinh,2026-08-31,Nam,18-24,TikTok Ads
+CUST-01936,481019,Tỉnh Hà Tĩnh,2024-12-30,Nam,18-24,Tự nhiên (Organic)
+CUST-01937,250854,Tỉnh Thái Nguyên,2023-04-29,Nam,25-34,TikTok Ads
+CUST-01938,810874,Tỉnh Đồng Nai,2023-03-10,Nữ,25-34,Facebook Ads
+CUST-01939,441593,Tỉnh Thanh Hóa,2025-08-12,Nữ,25-34,KOL/KOC Affiliate
+CUST-01940,581011,Tỉnh Kon Tum,2026-02-26,Nữ,25-34,KOL/KOC Affiliate
+CUST-01941,100084,Thành phố Hà Nội,2024-06-09,Nữ,25-34,Facebook Ads
+CUST-01942,101481,Thành phố Hà Nội,2025-09-21,Nam,18-24,Google Search
+CUST-01943,101235,Thành phố Hà Nội,2023-05-29,Nữ,25-34,Giới thiệu bạn bè
+CUST-01944,851391,Tỉnh Long An,2023-11-22,Nam,35-44,Google Search
+CUST-01945,551421,Thành phố Đà Nẵng,2024-12-06,Nữ,18-24,Giới thiệu bạn bè
+CUST-01946,900346,Thành phố Cần Thơ,2025-02-06,Nam,35-44,Google Search
+CUST-01947,361943,Tỉnh Sơn La,2024-12-17,Nữ,18-24,Facebook Ads
+CUST-01948,861980,Tỉnh Tiền Giang,2023-08-17,Nam,35-44,Shopee Mall Search
+CUST-01949,100291,Thành phố Hà Nội,2026-03-24,Nam,18-24,Shopee Mall Search
+CUST-01950,550437,Thành phố Đà Nẵng,2025-09-30,Nam,18-24,Google Search
+CUST-01951,670492,Tỉnh Lâm Đồng,2024-12-02,Nam,35-44,TikTok Ads
+CUST-01952,701932,Thành phố Hồ Chí Minh,2023-06-07,Nam,45-54,Giới thiệu bạn bè
+CUST-01953,641864,Tỉnh Đắk Nông,2026-08-12,Nữ,18-24,Facebook Ads
+CUST-01954,820530,Tỉnh Bình Dương,2025-09-14,Nữ,18-24,KOL/KOC Affiliate
+CUST-01955,441261,Tỉnh Thanh Hóa,2025-12-26,Nữ,25-34,Facebook Ads
+CUST-01956,560486,Thành phố Huế,2026-09-16,Nữ,45-54,Facebook Ads
+CUST-01957,170076,Tỉnh Hải Dương,2024-08-07,Nữ,18-24,Facebook Ads
+CUST-01958,650460,Tỉnh Khánh Hòa,2024-05-26,Nữ,35-44,Shopee Mall Search
+CUST-01959,100154,Thành phố Hà Nội,2026-08-07,Nữ,18-24,TikTok Ads
+CUST-01960,561695,Tỉnh Quảng Nam,2025-07-08,Nữ,18-24,Google Search
+CUST-01961,441570,Tỉnh Thanh Hóa,2024-01-07,Nữ,25-34,Google Search
+CUST-01962,180368,Thành phố Hải Phòng,2023-01-25,Nam,25-34,Tự nhiên (Organic)
+CUST-01963,951134,Tỉnh Sóc Trăng,2024-09-01,Nữ,18-24,TikTok Ads
+CUST-01964,830410,Tỉnh Bình Phước,2026-06-16,Nam,35-44,Google Search
+CUST-01965,971130,Tỉnh Cà Mau,2024-11-10,Nữ,18-24,Tự nhiên (Organic)
+CUST-01966,181791,Thành phố Hải Phòng,2025-02-17,Nam,25-34,Tự nhiên (Organic)
+CUST-01967,921759,Tỉnh Kiên Giang,2023-07-27,Nữ,18-24,KOL/KOC Affiliate
+CUST-01968,851666,Tỉnh Long An,2024-04-01,Nam,45-54,Google Search
+CUST-01969,800482,Tỉnh Bình Thuận,2023-09-12,Nữ,18-24,Giới thiệu bạn bè
+CUST-01970,900381,Thành phố Cần Thơ,2023-08-13,Nam,18-24,TikTok Ads
+CUST-01971,920320,Tỉnh Kiên Giang,2026-11-02,Nam,25-34,KOL/KOC Affiliate
+CUST-01972,200254,Tỉnh Quảng Ninh,2026-08-09,Nam,55+,Shopee Mall Search
+CUST-01973,561227,Thành phố Huế,2024-02-02,Khác,18-24,Giới thiệu bạn bè
+CUST-01974,621316,Tỉnh Phú Yên,2024-05-20,Nam,25-34,TikTok Ads
+CUST-01975,311764,Tỉnh Hà Giang,2023-10-27,Nữ,18-24,Tự nhiên (Organic)
+CUST-01976,870180,Tỉnh Đồng Tháp,2024-05-22,Nữ,25-34,Tự nhiên (Organic)
+CUST-01977,820530,Tỉnh Bình Dương,2026-03-08,Nữ,35-44,Tự nhiên (Organic)
+CUST-01978,101455,Thành phố Hà Nội,2025-04-04,Nam,35-44,Facebook Ads
+CUST-01979,601362,Tỉnh Gia Lai,2026-07-14,Nữ,25-34,Google Search
+CUST-01980,250854,Tỉnh Thái Nguyên,2026-07-23,Nam,18-24,TikTok Ads
+CUST-01981,860304,Tỉnh Tiền Giang,2025-05-27,Nam,18-24,Shopee Mall Search
+CUST-01982,590968,Tỉnh Bình Định,2025-06-22,Nam,25-34,Tự nhiên (Organic)
+CUST-01983,580343,Tỉnh Kon Tum,2023-10-05,Nữ,25-34,Giới thiệu bạn bè
+CUST-01984,601071,Tỉnh Gia Lai,2024-07-29,Nam,25-34,Giới thiệu bạn bè
+CUST-01985,821803,Tỉnh Bình Dương,2026-06-07,Nam,35-44,Shopee Mall Search
+CUST-01986,270391,Tỉnh Cao Bằng,2025-01-21,Nữ,35-44,TikTok Ads
+CUST-01987,700235,Thành phố Hồ Chí Minh,2023-04-09,Nữ,18-24,Giới thiệu bạn bè
+CUST-01988,551475,Thành phố Đà Nẵng,2025-01-25,Nam,25-34,Tự nhiên (Organic)
+CUST-01989,820048,Tỉnh Bình Dương,2024-08-18,Nữ,25-34,Shopee Mall Search
+CUST-01990,811966,Tỉnh Đồng Nai,2024-09-26,Nam,35-44,Facebook Ads
+CUST-01991,281549,Tỉnh Vĩnh Phúc,2026-09-24,Nữ,18-24,Tự nhiên (Organic)
+CUST-01992,820806,Tỉnh Bình Dương,2024-10-23,Nam,25-34,Giới thiệu bạn bè
+CUST-01993,100725,Thành phố Hà Nội,2026-01-28,Nữ,25-34,Tự nhiên (Organic)
+CUST-01994,850773,Tỉnh Long An,2026-10-04,Nữ,35-44,Facebook Ads
+CUST-01995,100793,Thành phố Hà Nội,2025-10-14,Nữ,45-54,Tự nhiên (Organic)
+CUST-01996,561679,Tỉnh Quảng Nam,2026-05-07,Nam,18-24,Facebook Ads
+CUST-01997,291599,Tỉnh Phú Thọ,2023-07-19,Nam,18-24,Google Search
+CUST-01998,970409,Tỉnh Cà Mau,2023-06-11,Nữ,18-24,KOL/KOC Affiliate
+CUST-01999,580359,Tỉnh Kon Tum,2025-10-27,Nữ,18-24,Shopee Mall Search
+CUST-02000,881081,Tỉnh An Giang,2025-02-15,Nữ,18-24,TikTok Ads
